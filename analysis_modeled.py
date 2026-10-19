@@ -118,6 +118,7 @@ def provenance():
     return {"code_sha256": ml.sha256(pathlib.Path(__file__)),
             "analysis_real_sha256": ml.sha256(pathlib.Path(ar.__file__)),
             "day_tables_provenance_sha256": ml.sha256(ml.OUT_DIR / "day_tables_provenance.json"),
+            "sensitivities_sha256": ml.sha256(ROOT / "modeled_sensitivities.py"),
             "freeze_tag": FREEZE_TAG, "commit": git("rev-parse", "HEAD"),
             "n_boot": ar.N_BOOT, "seed": ar.SEED, "n_blocks": len(BLOCKS),
             "min_valid_share": MIN_VALID_SHARE,
@@ -192,12 +193,16 @@ def main():
         ap.error("choose --selftest or --run")
     require_frozen()
     tabs = load_tables()
+    import modeled_sensitivities as sens
+    sens.decomposition(tabs)  # pre-flight: fail before the long run if the C1 identity does not hold
     draws = make_draws(ar.N_BOOT, ar.SEED)
     per_model = {}
     for m in ml.MODELS:
         print(m, flush=True)
         per_model[m] = run_model(with_errors(tabs[m]), draws, log=lambda s: print(s, flush=True))
-    out = {"provenance": provenance(), "models": per_model, "robustness": robustness(per_model)}
+    import modeled_sensitivities as sens
+    out = {"provenance": provenance(), "models": per_model, "robustness": robustness(per_model),
+           "sensitivities": sens.run_all(tabs, draws, log=lambda s: print(s, flush=True))}
     out_dir = pathlib.Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     with open(out_dir / "results.json", "w") as fh:
