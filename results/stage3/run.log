@@ -1,0 +1,59 @@
+nohup: no se tendrá en cuenta la entrada
+emep
+  primary: equivalencia (58 s)
+  warm_season: equivalencia (37 s)
+  month_adjusted: equivalencia (66 s)
+  excl_dust_gt_pm10: equivalencia (52 s)
+  q40: equivalencia (51 s)
+  q30: equivalencia (51 s)
+  window7: efecto_pequeno (50 s)
+chimere
+  primary: no_concluyente (50 s)
+  warm_season: efecto_pequeno (36 s)
+  month_adjusted: equivalencia (62 s)
+  excl_dust_gt_pm10: no_concluyente (50 s)
+  q40: efecto_relevante (50 s)
+  q30: efecto_relevante (50 s)
+  window7: efecto_relevante (48 s)
+silam
+  primary: no_concluyente (51 s)
+  warm_season: no_concluyente (36 s)
+  month_adjusted: no_concluyente (63 s)
+  excl_dust_gt_pm10: equivalencia (50 s)
+  q40: no_concluyente (51 s)
+  q30: no_concluyente (51 s)
+  window7: equivalencia (49 s)
+lotos
+  primary: efecto_pequeno (51 s)
+  warm_season: equivalencia (36 s)
+  month_adjusted: efecto_pequeno (63 s)
+  excl_dust_gt_pm10: efecto_pequeno (51 s)
+  q40: efecto_pequeno (51 s)
+  q30: efecto_pequeno (51 s)
+  window7: equivalencia (49 s)
+fixed threshold 2.0
+  emep: equivalencia
+  chimere: efecto_relevante
+  silam: efecto_pequeno
+  lotos: efecto_pequeno
+fixed threshold 3.0
+  emep: equivalencia
+  chimere: efecto_relevante
+  silam: no_concluyente
+  lotos: efecto_pequeno
+fixed threshold 5.0
+  emep: equivalencia
+  chimere: efecto_relevante
+  silam: no_concluyente
+  lotos: equivalencia
+oracle 10 percent
+C1 decomposition
+  27 stations emep: primary equivalencia, warm efecto_pequeno
+  27 stations chimere: primary no_concluyente, warm efecto_pequeno
+  27 stations silam: primary equivalencia, warm no_concluyente
+  27 stations lotos: primary efecto_pequeno, warm equivalencia
+emep equivalencia -0.8038988906893728 (-1.993088248568214, 0.3546787166199495)
+chimere no_concluyente -4.8133382218993574 (-6.91112425299419, -2.829986079235626)
+silam no_concluyente -3.9236938101184706 (-7.116160162730716, -0.8077098176083104)
+lotos efecto_pequeno -1.113732524057005 (-1.8504805920130083, -0.45670962340226834)
+robust 3 of 4: False
