@@ -42,7 +42,9 @@ Estado: documento de trabajo. No modifica la fila 62 ni ninguna otra decisión. 
   - carga = PM10 − fondo, sin truncar negativos (línea 93);
   - percentil: `rolling().quantile()` de pandas, interpolación lineal por defecto;
   - contraste `window7` (línea 218).
-- No existe artefacto de resultados de la etapa 2 en el repositorio: `results/` solo contiene `stage3/` y el historial de git no tiene nada bajo `results/stage2` (salida prevista por el script). El valor Δ = 4,35, IC 90 % [0,67; 8,22], consta en DECISIONES y en las instrucciones del proyecto, no en un fichero del repositorio.
+- Salida de la etapa 2 localizada en `/home/fede/dust_results/stage2_victus/` (19-10-2026) y copiada sin cambios a `results/stage2/` el 2026-11-18. SHA-256: `results.json` 128e860c4278562f67c89b2431ccf35fda288860620be0dfcb066c10dd42aec2; `samples.csv` d8a3d0b1dd5d1cac1dccd685d2700f25e51515e34d234c6b4ce0718587eb573c. Su bloque `provenance` declara protocolo `88813c6`, código SHA-256 e995dd3f… (idéntico a `analysis_real.py@analysis-real-v1.0`), semilla 20261015 y 10 000 réplicas bootstrap.
+- `results.json`, `secondary.window7`: `y = e_q50_w7`, Δ = 4,3497, IC 90 % [0,668; 8,222], IC 95 % [−0,059; 9,049], decisión `no_concluyente`, n = 13 (f ≥ 0,4) y 31 (f ≤ 0,2). El principal (`e_q50_w31`) tiene n = 33 y 38.
+- Pérdida de soporte de la ventana de 7 días (recuento de `samples.csv`): en f ≥ 0,4 quedan sin `e_q50_w7` 21 de los 33 días con `e_q50_w31` (64 %); en f ≤ 0,2, 7 de 38 (18 %). Un día de f ≥ 0,4 tiene `e_q50_w7` y no `e_q50_w31`. Inferencia, no verificada: el contraste `window7` compara un estrato alto reducido y seleccionado hacia episodios cortos, lo que limita su interpretación como efecto de acortar la ventana.
 
 ### Fila 62 frente a `e_q50_w7`
 

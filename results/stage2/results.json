@@ -1,0 +1,171 @@
+{
+  "primary": {
+    "y": "e_q50_w31",
+    "month_fe": false,
+    "n": {
+      "high": 33,
+      "low": 38
+    },
+    "delta": -0.15406520078700683,
+    "ci95": [
+      -3.1093196936137235,
+      2.737156022921721
+    ],
+    "ci90": [
+      -2.631899508028562,
+      2.2712900960857576
+    ],
+    "valid_boot": 10000,
+    "decision": "equivalencia"
+  },
+  "warm_season": {
+    "y": "e_q50_w31",
+    "month_fe": false,
+    "n": {
+      "high": 30,
+      "low": 26
+    },
+    "delta": 1.8082341569798865,
+    "ci95": [
+      -0.7900274383792788,
+      4.5330268938258875
+    ],
+    "ci90": [
+      -0.36081714786859537,
+      4.093044203859159
+    ],
+    "valid_boot": 10000,
+    "decision": "equivalencia"
+  },
+  "month_adjusted": {
+    "y": "e_q50_w31",
+    "month_fe": true,
+    "n": {
+      "high": 33,
+      "low": 38
+    },
+    "delta": 1.7065828792455424,
+    "ci95": [
+      -1.072208592202953,
+      5.496042824524449
+    ],
+    "ci90": [
+      -0.6458531145821921,
+      4.83589860001551
+    ],
+    "valid_boot": 9999,
+    "decision": "equivalencia"
+  },
+  "secondary": {
+    "montseny_only": {
+      "y": "e_q50_w31",
+      "month_fe": false,
+      "n": {
+        "high": 23,
+        "low": 29
+      },
+      "delta": 0.3560954113132241,
+      "ci95": [
+        -2.9475934215262107,
+        3.4790176082803157
+      ],
+      "ci90": [
+        -2.383312109714157,
+        2.973855800161275
+      ],
+      "valid_boot": 10000,
+      "decision": "equivalencia"
+    },
+    "q40": {
+      "y": "e_q40_w31",
+      "month_fe": false,
+      "n": {
+        "high": 33,
+        "low": 38
+      },
+      "delta": -0.6530608570794826,
+      "ci95": [
+        -3.5521490488873777,
+        2.2086243531363676
+      ],
+      "ci90": [
+        -3.08802895796769,
+        1.731137384387644
+      ],
+      "valid_boot": 10000,
+      "decision": "equivalencia"
+    },
+    "q30": {
+      "y": "e_q30_w31",
+      "month_fe": false,
+      "n": {
+        "high": 33,
+        "low": 38
+      },
+      "delta": -0.8914095983377308,
+      "ci95": [
+        -3.7061105741235454,
+        1.874791645224297
+      ],
+      "ci90": [
+        -3.2206405054082965,
+        1.395278673937065
+      ],
+      "valid_boot": 10000,
+      "decision": "equivalencia"
+    },
+    "window7": {
+      "y": "e_q50_w7",
+      "month_fe": false,
+      "n": {
+        "high": 13,
+        "low": 31
+      },
+      "delta": 4.349691065829371,
+      "ci95": [
+        -0.058572007124031975,
+        9.049001689523546
+      ],
+      "ci90": [
+        0.6683564893850776,
+        8.221959418668858
+      ],
+      "valid_boot": 10000,
+      "decision": "no_concluyente"
+    },
+    "alt_reference": {
+      "y": "e_alt",
+      "month_fe": false,
+      "n": {
+        "high": 33,
+        "low": 38
+      },
+      "delta": 0.7194668210302029,
+      "ci95": [
+        -2.0351259560867625,
+        3.4802554969226955
+      ],
+      "ci90": [
+        -1.603383354567812,
+        2.9957039259956346
+      ],
+      "valid_boot": 10000,
+      "decision": "equivalencia"
+    },
+    "slope_e_vs_f": -0.34784329897679295
+  },
+  "claim_f_dependence_allowed": false,
+  "primary_and_warm_agree": true,
+  "provenance": {
+    "protocol_commit": "88813c6c29130a4c6417016cfc4e5e53e24d4a03",
+    "code_sha256": "e995dd3f97045e77acad080c181030023dbf9a9ec53c1504182ea1b4e2d7f4c2",
+    "data_sha256": {
+      "BCN PM_speciation_ 2009-2016supplementary.xlsx": "34d634db63a4bd9db9ce61ed40a44391afda6291f11178e8ba90ed6c72b40567",
+      "MSC PM_speciation_ 2009-2016supplementary.xlsx": "900acd355d36299088af198644812c5ba1d2c52bd4c910c8c2050d141b9b688a",
+      "MSY PM_speciation_ 2009-2016supplementary.xlsx": "f02b52133296133d626ca21c987a61a52f9826e1470ed125ff6963922176779c",
+      "Supplementary net dust contributions Spain.xlsx": "45ec917871e1ba046cce141c123d1d325c2474a154ac8afbcc0a0bdf22fe74eb"
+    },
+    "n_boot": 10000,
+    "seed": 20261015
+  }
+}
