@@ -9,13 +9,13 @@ Fecha: 2026-11-18. Estado: documento de trabajo. No es una decisión validada y 
 - Los meses 2007-12 y 2016-06 constan como fallidos en los logs (error 502 y respuesta HTML) y tienen fichero con tamaño normal (rango de todos los ficheros: 310–381 KB). Los logs no muestran una línea de escritura para ellos. No se ha verificado su contenido.
 - 2010-02 falló (502) y el log lo muestra escrito después con 672 pasos horarios.
 - 2026-11-18 (después): Fede descargó de nuevo 2012-09 y 2015-10 con `download_merra2_box.py --region spain`. Según el log `/home/fede/dust_results/logs/merra2_spain_retry_20261118.log`: 2012-09 escrito con 720 pasos horarios y 2015-10 con 744, sin meses fallidos. 720 = 24 × 30 y 744 = 24 × 31: coinciden con los días de cada mes. Fuente: el log; los ficheros no se han inspeccionado desde el repositorio. Con ello constan 192 de 192 meses.
-- Pendiente: comprobar que cada fichero tiene 24 × días del mes pasos horarios, y repetir los meses que falten o salgan incompletos. No hay ningún proceso de descarga en marcha.
+- Comprobado el 2026-11-18 (lectura con h5py de los 192 ficheros `dusmass_spain_YYYYMM.nc`): los 192 tienen exactamente 24 × días del mes pasos horarios, tiempo estrictamente creciente, ningún NaN ni valor de relleno en `DUSMASS` (malla 15 × 16). La unidad de tiempo de cada fichero empieza en su propio mes (`minutes since YYYY-MM-01T00:30:00`, 192 distintas) y ningún par de ficheros tiene el mismo contenido de `DUSMASS`, lo que descarta meses duplicados. 2007-12 (744 pasos) y 2016-06 (720) están completos pese a constar como fallidos en los logs. No se ha validado el contenido frente a GES DISC.
 
 ## Inventario de lo que falta para Chipre
 
 | Pieza | Estado | Qué falta |
 |---|---|---|
-| MERRA-2, DUSMASS en las 7 estaciones españolas (2001–2016) | 192 de 192 meses según los logs; ver arriba | Verificar pasos horarios de todos los ficheros (en especial 2007-12 y 2016-06) |
+| MERRA-2, DUSMASS en las 7 estaciones españolas (2001–2016) | 192 de 192 meses, completos y sin duplicados; ver arriba | Nada para la descarga; calibración en pausa (fila 61) |
 | MERRA-2 en Chipre | Sin descargar en el repositorio ni en `dust_results/merra2_raw/spain` | Descargar para el periodo de los datos de EBAS |
 | Qué suma DUSMASS | Sin verificar (la fila 61 lo apunta de memoria) | Comprobar si incluye todos los tamaños de polvo o solo la fracción PM10 |
 | Cuenta de Earthdata | La fila 61 lo apunta de memoria como requisito | Confirmar |
