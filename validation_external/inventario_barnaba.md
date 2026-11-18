@@ -26,3 +26,41 @@ Fuentes leídas el 2026-11-18: Barnaba et al. 2017 (Atmos. Environ. 161:288–30
 ## Petición prevista a la autora
 
 Contacto que figura en Barnaba 2022: f.barnaba@isac.cnr.it (CNR-ISAC). Ítems a pedir: 2, 3, 4 y 8. La decisión de escribir y el texto del correo corresponden a Fede; no se ha enviado nada.
+
+## Reconciliación de la fila 62 con la sensibilidad de 7 días de la etapa 2 (2026-11-18)
+
+Estado: documento de trabajo. No modifica la fila 62 ni ninguna otra decisión. Verificación hecha en el Victus, en modo lectura, sobre las etiquetas congeladas.
+
+### Hechos verificados en el repositorio
+
+- `protocol-v1.0` apunta a `8901d70a`. `analysis_real.py` declara como commit del protocolo `88813c6` (línea 37). Los árboles de ambos commits son idénticos (`git diff 88813c6 8901d70a` vacío). La causa de que existan dos commits no consta.
+- Principal: P50 en ventana centrada de 31 días; P40 y P30 secundarios; ventana de 7 días solo como sensibilidad (`PROTOCOLO_v1.0.md@protocol-v1.0`, líneas 45–47 y 100; `analysis_real.py@analysis-real-v1.0`, línea 42).
+- `e_q50_w7` (`analysis_real.py@analysis-real-v1.0`):
+  - una fila por fecha natural: `date_range(freq="D")` y `reindex` (líneas 81–82), por lo que `rolling(7)` cubre 7 días naturales también con huecos;
+  - días con polvo = PM10 válido y serie «SIN NAF» vacía; el fondo usa solo «SIN NAF», de modo que excluye los días con polvo oficiales (líneas 79–84);
+  - P50, ventana rodante de 7 días centrada en cada día (±3), mínimo 3 días sin polvo, sin requisito bilateral (líneas 19, 39–40, 92);
+  - carga = PM10 − fondo, sin truncar negativos (línea 93);
+  - percentil: `rolling().quantile()` de pandas, interpolación lineal por defecto;
+  - contraste `window7` (línea 218).
+- No existe artefacto de resultados de la etapa 2 en el repositorio: `results/` solo contiene `stage3/` y el historial de git no tiene nada bajo `results/stage2` (salida prevista por el script). El valor Δ = 4,35, IC 90 % [0,67; 8,22], consta en DECISIONES y en las instrucciones del proyecto, no en un fichero del repositorio.
+
+### Fila 62 frente a `e_q50_w7`
+
+- La fila 62 (validada el 2026-11-17) ancla el fondo por episodio: mediana de los 3 días anteriores al inicio y los 3 posteriores al final, excluidos días con polvo; mínimo 2 de 6; sin autocalibración. `e_q50_w7` ancla por día.
+- No son el mismo estimador. Con todos los días exteriores limpios y observados, en un episodio de 5 días el día central ve 2 días limpios y `e_q50_w7` lo pierde; con 7 días ve 0. La fila 62 conserva esos episodios si hay al menos 2 de 6 días exteriores válidos.
+- Consecuencia: Δ = 4,35 pertenece exclusivamente a `e_q50_w7` (sensibilidad de la etapa 2, mínimo 3, interpretación congelada: no concluyente). No es un resultado de la fila 62.
+- Hipótesis, no verificada: la diferencia entre ambos estimadores se concentra en episodios largos y, por tanto, en el estrato f ≥ 0,4.
+
+### Evidencia documental sobre el anclaje (lectura aportada por Fede, no releída en el repositorio)
+
+- Barnaba et al. 2022, sección 2.2: ±3 días «from the dust-affected dates».
+- Informe italiano 2023 (MASE, *Italian adjustment natural contribution 2023*), Methods, p. 1: P50 móvil calculado «for each day in the station's time series», excluyendo días con polvo y restando el fondo en cada fecha afectada. No especifica qué ocurre en el interior de un episodio largo (registra uno de unos 18 días).
+- Barnaba et al. 2017: justifica un periodo simétrico de ±3 días; los pasajes comprobados no documentan un fondo común por episodio.
+- Discrepancia abierta: la evidencia documental favorece el anclaje diario; la fila 62 adopta el anclaje por episodio. La fila 62 sigue vigente; una enmienda queda pendiente de la respuesta de la autora y de decisión de Fede.
+
+### Preguntas añadidas a la petición prevista a la autora
+
+- Si en DIAPASON 2017 todos los días de un episodio compartían un fondo calculado desde sus extremos, o si la ventana se centraba en cada fecha; en ese caso, qué devolvía el código para un día interior sin días limpios.
+- Si la herramienta operativa de ISPRA descrita en 2023 aplica la misma regla que DIAPASON 2017.
+- Cómo se calculaba el percentil (función e interpolación).
+- Firma correcta: Francisco Federico García Crespi.

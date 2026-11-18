@@ -46,5 +46,5 @@ Estado a 18-11-2026. Registro de datos generados y derivados. No contiene ningú
 - Licencia de reutilización de los informes del Ministerio y de los datos de la EEA: no verificada. No se redistribuyen los PDF.
 - Serie de Zarra de la EEA: coincide con Querol solo en el 77 % de los días; no se usa.
 - El calendario es de zona (Levante), no de estación. Solo se ha contrastado con Querol en 2015–2016.
-- Pendiente: comprobar qué ventana usa el código congelado analysis-real-v1.0.
+- Comprobado el 2026-11-18: el código congelado analysis-real-v1.0 usa una ventana de 31 días centrada (`analysis_real.py`, líneas 39 y 85–90), la que reproduce el 79 % de los PERC 40 en Montseny, no la de 30 días (−14/+15). El protocolo declara un error medio de 0,2–0,3 µg/m³ (`PROTOCOLO_v1.0.md`, línea 46). Discrepancia con el requisito de coincidencia exacta del 2026-11-18, pendiente de decisión; no modifica nada congelado.
 - Los datos químicos de Elche Centro (enviados por Marina) no se redistribuyen aquí: son de terceros y su incorporación al análisis no está decidida.
