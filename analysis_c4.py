@@ -1,7 +1,7 @@
 """C4 v0.6. Default: identity check. --scenarios additionally computes A and gated B.
 
 Run with .venv/bin/python analysis_c4.py --out <new output directory>.
---amended-period checks the B gate under DECISIONES row 69 (identity only).
+--amended-period applies the B date exclusions under DECISIONES row 69.
 All stations undergo the identity check before any scenario is evaluated.
 """
 import argparse
@@ -67,30 +67,50 @@ def identity(daily):
     }, dust.loc[~same].assign(abs_diff=diff)
 
 
-def scenarios(daily, passed, frozen):
+def scenarios(daily, passed, frozen, b_daily=None):
+    if b_daily is None:
+        b_daily = daily
     eligible = daily.loc[daily.pm.notna() & daily.f.notna()]
     high = eligible.dust & eligible.f.ge(ar.F_HIGH)
     share = float(high.mean()) if len(high) else None
-    a = {"eligible": len(eligible), "high": int(high.sum()),
+    a = {"calendar_days": len(daily), "pm_valid": int(daily.pm.notna().sum()),
+         "eligible": len(eligible), "high": int(high.sum()),
          "N_high": None if share is None else 365 * share,
          "scenarios": [{"delta": d, "annual_change": None if share is None else -d * share}
                        for d in frozen["primary"]["ci90"]]}
+    a["years"] = []
+    for year, calendar in daily.groupby(daily.index.year):
+        valid = calendar.pm.notna()
+        calculable = valid & calendar.f.notna()
+        a["years"].append({"year": int(year), "calendar_days": len(calendar),
+                           "pm_valid": int(valid.sum()), "f_calculable": int(calculable.sum()),
+                           "coverage": float(calculable.mean()),
+                           "high": int((calculable & calendar.dust & calendar.f.ge(ar.F_HIGH)).sum())})
     if not passed:
         return {"A": a, "B": {"status": "identity_gate_failed"}}
+    eligible = b_daily.loc[b_daily.pm.notna() & b_daily.f.notna()]
+    high = eligible.dust & eligible.f.ge(ar.F_HIGH)
     base = eligible.published.where(eligible.dust, 0.0).dropna()
     pm = eligible.pm.loc[base.index]
     reference = base.clip(upper=pm).clip(lower=0)
     ref_above = (pm - reference).gt(45)
-    b = {"status": "computed", "eligible": len(base), "calendar_days": len(daily),
+    b = {"status": "computed", "eligible": len(base), "calendar_days": len(b_daily),
+         "coverage": len(base) / len(b_daily),
+         "missing_dust_discount": int((eligible.dust & eligible.published.isna()).sum()),
+         "reference_exceedances": int(ref_above.sum()),
          "clipped_reference": int((base != reference).sum()), "scenarios": []}
     for d in frozen["secondary"]["q40"]["ci90"]:
         shifted = base.where(~high.loc[base.index], base - d).clip(upper=pm).clip(lower=0)
         changes = (pm - shifted).gt(45).astype(int) - ref_above.astype(int)
         years = []
-        for year, calendar in daily.groupby(daily.index.year):
+        for year, calendar in b_daily.groupby(b_daily.index.year):
             obs = changes.loc[changes.index.year == year]
             complete = 10 * len(obs) >= 9 * len(calendar)
             years.append({"year": int(year), "eligible": len(obs), "calendar_days": len(calendar),
+                          "coverage": len(obs) / len(calendar),
+                          "pm_valid": int(calendar.pm.notna().sum()),
+                          "f_calculable": int((calendar.pm.notna() & calendar.f.notna()).sum()),
+                          "observed_change": int(obs.sum()),
                           "complete": complete, "change": int(obs.sum()) if complete else None})
         qualified = [y["change"] for y in years if y["complete"]]
         total = int(changes.sum())
@@ -112,14 +132,12 @@ def main():
                         help="new directory in results/c4 or outside repository")
     parser.add_argument("--scenarios", action="store_true")
     parser.add_argument("--amended-period", action="store_true",
-                        help="repeat identity gate with the row-69 B date exclusions")
+                        help="apply row-69 B date exclusions to identity and scenarios; A stays 2001-2016")
     args = parser.parse_args()
     out = args.out.resolve()
     if out.exists() or (out.is_relative_to(ROOT) and
                         not out.is_relative_to(ROOT / "results/c4")):
         parser.error("select a new directory in results/c4 or outside the repository")
-    if args.amended_period and args.scenarios:
-        parser.error("--amended-period currently supports the identity phase only")
     for name, expected in EXPECTED.items():
         actual = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
         if actual != expected:
@@ -141,6 +159,7 @@ def main():
                "source_commit": subprocess.check_output(
                    ["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip(),
                "amendment_decisiones_row": 69 if args.amended_period else None,
+               "A_target_period": "2001-2016 for all five stations",
                "B_target_periods": {station: (["2001-2003", "2007-2016"]
                    if args.amended_period and station in RESTRICTED_STATIONS
                    else ["2001-2016"]) for station in stations},
@@ -150,7 +169,8 @@ def main():
                "phase": "scenarios" if args.scenarios else "identity"})
     if args.scenarios:
         frozen = json.loads((ROOT / RESULTS).read_text())
-        write_json(out / "scenarios.json", {s: scenarios(t, checks[s]["pass_B"], frozen)
+        write_json(out / "scenarios.json", {s: scenarios(
+                   t, checks[s]["pass_B"], frozen, identity_period(t, s, args.amended_period))
                                               for s, t in stations.items()})
 
 

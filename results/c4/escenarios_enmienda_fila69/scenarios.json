@@ -1,0 +1,2454 @@
+{
+  "Víznar": {
+    "A": {
+      "calendar_days": 5844,
+      "pm_valid": 5455,
+      "eligible": 5428,
+      "high": 1107,
+      "N_high": 74.43901989683124,
+      "scenarios": [
+        {
+          "delta": -2.631899508028562,
+          "annual_change": 0.5367562187523247
+        },
+        {
+          "delta": 2.2712900960857576,
+          "annual_change": -0.46321262644932454
+        }
+      ],
+      "years": [
+        {
+          "year": 2001,
+          "calendar_days": 365,
+          "pm_valid": 287,
+          "f_calculable": 282,
+          "coverage": 0.7726027397260274,
+          "high": 47
+        },
+        {
+          "year": 2002,
+          "calendar_days": 365,
+          "pm_valid": 344,
+          "f_calculable": 344,
+          "coverage": 0.9424657534246575,
+          "high": 45
+        },
+        {
+          "year": 2003,
+          "calendar_days": 365,
+          "pm_valid": 349,
+          "f_calculable": 349,
+          "coverage": 0.9561643835616438,
+          "high": 56
+        },
+        {
+          "year": 2004,
+          "calendar_days": 366,
+          "pm_valid": 355,
+          "f_calculable": 355,
+          "coverage": 0.9699453551912568,
+          "high": 92
+        },
+        {
+          "year": 2005,
+          "calendar_days": 365,
+          "pm_valid": 345,
+          "f_calculable": 345,
+          "coverage": 0.9452054794520548,
+          "high": 35
+        },
+        {
+          "year": 2006,
+          "calendar_days": 365,
+          "pm_valid": 348,
+          "f_calculable": 348,
+          "coverage": 0.9534246575342465,
+          "high": 50
+        },
+        {
+          "year": 2007,
+          "calendar_days": 365,
+          "pm_valid": 347,
+          "f_calculable": 347,
+          "coverage": 0.9506849315068493,
+          "high": 91
+        },
+        {
+          "year": 2008,
+          "calendar_days": 366,
+          "pm_valid": 347,
+          "f_calculable": 347,
+          "coverage": 0.9480874316939891,
+          "high": 75
+        },
+        {
+          "year": 2009,
+          "calendar_days": 365,
+          "pm_valid": 335,
+          "f_calculable": 335,
+          "coverage": 0.9178082191780822,
+          "high": 87
+        },
+        {
+          "year": 2010,
+          "calendar_days": 365,
+          "pm_valid": 338,
+          "f_calculable": 338,
+          "coverage": 0.9260273972602739,
+          "high": 52
+        },
+        {
+          "year": 2011,
+          "calendar_days": 365,
+          "pm_valid": 338,
+          "f_calculable": 338,
+          "coverage": 0.9260273972602739,
+          "high": 72
+        },
+        {
+          "year": 2012,
+          "calendar_days": 366,
+          "pm_valid": 337,
+          "f_calculable": 337,
+          "coverage": 0.9207650273224044,
+          "high": 79
+        },
+        {
+          "year": 2013,
+          "calendar_days": 365,
+          "pm_valid": 307,
+          "f_calculable": 289,
+          "coverage": 0.7917808219178082,
+          "high": 48
+        },
+        {
+          "year": 2014,
+          "calendar_days": 365,
+          "pm_valid": 360,
+          "f_calculable": 360,
+          "coverage": 0.9863013698630136,
+          "high": 54
+        },
+        {
+          "year": 2015,
+          "calendar_days": 365,
+          "pm_valid": 358,
+          "f_calculable": 358,
+          "coverage": 0.9808219178082191,
+          "high": 109
+        },
+        {
+          "year": 2016,
+          "calendar_days": 366,
+          "pm_valid": 360,
+          "f_calculable": 356,
+          "coverage": 0.9726775956284153,
+          "high": 115
+        }
+      ]
+    },
+    "B": {
+      "status": "computed",
+      "eligible": 4377,
+      "calendar_days": 4748,
+      "coverage": 0.9218618365627632,
+      "missing_dust_discount": 3,
+      "reference_exceedances": 11,
+      "clipped_reference": 0,
+      "scenarios": [
+        {
+          "delta": -3.08802895796769,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 281,
+              "calendar_days": 365,
+              "coverage": 0.7698630136986301,
+              "pm_valid": 287,
+              "f_calculable": 282,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 344,
+              "calendar_days": 365,
+              "coverage": 0.9424657534246575,
+              "pm_valid": 344,
+              "f_calculable": 344,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2003,
+              "eligible": 349,
+              "calendar_days": 365,
+              "coverage": 0.9561643835616438,
+              "pm_valid": 349,
+              "f_calculable": 349,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2007,
+              "eligible": 346,
+              "calendar_days": 365,
+              "coverage": 0.947945205479452,
+              "pm_valid": 347,
+              "f_calculable": 347,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2008,
+              "eligible": 346,
+              "calendar_days": 366,
+              "coverage": 0.9453551912568307,
+              "pm_valid": 347,
+              "f_calculable": 347,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2009,
+              "eligible": 335,
+              "calendar_days": 365,
+              "coverage": 0.9178082191780822,
+              "pm_valid": 335,
+              "f_calculable": 335,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2010,
+              "eligible": 338,
+              "calendar_days": 365,
+              "coverage": 0.9260273972602739,
+              "pm_valid": 338,
+              "f_calculable": 338,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2011,
+              "eligible": 338,
+              "calendar_days": 365,
+              "coverage": 0.9260273972602739,
+              "pm_valid": 338,
+              "f_calculable": 338,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 337,
+              "calendar_days": 366,
+              "coverage": 0.9207650273224044,
+              "pm_valid": 337,
+              "f_calculable": 337,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2013,
+              "eligible": 289,
+              "calendar_days": 365,
+              "coverage": 0.7917808219178082,
+              "pm_valid": 307,
+              "f_calculable": 289,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 360,
+              "calendar_days": 365,
+              "coverage": 0.9863013698630136,
+              "pm_valid": 360,
+              "f_calculable": 360,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2015,
+              "eligible": 358,
+              "calendar_days": 365,
+              "coverage": 0.9808219178082191,
+              "pm_valid": 358,
+              "f_calculable": 358,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2016,
+              "eligible": 356,
+              "calendar_days": 366,
+              "coverage": 0.9726775956284153,
+              "pm_valid": 360,
+              "f_calculable": 356,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            }
+          ]
+        },
+        {
+          "delta": 1.731137384387644,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 281,
+              "calendar_days": 365,
+              "coverage": 0.7698630136986301,
+              "pm_valid": 287,
+              "f_calculable": 282,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 344,
+              "calendar_days": 365,
+              "coverage": 0.9424657534246575,
+              "pm_valid": 344,
+              "f_calculable": 344,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2003,
+              "eligible": 349,
+              "calendar_days": 365,
+              "coverage": 0.9561643835616438,
+              "pm_valid": 349,
+              "f_calculable": 349,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2007,
+              "eligible": 346,
+              "calendar_days": 365,
+              "coverage": 0.947945205479452,
+              "pm_valid": 347,
+              "f_calculable": 347,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2008,
+              "eligible": 346,
+              "calendar_days": 366,
+              "coverage": 0.9453551912568307,
+              "pm_valid": 347,
+              "f_calculable": 347,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2009,
+              "eligible": 335,
+              "calendar_days": 365,
+              "coverage": 0.9178082191780822,
+              "pm_valid": 335,
+              "f_calculable": 335,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2010,
+              "eligible": 338,
+              "calendar_days": 365,
+              "coverage": 0.9260273972602739,
+              "pm_valid": 338,
+              "f_calculable": 338,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2011,
+              "eligible": 338,
+              "calendar_days": 365,
+              "coverage": 0.9260273972602739,
+              "pm_valid": 338,
+              "f_calculable": 338,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 337,
+              "calendar_days": 366,
+              "coverage": 0.9207650273224044,
+              "pm_valid": 337,
+              "f_calculable": 337,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2013,
+              "eligible": 289,
+              "calendar_days": 365,
+              "coverage": 0.7917808219178082,
+              "pm_valid": 307,
+              "f_calculable": 289,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 360,
+              "calendar_days": 365,
+              "coverage": 0.9863013698630136,
+              "pm_valid": 360,
+              "f_calculable": 360,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2015,
+              "eligible": 358,
+              "calendar_days": 365,
+              "coverage": 0.9808219178082191,
+              "pm_valid": 358,
+              "f_calculable": 358,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2016,
+              "eligible": 356,
+              "calendar_days": 366,
+              "coverage": 0.9726775956284153,
+              "pm_valid": 360,
+              "f_calculable": 356,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Níjar": {
+    "A": {
+      "calendar_days": 5844,
+      "pm_valid": 1935,
+      "eligible": 1898,
+      "high": 338,
+      "N_high": 65.0,
+      "scenarios": [
+        {
+          "delta": -2.631899508028562,
+          "annual_change": 0.46869443293659324
+        },
+        {
+          "delta": 2.2712900960857576,
+          "annual_change": -0.4044763184810253
+        }
+      ],
+      "years": [
+        {
+          "year": 2001,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2002,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2003,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2004,
+          "calendar_days": 366,
+          "pm_valid": 359,
+          "f_calculable": 353,
+          "coverage": 0.9644808743169399,
+          "high": 88
+        },
+        {
+          "year": 2005,
+          "calendar_days": 365,
+          "pm_valid": 356,
+          "f_calculable": 350,
+          "coverage": 0.958904109589041,
+          "high": 34
+        },
+        {
+          "year": 2006,
+          "calendar_days": 365,
+          "pm_valid": 318,
+          "f_calculable": 308,
+          "coverage": 0.8438356164383561,
+          "high": 44
+        },
+        {
+          "year": 2007,
+          "calendar_days": 365,
+          "pm_valid": 218,
+          "f_calculable": 210,
+          "coverage": 0.5753424657534246,
+          "high": 24
+        },
+        {
+          "year": 2008,
+          "calendar_days": 366,
+          "pm_valid": 350,
+          "f_calculable": 350,
+          "coverage": 0.9562841530054644,
+          "high": 66
+        },
+        {
+          "year": 2009,
+          "calendar_days": 365,
+          "pm_valid": 334,
+          "f_calculable": 327,
+          "coverage": 0.8958904109589041,
+          "high": 82
+        },
+        {
+          "year": 2010,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2011,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2012,
+          "calendar_days": 366,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2013,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2014,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2015,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2016,
+          "calendar_days": 366,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        }
+      ]
+    },
+    "B": {
+      "status": "computed",
+      "eligible": 883,
+      "calendar_days": 4748,
+      "coverage": 0.18597304128053918,
+      "missing_dust_discount": 4,
+      "reference_exceedances": 8,
+      "clipped_reference": 0,
+      "scenarios": [
+        {
+          "delta": -3.08802895796769,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2003,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2007,
+              "eligible": 209,
+              "calendar_days": 365,
+              "coverage": 0.5726027397260274,
+              "pm_valid": 218,
+              "f_calculable": 210,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2008,
+              "eligible": 349,
+              "calendar_days": 366,
+              "coverage": 0.953551912568306,
+              "pm_valid": 350,
+              "f_calculable": 350,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2009,
+              "eligible": 325,
+              "calendar_days": 365,
+              "coverage": 0.8904109589041096,
+              "pm_valid": 334,
+              "f_calculable": 327,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2010,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2011,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2012,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2013,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2015,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2016,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            }
+          ]
+        },
+        {
+          "delta": 1.731137384387644,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2003,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2007,
+              "eligible": 209,
+              "calendar_days": 365,
+              "coverage": 0.5726027397260274,
+              "pm_valid": 218,
+              "f_calculable": 210,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2008,
+              "eligible": 349,
+              "calendar_days": 366,
+              "coverage": 0.953551912568306,
+              "pm_valid": 350,
+              "f_calculable": 350,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2009,
+              "eligible": 325,
+              "calendar_days": 365,
+              "coverage": 0.8904109589041096,
+              "pm_valid": 334,
+              "f_calculable": 327,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2010,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2011,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2012,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2013,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2015,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2016,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Alcornocales": {
+    "A": {
+      "calendar_days": 5844,
+      "pm_valid": 2469,
+      "eligible": 2359,
+      "high": 517,
+      "N_high": 79.99364137346333,
+      "scenarios": [
+        {
+          "delta": -2.631899508028562,
+          "annual_change": 0.5768088366472092
+        },
+        {
+          "delta": 2.2712900960857576,
+          "annual_change": -0.4977774394558443
+        }
+      ],
+      "years": [
+        {
+          "year": 2001,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2002,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2003,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2004,
+          "calendar_days": 366,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2005,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2006,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2007,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2008,
+          "calendar_days": 366,
+          "pm_valid": 274,
+          "f_calculable": 262,
+          "coverage": 0.7158469945355191,
+          "high": 67
+        },
+        {
+          "year": 2009,
+          "calendar_days": 365,
+          "pm_valid": 346,
+          "f_calculable": 346,
+          "coverage": 0.947945205479452,
+          "high": 76
+        },
+        {
+          "year": 2010,
+          "calendar_days": 365,
+          "pm_valid": 310,
+          "f_calculable": 297,
+          "coverage": 0.8136986301369863,
+          "high": 47
+        },
+        {
+          "year": 2011,
+          "calendar_days": 365,
+          "pm_valid": 334,
+          "f_calculable": 334,
+          "coverage": 0.915068493150685,
+          "high": 67
+        },
+        {
+          "year": 2012,
+          "calendar_days": 366,
+          "pm_valid": 313,
+          "f_calculable": 301,
+          "coverage": 0.8224043715846995,
+          "high": 58
+        },
+        {
+          "year": 2013,
+          "calendar_days": 365,
+          "pm_valid": 283,
+          "f_calculable": 256,
+          "coverage": 0.7013698630136986,
+          "high": 33
+        },
+        {
+          "year": 2014,
+          "calendar_days": 365,
+          "pm_valid": 262,
+          "f_calculable": 226,
+          "coverage": 0.6191780821917808,
+          "high": 57
+        },
+        {
+          "year": 2015,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2016,
+          "calendar_days": 366,
+          "pm_valid": 347,
+          "f_calculable": 337,
+          "coverage": 0.9207650273224044,
+          "high": 112
+        }
+      ]
+    },
+    "B": {
+      "status": "computed",
+      "eligible": 2357,
+      "calendar_days": 5844,
+      "coverage": 0.4033196440793977,
+      "missing_dust_discount": 2,
+      "reference_exceedances": 6,
+      "clipped_reference": 0,
+      "scenarios": [
+        {
+          "delta": -3.08802895796769,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2003,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2004,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2005,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2006,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2007,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2008,
+              "eligible": 261,
+              "calendar_days": 366,
+              "coverage": 0.7131147540983607,
+              "pm_valid": 274,
+              "f_calculable": 262,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2009,
+              "eligible": 346,
+              "calendar_days": 365,
+              "coverage": 0.947945205479452,
+              "pm_valid": 346,
+              "f_calculable": 346,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2010,
+              "eligible": 297,
+              "calendar_days": 365,
+              "coverage": 0.8136986301369863,
+              "pm_valid": 310,
+              "f_calculable": 297,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2011,
+              "eligible": 334,
+              "calendar_days": 365,
+              "coverage": 0.915068493150685,
+              "pm_valid": 334,
+              "f_calculable": 334,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 301,
+              "calendar_days": 366,
+              "coverage": 0.8224043715846995,
+              "pm_valid": 313,
+              "f_calculable": 301,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2013,
+              "eligible": 256,
+              "calendar_days": 365,
+              "coverage": 0.7013698630136986,
+              "pm_valid": 283,
+              "f_calculable": 256,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 225,
+              "calendar_days": 365,
+              "coverage": 0.6164383561643836,
+              "pm_valid": 262,
+              "f_calculable": 226,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2015,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2016,
+              "eligible": 337,
+              "calendar_days": 366,
+              "coverage": 0.9207650273224044,
+              "pm_valid": 347,
+              "f_calculable": 337,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            }
+          ]
+        },
+        {
+          "delta": 1.731137384387644,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2003,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2004,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2005,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2006,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2007,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2008,
+              "eligible": 261,
+              "calendar_days": 366,
+              "coverage": 0.7131147540983607,
+              "pm_valid": 274,
+              "f_calculable": 262,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2009,
+              "eligible": 346,
+              "calendar_days": 365,
+              "coverage": 0.947945205479452,
+              "pm_valid": 346,
+              "f_calculable": 346,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2010,
+              "eligible": 297,
+              "calendar_days": 365,
+              "coverage": 0.8136986301369863,
+              "pm_valid": 310,
+              "f_calculable": 297,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2011,
+              "eligible": 334,
+              "calendar_days": 365,
+              "coverage": 0.915068493150685,
+              "pm_valid": 334,
+              "f_calculable": 334,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 301,
+              "calendar_days": 366,
+              "coverage": 0.8224043715846995,
+              "pm_valid": 313,
+              "f_calculable": 301,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2013,
+              "eligible": 256,
+              "calendar_days": 365,
+              "coverage": 0.7013698630136986,
+              "pm_valid": 283,
+              "f_calculable": 256,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 225,
+              "calendar_days": 365,
+              "coverage": 0.6164383561643836,
+              "pm_valid": 262,
+              "f_calculable": 226,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2015,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2016,
+              "eligible": 337,
+              "calendar_days": 366,
+              "coverage": 0.9207650273224044,
+              "pm_valid": 347,
+              "f_calculable": 337,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Zarra": {
+    "A": {
+      "calendar_days": 5844,
+      "pm_valid": 5584,
+      "eligible": 5563,
+      "high": 511,
+      "N_high": 33.527772784468816,
+      "scenarios": [
+        {
+          "delta": -2.631899508028562,
+          "annual_change": 0.24175816081297777
+        },
+        {
+          "delta": 2.2712900960857576,
+          "annual_change": -0.20863369388815786
+        }
+      ],
+      "years": [
+        {
+          "year": 2001,
+          "calendar_days": 365,
+          "pm_valid": 295,
+          "f_calculable": 290,
+          "coverage": 0.7945205479452054,
+          "high": 25
+        },
+        {
+          "year": 2002,
+          "calendar_days": 365,
+          "pm_valid": 344,
+          "f_calculable": 344,
+          "coverage": 0.9424657534246575,
+          "high": 30
+        },
+        {
+          "year": 2003,
+          "calendar_days": 365,
+          "pm_valid": 345,
+          "f_calculable": 345,
+          "coverage": 0.9452054794520548,
+          "high": 47
+        },
+        {
+          "year": 2004,
+          "calendar_days": 366,
+          "pm_valid": 356,
+          "f_calculable": 356,
+          "coverage": 0.9726775956284153,
+          "high": 41
+        },
+        {
+          "year": 2005,
+          "calendar_days": 365,
+          "pm_valid": 357,
+          "f_calculable": 357,
+          "coverage": 0.9780821917808219,
+          "high": 3
+        },
+        {
+          "year": 2006,
+          "calendar_days": 365,
+          "pm_valid": 353,
+          "f_calculable": 353,
+          "coverage": 0.9671232876712329,
+          "high": 40
+        },
+        {
+          "year": 2007,
+          "calendar_days": 365,
+          "pm_valid": 343,
+          "f_calculable": 343,
+          "coverage": 0.9397260273972603,
+          "high": 55
+        },
+        {
+          "year": 2008,
+          "calendar_days": 366,
+          "pm_valid": 340,
+          "f_calculable": 328,
+          "coverage": 0.8961748633879781,
+          "high": 32
+        },
+        {
+          "year": 2009,
+          "calendar_days": 365,
+          "pm_valid": 345,
+          "f_calculable": 345,
+          "coverage": 0.9452054794520548,
+          "high": 30
+        },
+        {
+          "year": 2010,
+          "calendar_days": 365,
+          "pm_valid": 349,
+          "f_calculable": 349,
+          "coverage": 0.9561643835616438,
+          "high": 19
+        },
+        {
+          "year": 2011,
+          "calendar_days": 365,
+          "pm_valid": 363,
+          "f_calculable": 363,
+          "coverage": 0.9945205479452055,
+          "high": 8
+        },
+        {
+          "year": 2012,
+          "calendar_days": 366,
+          "pm_valid": 357,
+          "f_calculable": 357,
+          "coverage": 0.9754098360655737,
+          "high": 53
+        },
+        {
+          "year": 2013,
+          "calendar_days": 365,
+          "pm_valid": 361,
+          "f_calculable": 361,
+          "coverage": 0.989041095890411,
+          "high": 10
+        },
+        {
+          "year": 2014,
+          "calendar_days": 365,
+          "pm_valid": 357,
+          "f_calculable": 357,
+          "coverage": 0.9780821917808219,
+          "high": 15
+        },
+        {
+          "year": 2015,
+          "calendar_days": 365,
+          "pm_valid": 360,
+          "f_calculable": 360,
+          "coverage": 0.9863013698630136,
+          "high": 52
+        },
+        {
+          "year": 2016,
+          "calendar_days": 366,
+          "pm_valid": 359,
+          "f_calculable": 355,
+          "coverage": 0.9699453551912568,
+          "high": 51
+        }
+      ]
+    },
+    "B": {
+      "status": "computed",
+      "eligible": 4491,
+      "calendar_days": 4748,
+      "coverage": 0.9458719460825611,
+      "missing_dust_discount": 6,
+      "reference_exceedances": 1,
+      "clipped_reference": 0,
+      "scenarios": [
+        {
+          "delta": -3.08802895796769,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 288,
+              "calendar_days": 365,
+              "coverage": 0.7890410958904109,
+              "pm_valid": 295,
+              "f_calculable": 290,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 344,
+              "calendar_days": 365,
+              "coverage": 0.9424657534246575,
+              "pm_valid": 344,
+              "f_calculable": 344,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2003,
+              "eligible": 345,
+              "calendar_days": 365,
+              "coverage": 0.9452054794520548,
+              "pm_valid": 345,
+              "f_calculable": 345,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2007,
+              "eligible": 342,
+              "calendar_days": 365,
+              "coverage": 0.936986301369863,
+              "pm_valid": 343,
+              "f_calculable": 343,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2008,
+              "eligible": 328,
+              "calendar_days": 366,
+              "coverage": 0.8961748633879781,
+              "pm_valid": 340,
+              "f_calculable": 328,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2009,
+              "eligible": 345,
+              "calendar_days": 365,
+              "coverage": 0.9452054794520548,
+              "pm_valid": 345,
+              "f_calculable": 345,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2010,
+              "eligible": 349,
+              "calendar_days": 365,
+              "coverage": 0.9561643835616438,
+              "pm_valid": 349,
+              "f_calculable": 349,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2011,
+              "eligible": 363,
+              "calendar_days": 365,
+              "coverage": 0.9945205479452055,
+              "pm_valid": 363,
+              "f_calculable": 363,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 357,
+              "calendar_days": 366,
+              "coverage": 0.9754098360655737,
+              "pm_valid": 357,
+              "f_calculable": 357,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2013,
+              "eligible": 361,
+              "calendar_days": 365,
+              "coverage": 0.989041095890411,
+              "pm_valid": 361,
+              "f_calculable": 361,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2014,
+              "eligible": 357,
+              "calendar_days": 365,
+              "coverage": 0.9780821917808219,
+              "pm_valid": 357,
+              "f_calculable": 357,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2015,
+              "eligible": 359,
+              "calendar_days": 365,
+              "coverage": 0.9835616438356164,
+              "pm_valid": 360,
+              "f_calculable": 360,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2016,
+              "eligible": 353,
+              "calendar_days": 366,
+              "coverage": 0.9644808743169399,
+              "pm_valid": 359,
+              "f_calculable": 355,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            }
+          ]
+        },
+        {
+          "delta": 1.731137384387644,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 288,
+              "calendar_days": 365,
+              "coverage": 0.7890410958904109,
+              "pm_valid": 295,
+              "f_calculable": 290,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 344,
+              "calendar_days": 365,
+              "coverage": 0.9424657534246575,
+              "pm_valid": 344,
+              "f_calculable": 344,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2003,
+              "eligible": 345,
+              "calendar_days": 365,
+              "coverage": 0.9452054794520548,
+              "pm_valid": 345,
+              "f_calculable": 345,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2007,
+              "eligible": 342,
+              "calendar_days": 365,
+              "coverage": 0.936986301369863,
+              "pm_valid": 343,
+              "f_calculable": 343,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2008,
+              "eligible": 328,
+              "calendar_days": 366,
+              "coverage": 0.8961748633879781,
+              "pm_valid": 340,
+              "f_calculable": 328,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2009,
+              "eligible": 345,
+              "calendar_days": 365,
+              "coverage": 0.9452054794520548,
+              "pm_valid": 345,
+              "f_calculable": 345,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2010,
+              "eligible": 349,
+              "calendar_days": 365,
+              "coverage": 0.9561643835616438,
+              "pm_valid": 349,
+              "f_calculable": 349,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2011,
+              "eligible": 363,
+              "calendar_days": 365,
+              "coverage": 0.9945205479452055,
+              "pm_valid": 363,
+              "f_calculable": 363,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 357,
+              "calendar_days": 366,
+              "coverage": 0.9754098360655737,
+              "pm_valid": 357,
+              "f_calculable": 357,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2013,
+              "eligible": 361,
+              "calendar_days": 365,
+              "coverage": 0.989041095890411,
+              "pm_valid": 361,
+              "f_calculable": 361,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2014,
+              "eligible": 357,
+              "calendar_days": 365,
+              "coverage": 0.9780821917808219,
+              "pm_valid": 357,
+              "f_calculable": 357,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2015,
+              "eligible": 359,
+              "calendar_days": 365,
+              "coverage": 0.9835616438356164,
+              "pm_valid": 360,
+              "f_calculable": 360,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2016,
+              "eligible": 353,
+              "calendar_days": 366,
+              "coverage": 0.9644808743169399,
+              "pm_valid": 359,
+              "f_calculable": 355,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "El Pinós": {
+    "A": {
+      "calendar_days": 5844,
+      "pm_valid": 2317,
+      "eligible": 2258,
+      "high": 195,
+      "N_high": 31.521257750221437,
+      "scenarios": [
+        {
+          "delta": -2.631899508028562,
+          "annual_change": 0.22728981579520355
+        },
+        {
+          "delta": 2.2712900960857576,
+          "annual_change": -0.19614772751847775
+        }
+      ],
+      "years": [
+        {
+          "year": 2001,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2002,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2003,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2004,
+          "calendar_days": 366,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2005,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2006,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2007,
+          "calendar_days": 365,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2008,
+          "calendar_days": 366,
+          "pm_valid": 0,
+          "f_calculable": 0,
+          "coverage": 0.0,
+          "high": 0
+        },
+        {
+          "year": 2009,
+          "calendar_days": 365,
+          "pm_valid": 17,
+          "f_calculable": 13,
+          "coverage": 0.03561643835616438,
+          "high": 0
+        },
+        {
+          "year": 2010,
+          "calendar_days": 365,
+          "pm_valid": 319,
+          "f_calculable": 314,
+          "coverage": 0.8602739726027397,
+          "high": 7
+        },
+        {
+          "year": 2011,
+          "calendar_days": 365,
+          "pm_valid": 355,
+          "f_calculable": 355,
+          "coverage": 0.9726027397260274,
+          "high": 7
+        },
+        {
+          "year": 2012,
+          "calendar_days": 366,
+          "pm_valid": 293,
+          "f_calculable": 265,
+          "coverage": 0.7240437158469946,
+          "high": 54
+        },
+        {
+          "year": 2013,
+          "calendar_days": 365,
+          "pm_valid": 319,
+          "f_calculable": 311,
+          "coverage": 0.852054794520548,
+          "high": 12
+        },
+        {
+          "year": 2014,
+          "calendar_days": 365,
+          "pm_valid": 333,
+          "f_calculable": 328,
+          "coverage": 0.8986301369863013,
+          "high": 21
+        },
+        {
+          "year": 2015,
+          "calendar_days": 365,
+          "pm_valid": 353,
+          "f_calculable": 353,
+          "coverage": 0.9671232876712329,
+          "high": 52
+        },
+        {
+          "year": 2016,
+          "calendar_days": 366,
+          "pm_valid": 328,
+          "f_calculable": 319,
+          "coverage": 0.8715846994535519,
+          "high": 42
+        }
+      ]
+    },
+    "B": {
+      "status": "computed",
+      "eligible": 2255,
+      "calendar_days": 5844,
+      "coverage": 0.38586584531143053,
+      "missing_dust_discount": 3,
+      "reference_exceedances": 5,
+      "clipped_reference": 2,
+      "scenarios": [
+        {
+          "delta": -3.08802895796769,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2003,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2004,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2005,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2006,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2007,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2008,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2009,
+              "eligible": 13,
+              "calendar_days": 365,
+              "coverage": 0.03561643835616438,
+              "pm_valid": 17,
+              "f_calculable": 13,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2010,
+              "eligible": 314,
+              "calendar_days": 365,
+              "coverage": 0.8602739726027397,
+              "pm_valid": 319,
+              "f_calculable": 314,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2011,
+              "eligible": 355,
+              "calendar_days": 365,
+              "coverage": 0.9726027397260274,
+              "pm_valid": 355,
+              "f_calculable": 355,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 265,
+              "calendar_days": 366,
+              "coverage": 0.7240437158469946,
+              "pm_valid": 293,
+              "f_calculable": 265,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2013,
+              "eligible": 311,
+              "calendar_days": 365,
+              "coverage": 0.852054794520548,
+              "pm_valid": 319,
+              "f_calculable": 311,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 328,
+              "calendar_days": 365,
+              "coverage": 0.8986301369863013,
+              "pm_valid": 333,
+              "f_calculable": 328,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2015,
+              "eligible": 352,
+              "calendar_days": 365,
+              "coverage": 0.9643835616438357,
+              "pm_valid": 353,
+              "f_calculable": 353,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2016,
+              "eligible": 317,
+              "calendar_days": 366,
+              "coverage": 0.8661202185792349,
+              "pm_valid": 328,
+              "f_calculable": 319,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            }
+          ]
+        },
+        {
+          "delta": 1.731137384387644,
+          "change": 0,
+          "per_365": 0.0,
+          "increase": null,
+          "reduction": null,
+          "years": [
+            {
+              "year": 2001,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2002,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2003,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2004,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2005,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2006,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2007,
+              "eligible": 0,
+              "calendar_days": 365,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2008,
+              "eligible": 0,
+              "calendar_days": 366,
+              "coverage": 0.0,
+              "pm_valid": 0,
+              "f_calculable": 0,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2009,
+              "eligible": 13,
+              "calendar_days": 365,
+              "coverage": 0.03561643835616438,
+              "pm_valid": 17,
+              "f_calculable": 13,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2010,
+              "eligible": 314,
+              "calendar_days": 365,
+              "coverage": 0.8602739726027397,
+              "pm_valid": 319,
+              "f_calculable": 314,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2011,
+              "eligible": 355,
+              "calendar_days": 365,
+              "coverage": 0.9726027397260274,
+              "pm_valid": 355,
+              "f_calculable": 355,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2012,
+              "eligible": 265,
+              "calendar_days": 366,
+              "coverage": 0.7240437158469946,
+              "pm_valid": 293,
+              "f_calculable": 265,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2013,
+              "eligible": 311,
+              "calendar_days": 365,
+              "coverage": 0.852054794520548,
+              "pm_valid": 319,
+              "f_calculable": 311,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2014,
+              "eligible": 328,
+              "calendar_days": 365,
+              "coverage": 0.8986301369863013,
+              "pm_valid": 333,
+              "f_calculable": 328,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            },
+            {
+              "year": 2015,
+              "eligible": 352,
+              "calendar_days": 365,
+              "coverage": 0.9643835616438357,
+              "pm_valid": 353,
+              "f_calculable": 353,
+              "observed_change": 0,
+              "complete": true,
+              "change": 0
+            },
+            {
+              "year": 2016,
+              "eligible": 317,
+              "calendar_days": 366,
+              "coverage": 0.8661202185792349,
+              "pm_valid": 328,
+              "f_calculable": 319,
+              "observed_change": 0,
+              "complete": false,
+              "change": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
