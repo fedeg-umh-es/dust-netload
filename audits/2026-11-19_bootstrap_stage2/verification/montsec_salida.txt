@@ -1,0 +1,34 @@
+
+FECHA 2012-08-06 EPISODIO MSC-58.0 f 0.7586206896551724
+ventana 2012-07-22 2012-08-21 dias 31 pm_validos 29 polvo 22 SIN_NAF_no_nulos 7
+PM 8.44302 MM 0.8031445549770719 net nan e nan
+      date stratum       MM  net_q50_w31  e_q50_w31
+2012-08-06    high 0.803145          NaN        NaN
+
+FECHA 2012-08-10 EPISODIO MSC-60.0 f 0.8928571428571429
+ventana 2012-07-26 2012-08-25 dias 31 pm_validos 28 polvo 25 SIN_NAF_no_nulos 3
+PM 28.8815 MM 19.50154606318929 net nan e nan
+      date stratum        MM  net_q50_w31  e_q50_w31
+2012-08-10    high 19.501546          NaN        NaN
+
+FECHA 2012-08-18 EPISODIO MSC-64.0 f 0.7391304347826086
+ventana 2012-08-03 2012-09-02 dias 31 pm_validos 23 polvo 17 SIN_NAF_no_nulos 6
+PM 43.7838 MM 31.25021179684613 net nan e nan
+      date stratum        MM  net_q50_w31  e_q50_w31
+2012-08-18    high 31.250212          NaN        NaN
+2012-08-22    high 20.707635    15.840555   -4.86708
+
+FECHA 2016-06-26 EPISODIO MSC-138.0 f 0.65
+ventana 2016-06-11 2016-07-11 dias 31 pm_validos 20 polvo 13 SIN_NAF_no_nulos 7
+PM 18.6 MM 6.477649924019413 net nan e nan
+      date stratum      MM  net_q50_w31  e_q50_w31
+2016-06-26    high 6.47765          NaN        NaN
+
+Episodios MSC alta: total, con alguna e finita alta, sin e finita alta
+11 8 ['MSC-138.0', 'MSC-58.0', 'MSC-60.0']
+
+Episodios MSC de filas excluidas con alguna fila high/low y e finita
+MSC-58.0 0 
+MSC-60.0 0 
+MSC-64.0 1 2012-08-22:high
+MSC-138.0 0 

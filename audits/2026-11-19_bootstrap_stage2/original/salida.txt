@@ -1,0 +1,31 @@
+INVENTARIO DE EPISODIOS (sin contribución: ninguna fila high/low con e disponible)
+MSC total= 37 con_contribucion= 15 sin_contribucion= 22
+sin_contribucion: MSC-10.0, MSC-120.0, MSC-126.0, MSC-138.0, MSC-150.0, MSC-152.0, MSC-154.0, MSC-24.0, MSC-28.0, MSC-30.0, MSC-34.0, MSC-48.0, MSC-50.0, MSC-52.0, MSC-58.0, MSC-60.0, MSC-66.0, MSC-68.0, MSC-8.0, MSC-84.0, MSC-88.0, MSC-90.0
+MSY total= 67 con_contribucion= 42 sin_contribucion= 25
+sin_contribucion: MSY-242, MSY-250, MSY-252, MSY-270, MSY-310, MSY-314, MSY-316, MSY-328, MSY-330, MSY-344, MSY-346, MSY-360, MSY-364, MSY-366, MSY-374, MSY-410, MSY-420, MSY-422, MSY-426, MSY-430, MSY-438, MSY-452, MSY-466, MSY-468, MSY-472
+
+ actual
+episodios_por_estacion: {'MSC': 37, 'MSY': 67}
+bootstrap_validos: 10000 invalidos: 0
+ci90: [-2.6318995080285603, 2.271290096085757] ci95: [-3.109319693613725, 2.7371560229217224] decision: equivalencia
+MSC selecciones_sin_contribucion_media: 21.9881 min: 10 max: 34 replicas_con_alguna: 10000
+MSY selecciones_sin_contribucion_media: 24.9771 min: 12 max: 42 replicas_con_alguna: 10000
+
+ sin los tres episodios MSC
+episodios_por_estacion: {'MSC': 34, 'MSY': 67}
+bootstrap_validos: 10000 invalidos: 0
+ci90: [-2.6298362726633986, 2.2406093767263355] ci95: [-3.1013786885250556, 2.7027567042224137] decision: equivalencia
+MSC selecciones_sin_contribucion_media: 18.9958 min: 8 max: 29 replicas_con_alguna: 10000
+MSY selecciones_sin_contribucion_media: 24.9902 min: 12 max: 42 replicas_con_alguna: 10000
+
+ solo episodios con filas que aportan
+episodios_por_estacion: {'MSC': 15, 'MSY': 42}
+bootstrap_validos: 10000 invalidos: 0
+ci90: [-2.5930779487231206, 2.2902509182745043] ci95: [-3.055952959773719, 2.758113573891451] decision: equivalencia
+MSC selecciones_sin_contribucion_media: 0.0 min: 0 max: 0 replicas_con_alguna: 0
+MSY selecciones_sin_contribucion_media: 0.0 min: 0 max: 0 replicas_con_alguna: 0
+
+RESULTADO ORIGINAL GUARDADO EN JSON
+{"y": "e_q50_w31", "month_fe": false, "n": {"high": 33, "low": 38}, "delta": -0.15406520078700683, "ci95": [-3.1093196936137235, 2.737156022921721], "ci90": [-2.631899508028562, 2.2712900960857576], "valid_boot": 10000, "decision": "equivalencia"}
+diferencias_actual_vs_guardado_ci90: [ 1.77635684e-15 -4.44089210e-16]
+diferencias_actual_vs_guardado_ci95: [-1.33226763e-15  1.33226763e-15]
