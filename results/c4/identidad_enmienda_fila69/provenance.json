@@ -1,0 +1,38 @@
+{
+  "inputs_sha256": {
+    "data/raw/querol/Supplementary net dust contributions Spain.xlsx": "45ec917871e1ba046cce141c123d1d325c2474a154ac8afbcc0a0bdf22fe74eb",
+    "results/stage2/results.json": "128e860c4278562f67c89b2431ccf35fda288860620be0dfcb066c10dd42aec2",
+    "notas/aclaracion_C4_v0.6.md": "e81b6d4bf988e2095f54e060dd8ee6ddf5826905789e5fc0d2fb0465ee635178",
+    "analysis_real.py": "e995dd3f97045e77acad080c181030023dbf9a9ec53c1504182ea1b4e2d7f4c2",
+    "validation_external/pipeline.py": "b3c3ed4ef1ca849b1363b547f9c7c7245f36e3c9a5397735fb36df8717aa0324"
+  },
+  "rule_commit": "005da88",
+  "source_commit": "d19a795e3b88c735598a7df612b6c3a885cfe7b4",
+  "amendment_decisiones_row": 69,
+  "B_target_periods": {
+    "Víznar": [
+      "2001-2003",
+      "2007-2016"
+    ],
+    "Níjar": [
+      "2001-2003",
+      "2007-2016"
+    ],
+    "Alcornocales": [
+      "2001-2016"
+    ],
+    "Zarra": [
+      "2001-2003",
+      "2007-2016"
+    ],
+    "El Pinós": [
+      "2001-2016"
+    ]
+  },
+  "window_context": "full original daily calendar before target-date selection",
+  "script_sha256": "ab2d22145481a26979ff1cde59db4b90fd64e0f25fbfccecd08301d29f111011",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "phase": "identity"
+}

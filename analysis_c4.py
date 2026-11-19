@@ -1,11 +1,13 @@
 """C4 v0.6. Default: identity check. --scenarios additionally computes A and gated B.
 
-Run with .venv/bin/python analysis_c4.py --out <new scratch directory>.
+Run with .venv/bin/python analysis_c4.py --out <new output directory>.
+--amended-period checks the B gate under DECISIONES row 69 (identity only).
 All stations undergo the identity check before any scenario is evaluated.
 """
 import argparse
 import hashlib
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -31,6 +33,14 @@ SHEETS = {
     "E Iberia": {"Zarra": "Zarra PM10", "El Pinós": "El Pinós PM10"},
 }
 PERIOD = pd.date_range("2001-01-01", "2016-12-31", freq="D")
+RESTRICTED_STATIONS = {"Víznar", "Níjar", "Zarra"}
+
+
+def identity_period(daily, station, amended):
+    """Select target dates after windows were built on the original calendar."""
+    if amended and station in RESTRICTED_STATIONS:
+        return daily.loc[~daily.index.year.isin([2004, 2005, 2006])]
+    return daily
 
 
 def load_station(region, name):
@@ -98,12 +108,18 @@ def write_json(path, obj):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, required=True, help="new directory outside repository")
+    parser.add_argument("--out", type=Path, required=True,
+                        help="new directory in results/c4 or outside repository")
     parser.add_argument("--scenarios", action="store_true")
+    parser.add_argument("--amended-period", action="store_true",
+                        help="repeat identity gate with the row-69 B date exclusions")
     args = parser.parse_args()
     out = args.out.resolve()
-    if out.is_relative_to(ROOT) or out.exists():
-        parser.error("select a new output directory outside the repository")
+    if out.exists() or (out.is_relative_to(ROOT) and
+                        not out.is_relative_to(ROOT / "results/c4")):
+        parser.error("select a new directory in results/c4 or outside the repository")
+    if args.amended_period and args.scenarios:
+        parser.error("--amended-period currently supports the identity phase only")
     for name, expected in EXPECTED.items():
         actual = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
         if actual != expected:
@@ -113,7 +129,8 @@ def main():
         region = ar._read_region(ROOT / BOOK, sheet)
         for station, name in mapping.items():
             stations[station] = load_station(region, name)
-            checks[station], detail = identity(stations[station])
+            target = identity_period(stations[station], station, args.amended_period)
+            checks[station], detail = identity(target)
             exceptions.append(detail.assign(station=station))
     out.mkdir(parents=True)
     table = pd.DataFrame.from_dict(checks, orient="index").rename_axis("station")
@@ -121,6 +138,13 @@ def main():
     pd.concat(exceptions).to_csv(out / "identity_exceptions.csv", index_label="date")
     print(table.to_string())
     write_json(out / "provenance.json", {"inputs_sha256": EXPECTED, "rule_commit": "005da88",
+               "source_commit": subprocess.check_output(
+                   ["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip(),
+               "amendment_decisiones_row": 69 if args.amended_period else None,
+               "B_target_periods": {station: (["2001-2003", "2007-2016"]
+                   if args.amended_period and station in RESTRICTED_STATIONS
+                   else ["2001-2016"]) for station in stations},
+               "window_context": "full original daily calendar before target-date selection",
                "script_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                "python": sys.version, "numpy": np.__version__, "pandas": pd.__version__,
                "phase": "scenarios" if args.scenarios else "identity"})
