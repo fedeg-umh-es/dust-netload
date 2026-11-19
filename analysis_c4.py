@@ -1,0 +1,134 @@
+"""C4 v0.6. Default: identity check. --scenarios additionally computes A and gated B.
+
+Run with .venv/bin/python analysis_c4.py --out <new scratch directory>.
+All stations undergo the identity check before any scenario is evaluated.
+"""
+import argparse
+import hashlib
+import json
+import sys
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+import numpy as np
+import pandas as pd
+
+import analysis_real as ar
+from validation_external.pipeline import netload
+
+ROOT = Path(__file__).resolve().parent
+BOOK = "data/raw/querol/Supplementary net dust contributions Spain.xlsx"
+RESULTS = "results/stage2/results.json"
+EXPECTED = {
+    BOOK: "45ec917871e1ba046cce141c123d1d325c2474a154ac8afbcc0a0bdf22fe74eb",
+    RESULTS: "128e860c4278562f67c89b2431ccf35fda288860620be0dfcb066c10dd42aec2",
+    "notas/aclaracion_C4_v0.6.md": "e81b6d4bf988e2095f54e060dd8ee6ddf5826905789e5fc0d2fb0465ee635178",
+    "analysis_real.py": "e995dd3f97045e77acad080c181030023dbf9a9ec53c1504182ea1b4e2d7f4c2",
+    "validation_external/pipeline.py": "b3c3ed4ef1ca849b1363b547f9c7c7245f36e3c9a5397735fb36df8717aa0324",
+}
+SHEETS = {
+    "SE Iberia": {"Víznar": "Viznar PM10", "Níjar": "Níjar", "Alcornocales": "Alcornocales"},
+    "E Iberia": {"Zarra": "Zarra PM10", "El Pinós": "El Pinós PM10"},
+}
+PERIOD = pd.date_range("2001-01-01", "2016-12-31", freq="D")
+
+
+def load_station(region, name):
+    # Compute both moving windows on the whole sheet before selecting target dates.
+    daily = ar.station_series(region, name)[["pm", "dust", "f"]].copy()
+    daily["published"] = region[("Net dust load", name)]
+    _, daily["rebuilt"] = netload(daily.pm, daily.dust, clip=True)
+    daily = daily.reindex(PERIOD)
+    daily["dust"] = daily.dust.eq(True)
+    return daily
+
+
+def identity(daily):
+    dust = daily.loc[daily.dust, ["published", "rebuilt"]].copy()
+    comparable = dust.notna().all(axis=1)
+    diff = (dust.published - dust.rebuilt).abs()
+    same = comparable & diff.le(1e-6)
+    n, hits = int(comparable.sum()), int(same.sum())
+    return {
+        "dust": len(dust), "comparable": n, "identical": hits, "different": n - hits,
+        "missing_published": int(dust.published.isna().sum()),
+        "missing_rebuilt": int(dust.rebuilt.isna().sum()),
+        "pass_B": n > 0 and 10 * hits >= 9 * n,
+    }, dust.loc[~same].assign(abs_diff=diff)
+
+
+def scenarios(daily, passed, frozen):
+    eligible = daily.loc[daily.pm.notna() & daily.f.notna()]
+    high = eligible.dust & eligible.f.ge(ar.F_HIGH)
+    share = float(high.mean()) if len(high) else None
+    a = {"eligible": len(eligible), "high": int(high.sum()),
+         "N_high": None if share is None else 365 * share,
+         "scenarios": [{"delta": d, "annual_change": None if share is None else -d * share}
+                       for d in frozen["primary"]["ci90"]]}
+    if not passed:
+        return {"A": a, "B": {"status": "identity_gate_failed"}}
+    base = eligible.published.where(eligible.dust, 0.0).dropna()
+    pm = eligible.pm.loc[base.index]
+    reference = base.clip(upper=pm).clip(lower=0)
+    ref_above = (pm - reference).gt(45)
+    b = {"status": "computed", "eligible": len(base), "calendar_days": len(daily),
+         "clipped_reference": int((base != reference).sum()), "scenarios": []}
+    for d in frozen["secondary"]["q40"]["ci90"]:
+        shifted = base.where(~high.loc[base.index], base - d).clip(upper=pm).clip(lower=0)
+        changes = (pm - shifted).gt(45).astype(int) - ref_above.astype(int)
+        years = []
+        for year, calendar in daily.groupby(daily.index.year):
+            obs = changes.loc[changes.index.year == year]
+            complete = 10 * len(obs) >= 9 * len(calendar)
+            years.append({"year": int(year), "eligible": len(obs), "calendar_days": len(calendar),
+                          "complete": complete, "change": int(obs.sum()) if complete else None})
+        qualified = [y["change"] for y in years if y["complete"]]
+        total = int(changes.sum())
+        b["scenarios"].append({
+            "delta": d, "change": total, "per_365": 365 * total / len(base) if len(base) else None,
+            "increase": max((v for v in qualified if v > 0), default=None),
+            "reduction": min((v for v in qualified if v < 0), default=None), "years": years,
+        })
+    return {"A": a, "B": b}
+
+
+def write_json(path, obj):
+    path.write_text(json.dumps(obj, ensure_ascii=False, indent=2, allow_nan=False) + "\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, required=True, help="new directory outside repository")
+    parser.add_argument("--scenarios", action="store_true")
+    args = parser.parse_args()
+    out = args.out.resolve()
+    if out.is_relative_to(ROOT) or out.exists():
+        parser.error("select a new output directory outside the repository")
+    for name, expected in EXPECTED.items():
+        actual = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
+        if actual != expected:
+            raise ValueError(f"Input hash mismatch: {name}")
+    stations, checks, exceptions = {}, {}, []
+    for sheet, mapping in SHEETS.items():
+        region = ar._read_region(ROOT / BOOK, sheet)
+        for station, name in mapping.items():
+            stations[station] = load_station(region, name)
+            checks[station], detail = identity(stations[station])
+            exceptions.append(detail.assign(station=station))
+    out.mkdir(parents=True)
+    table = pd.DataFrame.from_dict(checks, orient="index").rename_axis("station")
+    table.to_csv(out / "identity.csv")
+    pd.concat(exceptions).to_csv(out / "identity_exceptions.csv", index_label="date")
+    print(table.to_string())
+    write_json(out / "provenance.json", {"inputs_sha256": EXPECTED, "rule_commit": "005da88",
+               "script_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+               "python": sys.version, "numpy": np.__version__, "pandas": pd.__version__,
+               "phase": "scenarios" if args.scenarios else "identity"})
+    if args.scenarios:
+        frozen = json.loads((ROOT / RESULTS).read_text())
+        write_json(out / "scenarios.json", {s: scenarios(t, checks[s]["pass_B"], frozen)
+                                              for s, t in stations.items()})
+
+
+if __name__ == "__main__":
+    main()
