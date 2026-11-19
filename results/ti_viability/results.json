@@ -1,0 +1,840 @@
+{
+  "rule": "DECISIONES row 73",
+  "seed": 20261015,
+  "replicates": 10000,
+  "notes": [
+    "Stage 2 validation rows and episode IDs are taken directly from the frozen samples CSV.",
+    "Calibration includes all dated dust-day chemistry rows with valid MM and predictors, irrespective of f.",
+    "Source element values must be finite and non-negative. Explicitly censored values are excluded. No additional detection limits are inferred.",
+    "Ti uses the source unit ng/m³; Fe and MM use µg/m³.",
+    "Bootstrap conditions on fitted coefficients and monthly backgrounds. Eligible mid-only episodes can be drawn and contribute no rows to either contrast stratum.",
+    "Sensitivity with Fe is non-decisional."
+  ],
+  "backgrounds": {
+    "MSY": {
+      "Ti": {
+        "months": [
+          {
+            "month": 1,
+            "valid_samples": 75,
+            "median": 4.388458629807293
+          },
+          {
+            "month": 2,
+            "valid_samples": 52,
+            "median": 3.6100504536744245
+          },
+          {
+            "month": 3,
+            "valid_samples": 61,
+            "median": 7.075008188666885
+          },
+          {
+            "month": 4,
+            "valid_samples": 53,
+            "median": 6.148530336188433
+          },
+          {
+            "month": 5,
+            "valid_samples": 38,
+            "median": 9.142011352742355
+          },
+          {
+            "month": 6,
+            "valid_samples": 52,
+            "median": 10.812747643374244
+          },
+          {
+            "month": 7,
+            "valid_samples": 54,
+            "median": 11.301640187976961
+          },
+          {
+            "month": 8,
+            "valid_samples": 50,
+            "median": 10.250787688463301
+          },
+          {
+            "month": 9,
+            "valid_samples": 44,
+            "median": 8.648109571811279
+          },
+          {
+            "month": 10,
+            "valid_samples": 43,
+            "median": 7.449630033428177
+          },
+          {
+            "month": 11,
+            "valid_samples": 40,
+            "median": 5.338939076762774
+          },
+          {
+            "month": 12,
+            "valid_samples": 40,
+            "median": 3.450444965253217
+          }
+        ],
+        "non_dust_quality": {
+          "valid": 602,
+          "negative": 6
+        }
+      },
+      "Fe": {
+        "months": [
+          {
+            "month": 1,
+            "valid_samples": 78,
+            "median": 0.044980289612837926
+          },
+          {
+            "month": 2,
+            "valid_samples": 53,
+            "median": 0.040439438186622156
+          },
+          {
+            "month": 3,
+            "valid_samples": 61,
+            "median": 0.07996825519297647
+          },
+          {
+            "month": 4,
+            "valid_samples": 53,
+            "median": 0.07885658645152316
+          },
+          {
+            "month": 5,
+            "valid_samples": 38,
+            "median": 0.11912883943582574
+          },
+          {
+            "month": 6,
+            "valid_samples": 53,
+            "median": 0.1279571388811578
+          },
+          {
+            "month": 7,
+            "valid_samples": 54,
+            "median": 0.16591054351951223
+          },
+          {
+            "month": 8,
+            "valid_samples": 50,
+            "median": 0.1259252825884791
+          },
+          {
+            "month": 9,
+            "valid_samples": 44,
+            "median": 0.11766708404479845
+          },
+          {
+            "month": 10,
+            "valid_samples": 43,
+            "median": 0.09882994588142854
+          },
+          {
+            "month": 11,
+            "valid_samples": 40,
+            "median": 0.06880106839711947
+          },
+          {
+            "month": 12,
+            "valid_samples": 40,
+            "median": 0.04057607892890712
+          }
+        ],
+        "non_dust_quality": {
+          "valid": 607,
+          "negative": 1
+        }
+      }
+    },
+    "MSC": {
+      "Ti": {
+        "months": [
+          {
+            "month": 1,
+            "valid_samples": 39,
+            "median": 1.3955715675182105
+          },
+          {
+            "month": 2,
+            "valid_samples": 21,
+            "median": 2.66060628896569
+          },
+          {
+            "month": 3,
+            "valid_samples": 39,
+            "median": 3.102269117763836
+          },
+          {
+            "month": 4,
+            "valid_samples": 39,
+            "median": 8.674809417930595
+          },
+          {
+            "month": 5,
+            "valid_samples": 20,
+            "median": 7.9525217668063375
+          },
+          {
+            "month": 6,
+            "valid_samples": 27,
+            "median": 9.787263626251388
+          },
+          {
+            "month": 7,
+            "valid_samples": 52,
+            "median": 9.4001088393857
+          },
+          {
+            "month": 8,
+            "valid_samples": 48,
+            "median": 15.100421953229667
+          },
+          {
+            "month": 9,
+            "valid_samples": 21,
+            "median": 7.4767264137835205
+          },
+          {
+            "month": 10,
+            "valid_samples": 26,
+            "median": 4.919020326964002
+          },
+          {
+            "month": 11,
+            "valid_samples": 20,
+            "median": 2.6359515659458097
+          },
+          {
+            "month": 12,
+            "valid_samples": 30,
+            "median": 2.0278389613441443
+          }
+        ],
+        "non_dust_quality": {
+          "valid": 382,
+          "negative": 4,
+          "missing": 2
+        }
+      },
+      "Fe": {
+        "months": [
+          {
+            "month": 1,
+            "valid_samples": 31,
+            "median": 0.013376526557801843
+          },
+          {
+            "month": 2,
+            "valid_samples": 20,
+            "median": 0.01532349527030713
+          },
+          {
+            "month": 3,
+            "valid_samples": 39,
+            "median": 0.03060997637904683
+          },
+          {
+            "month": 4,
+            "valid_samples": 39,
+            "median": 0.09982227252869458
+          },
+          {
+            "month": 5,
+            "valid_samples": 20,
+            "median": 0.05164148506233797
+          },
+          {
+            "month": 6,
+            "valid_samples": 27,
+            "median": 0.11006674082313679
+          },
+          {
+            "month": 7,
+            "valid_samples": 54,
+            "median": 0.1104491297726731
+          },
+          {
+            "month": 8,
+            "valid_samples": 48,
+            "median": 0.1512689549856306
+          },
+          {
+            "month": 9,
+            "valid_samples": 21,
+            "median": 0.08299291371404752
+          },
+          {
+            "month": 10,
+            "valid_samples": 26,
+            "median": 0.06023491931161793
+          },
+          {
+            "month": 11,
+            "valid_samples": 21,
+            "median": 0.027105921601334446
+          },
+          {
+            "month": 12,
+            "valid_samples": 22,
+            "median": 0.019907819301896314
+          }
+        ],
+        "non_dust_quality": {
+          "valid": 368,
+          "negative": 20
+        }
+      }
+    }
+  },
+  "transfers": {
+    "MSY_to_MSC": {
+      "Ti": {
+        "training_quality": {
+          "sequential": {
+            "high": {
+              "usable": 23
+            },
+            "low": {
+              "usable": 29
+            },
+            "mid": {
+              "usable": 53
+            },
+            "unclassified": {
+              "usable": 10
+            }
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 23
+              },
+              "low": {
+                "valid": 29
+              },
+              "mid": {
+                "valid": 53
+              },
+              "unclassified": {
+                "valid": 10
+              }
+            }
+          }
+        },
+        "receiver_quality": {
+          "sequential": {
+            "high": {
+              "usable": 10,
+              "non_finite_MM_error": 4
+            },
+            "low": {
+              "usable": 9
+            },
+            "mid": {
+              "usable": 41
+            },
+            "unclassified": {}
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 14
+              },
+              "low": {
+                "valid": 9
+              },
+              "mid": {
+                "valid": 41
+              },
+              "unclassified": {}
+            }
+          }
+        },
+        "training_n": 115,
+        "receiver_n": 60,
+        "decision": "equivalence_not_demonstrated",
+        "delta_MM_before_restriction": -1.5355321745362016,
+        "delta_MM_after_restriction": -1.5355321745362016,
+        "coefficients": {
+          "intercept": 2.34908502043268,
+          "Ti": 0.2071710981898274
+        },
+        "predicted_n": 64,
+        "negative_predictions": 0,
+        "extrapolation": {
+          "Ti": {
+            "training_min": -5.154475969493706,
+            "training_max": 339.7900822146711,
+            "below": 1,
+            "above": 2
+          }
+        },
+        "rmse": 4.949579006093898,
+        "bias": 0.561384485854964,
+        "D_r": -1.1201490469611564,
+        "delta_proxy": -0.4153831275750446,
+        "strata": {
+          "high": {
+            "rows": 10,
+            "episodes": 8
+          },
+          "low": {
+            "rows": 9,
+            "episodes": 7
+          },
+          "mid": {
+            "rows": 41,
+            "episodes": 22
+          },
+          "unclassified": {
+            "rows": 0,
+            "episodes": 0
+          }
+        },
+        "valid_replicates": 9992,
+        "ci90": {
+          "D_r": [
+            -2.902942253933915,
+            0.657489667008784
+          ],
+          "delta_MM": [
+            -7.309927894114988,
+            3.9684287216496483
+          ],
+          "delta_proxy": [
+            -6.539354763736435,
+            5.600419311867802
+          ]
+        }
+      },
+      "Ti_Fe_sensitivity": {
+        "training_quality": {
+          "sequential": {
+            "high": {
+              "usable": 23
+            },
+            "low": {
+              "usable": 29
+            },
+            "mid": {
+              "usable": 53
+            },
+            "unclassified": {
+              "usable": 10
+            }
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 23
+              },
+              "low": {
+                "valid": 29
+              },
+              "mid": {
+                "valid": 53
+              },
+              "unclassified": {
+                "valid": 10
+              }
+            },
+            "Fe": {
+              "high": {
+                "valid": 23
+              },
+              "low": {
+                "valid": 29
+              },
+              "mid": {
+                "valid": 53
+              },
+              "unclassified": {
+                "valid": 10
+              }
+            }
+          }
+        },
+        "receiver_quality": {
+          "sequential": {
+            "high": {
+              "usable": 10,
+              "non_finite_MM_error": 4
+            },
+            "low": {
+              "usable": 9
+            },
+            "mid": {
+              "usable": 41
+            },
+            "unclassified": {}
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 14
+              },
+              "low": {
+                "valid": 9
+              },
+              "mid": {
+                "valid": 41
+              },
+              "unclassified": {}
+            },
+            "Fe": {
+              "high": {
+                "valid": 14
+              },
+              "low": {
+                "valid": 9
+              },
+              "mid": {
+                "valid": 41
+              },
+              "unclassified": {}
+            }
+          }
+        },
+        "training_n": 115,
+        "receiver_n": 60,
+        "decision": "equivalence_not_demonstrated",
+        "delta_MM_before_restriction": -1.5355321745362016,
+        "delta_MM_after_restriction": -1.5355321745362016,
+        "coefficients": {
+          "intercept": 2.227391092063878,
+          "Ti": 0.16598067378881642,
+          "Fe": 4.41065992109999
+        },
+        "predicted_n": 64,
+        "negative_predictions": 0,
+        "extrapolation": {
+          "Ti": {
+            "training_min": -5.154475969493706,
+            "training_max": 339.7900822146711,
+            "below": 1,
+            "above": 2
+          },
+          "Fe": {
+            "training_min": -0.0780223814934238,
+            "training_max": 3.3901569186595966,
+            "below": 1,
+            "above": 1
+          }
+        },
+        "rmse": 4.366687258904505,
+        "bias": 0.2650095436709256,
+        "D_r": -1.0816508411372276,
+        "delta_proxy": -0.45388133339897435,
+        "strata": {
+          "high": {
+            "rows": 10,
+            "episodes": 8
+          },
+          "low": {
+            "rows": 9,
+            "episodes": 7
+          },
+          "mid": {
+            "rows": 41,
+            "episodes": 22
+          },
+          "unclassified": {
+            "rows": 0,
+            "episodes": 0
+          }
+        },
+        "valid_replicates": 9992,
+        "ci90": {
+          "D_r": [
+            -2.7879911056699593,
+            0.6673170033298068
+          ],
+          "delta_MM": [
+            -7.309927894114988,
+            3.9684287216496483
+          ],
+          "delta_proxy": [
+            -6.5102300679707,
+            5.463695144679576
+          ]
+        }
+      }
+    },
+    "MSC_to_MSY": {
+      "Ti": {
+        "training_quality": {
+          "sequential": {
+            "high": {
+              "usable": 14
+            },
+            "low": {
+              "usable": 9
+            },
+            "mid": {
+              "usable": 41
+            },
+            "unclassified": {
+              "usable": 15
+            }
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 14
+              },
+              "low": {
+                "valid": 9
+              },
+              "mid": {
+                "valid": 41
+              },
+              "unclassified": {
+                "valid": 15
+              }
+            }
+          }
+        },
+        "receiver_quality": {
+          "sequential": {
+            "high": {
+              "usable": 23
+            },
+            "low": {
+              "usable": 29
+            },
+            "mid": {
+              "usable": 53
+            },
+            "unclassified": {}
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 23
+              },
+              "low": {
+                "valid": 29
+              },
+              "mid": {
+                "valid": 53
+              },
+              "unclassified": {}
+            }
+          }
+        },
+        "training_n": 79,
+        "receiver_n": 105,
+        "decision": "pass",
+        "delta_MM_before_restriction": 0.3560954113132241,
+        "delta_MM_after_restriction": 0.3560954113132241,
+        "coefficients": {
+          "intercept": 3.95936089232476,
+          "Ti": 0.17053969230019286
+        },
+        "predicted_n": 105,
+        "negative_predictions": 0,
+        "extrapolation": {
+          "Ti": {
+            "training_min": -10.477968718391113,
+            "training_max": 438.9608649945832,
+            "below": 0,
+            "above": 0
+          }
+        },
+        "rmse": 2.301849969063212,
+        "bias": 0.3858066405145412,
+        "D_r": -0.872105299449135,
+        "delta_proxy": 1.2282007107623587,
+        "strata": {
+          "high": {
+            "rows": 23,
+            "episodes": 16
+          },
+          "low": {
+            "rows": 29,
+            "episodes": 26
+          },
+          "mid": {
+            "rows": 53,
+            "episodes": 27
+          },
+          "unclassified": {
+            "rows": 0,
+            "episodes": 0
+          }
+        },
+        "valid_replicates": 10000,
+        "ci90": {
+          "D_r": [
+            -1.9675307909316027,
+            0.01273970436736028
+          ],
+          "delta_MM": [
+            -2.383312109714156,
+            2.9738558001612745
+          ],
+          "delta_proxy": [
+            -1.327032492706526,
+            3.75655729683545
+          ]
+        }
+      },
+      "Ti_Fe_sensitivity": {
+        "training_quality": {
+          "sequential": {
+            "high": {
+              "usable": 14
+            },
+            "low": {
+              "usable": 9
+            },
+            "mid": {
+              "usable": 41
+            },
+            "unclassified": {
+              "usable": 15
+            }
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 14
+              },
+              "low": {
+                "valid": 9
+              },
+              "mid": {
+                "valid": 41
+              },
+              "unclassified": {
+                "valid": 15
+              }
+            },
+            "Fe": {
+              "high": {
+                "valid": 14
+              },
+              "low": {
+                "valid": 9
+              },
+              "mid": {
+                "valid": 41
+              },
+              "unclassified": {
+                "valid": 15
+              }
+            }
+          }
+        },
+        "receiver_quality": {
+          "sequential": {
+            "high": {
+              "usable": 23
+            },
+            "low": {
+              "usable": 29
+            },
+            "mid": {
+              "usable": 53
+            },
+            "unclassified": {}
+          },
+          "element_flags": {
+            "Ti": {
+              "high": {
+                "valid": 23
+              },
+              "low": {
+                "valid": 29
+              },
+              "mid": {
+                "valid": 53
+              },
+              "unclassified": {}
+            },
+            "Fe": {
+              "high": {
+                "valid": 23
+              },
+              "low": {
+                "valid": 29
+              },
+              "mid": {
+                "valid": 53
+              },
+              "unclassified": {}
+            }
+          }
+        },
+        "training_n": 79,
+        "receiver_n": 105,
+        "decision": "pass",
+        "delta_MM_before_restriction": 0.3560954113132241,
+        "delta_MM_after_restriction": 0.3560954113132241,
+        "coefficients": {
+          "intercept": 3.322248092586543,
+          "Ti": -0.07212427912855744,
+          "Fe": 29.748839314310874
+        },
+        "predicted_n": 105,
+        "negative_predictions": 0,
+        "extrapolation": {
+          "Ti": {
+            "training_min": -10.477968718391113,
+            "training_max": 438.9608649945832,
+            "below": 0,
+            "above": 0
+          },
+          "Fe": {
+            "training_min": -0.11657763129263837,
+            "training_max": 3.939940028578949,
+            "below": 0,
+            "above": 0
+          }
+        },
+        "rmse": 5.299170888313993,
+        "bias": 1.8632100275099803,
+        "D_r": 0.33855348514946615,
+        "delta_proxy": 0.017541926163758118,
+        "strata": {
+          "high": {
+            "rows": 23,
+            "episodes": 16
+          },
+          "low": {
+            "rows": 29,
+            "episodes": 26
+          },
+          "mid": {
+            "rows": 53,
+            "episodes": 27
+          },
+          "unclassified": {
+            "rows": 0,
+            "episodes": 0
+          }
+        },
+        "valid_replicates": 10000,
+        "ci90": {
+          "D_r": [
+            -0.872011004342485,
+            1.8035820262070867
+          ],
+          "delta_MM": [
+            -2.383312109714156,
+            2.9738558001612745
+          ],
+          "delta_proxy": [
+            -2.93933518695288,
+            2.733107701300262
+          ]
+        }
+      }
+    }
+  },
+  "joint_decision": "regional_viability_not_demonstrated",
+  "Elche": "excluded_from_primary_analysis_under_row_73"
+}
