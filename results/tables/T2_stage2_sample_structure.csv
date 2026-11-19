@@ -1,0 +1,10 @@
+station,stratum,samples,samples_with_finite_error,episodes,episodes_with_finite_error,in_contrast
+Montseny,high,23,23,16,16,True
+Montseny,low,29,29,26,26,True
+Montseny,mid,53,53,27,27,False
+Montsec,high,14,10,11,8,True
+Montsec,low,9,9,7,7,True
+Montsec,mid,41,41,22,22,False
+Both,high,37,33,27,24,True
+Both,low,38,38,33,33,True
+Both,mid,94,94,49,49,False
