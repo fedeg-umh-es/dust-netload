@@ -21,7 +21,7 @@ rows = [("Chemistry (Montseny, Montsec)", "Primary", s2["primary"]),
         ("Chemistry (Montseny, Montsec)", "April–September", s2["warm_season"]),
         ("Chemistry (Montseny, Montsec)", "Month-adjusted", s2["month_adjusted"])]
 rows += [("CAMS, 7 stations", NAMES[m], s3["models"][m]["primary"]) for m in NAMES]
-rows += [("CAMS, 27 stations", NAMES[m], s3["sensitivity_27"]["models"][m]["primary"]) for m in NAMES]
+rows += [("CAMS, 27 stations (sensitivity)", NAMES[m], s3["sensitivity_27"]["models"][m]["primary"]) for m in NAMES]
 
 fig, ax = plt.subplots(figsize=(7.2, 5.6))
 y, ticks, labels, prev = 0, [], [], None
@@ -33,16 +33,18 @@ for grp, lab, r in rows:
     ax.plot(r["ci95"], [y, y], color="0.25", lw=1)
     ax.plot(r["ci90"], [y, y], color="0.1", lw=3.2, solid_capstyle="butt")
     ax.plot(r["delta"], y, "o", ms=5, mfc="white", mec="black", zorder=3)
-    ax.text(9.3, y, f"{r['delta']:+.2f}  {CAT[r['decision']]}", va="center", fontsize=8)
+    delta_label = f"{r['delta']:+.2f}".replace("-", "−")
+    ax.text(9.3, y, f"{delta_label}  {CAT[r['decision']]}", va="center", fontsize=8)
     ticks.append(y); labels.append(f"{lab} (n {r['n']['high']}/{r['n']['low']})"); y -= 1
 ax.axvspan(-5, 5, color="0.92", zorder=0); ax.axvline(0, color="0.5", lw=0.8)
 ax.set_yticks(ticks); ax.set_yticklabels(labels, fontsize=8)
 ax.set_xlim(-12.5, 9); ax.set_ylim(y + 0.3, 0.7)
-ax.set_xlabel("Δ, station-adjusted difference in mean error, f ≥ 0.4 vs f ≤ 0.2 (µg m$^{-3}$ per dust day)")
+ax.set_xlabel("Δ, adjusted mean error difference (µg m$^{-3}$ per dust day)")
 for sp in ("top", "right", "left"): ax.spines[sp].set_visible(False)
 ax.tick_params(axis="y", length=0)
-fig.text(0.01, 0.01, "Thick bar: 90% CI; thin bar: 95% CI. Shaded band: pre-specified margin ±5 µg m$^{-3}$ per dust day.", fontsize=7)
-fig.tight_layout(rect=(0, 0.03, 0.88, 1))
+fig.text(0.01, 0.01, "n is shown as high/low (f ≥ 0.4 / f ≤ 0.2). Thick bar: 90% CI; thin bar: 95% CI.\n"
+         "Shaded band: pre-specified margin ±5 µg m$^{-3}$ per dust day.", fontsize=7)
+fig.tight_layout(rect=(0, 0.06, 0.88, 1))
 out = ROOT / "results/figures"
 for ext in ("pdf", "png"):
     fig.savefig(out / f"F4_forest.{ext}", dpi=300, bbox_inches="tight")
