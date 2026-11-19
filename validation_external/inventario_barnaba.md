@@ -25,7 +25,7 @@ Fuentes leídas el 2026-11-18: Barnaba et al. 2017 (Atmos. Environ. 161:288–30
 
 ## Petición prevista a la autora
 
-Contacto que figura en Barnaba 2022: f.barnaba@isac.cnr.it (CNR-ISAC). Ítems a pedir: 2, 3, 4 y 8. La decisión de escribir y el texto del correo corresponden a Fede; no se ha enviado nada.
+Contacto que figura en Barnaba 2022: f.barnaba@isac.cnr.it (CNR-ISAC). Ítems a pedir: 2, 3, 4 y 8. La decisión de escribir y el texto del correo corresponden a Fede. **Enviado por Fede el 2026-11-18** (asunto «DIAPASON PM₁₀ background calculation during multi-day dust episodes»), con las preguntas sobre anclaje por episodio o por día, días interiores sin días limpios, mínimo y bilateralidad, convención del P50, negativos y un ejemplo numérico. Respuesta: pendiente.
 
 ## Reconciliación de la fila 62 con la sensibilidad de 7 días de la etapa 2 (2026-11-18)
 
