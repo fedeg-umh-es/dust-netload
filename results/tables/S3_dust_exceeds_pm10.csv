@@ -1,0 +1,9 @@
+model,stratum,n_primary,flagged_dust_days_total,flagged_in_primary_excluded,n_after_exclusion,percent_of_n_primary_excluded,marked_days_total,json_path_primary,json_path_excl
+EMEP,high,1429,0,0,1429,0.0000000000,4351,models.emep.primary.n.high,models.emep.excl_dust_gt_pm10.n.high
+EMEP,low,860,0,0,860,0.0000000000,4351,models.emep.primary.n.low,models.emep.excl_dust_gt_pm10.n.low
+CHIMERE,high,1733,100,58,1675,3.3467974611,4351,models.chimere.primary.n.high,models.chimere.excl_dust_gt_pm10.n.high
+CHIMERE,low,648,5,5,643,0.7716049383,4351,models.chimere.primary.n.low,models.chimere.excl_dust_gt_pm10.n.low
+SILAM,high,1793,335,258,1535,14.3892916899,4351,models.silam.primary.n.high,models.silam.excl_dust_gt_pm10.n.high
+SILAM,low,769,64,64,705,8.3224967490,4351,models.silam.primary.n.low,models.silam.excl_dust_gt_pm10.n.low
+LOTOS-EUROS,high,1760,64,55,1705,3.1250000000,4351,models.lotos.primary.n.high,models.lotos.excl_dust_gt_pm10.n.high
+LOTOS-EUROS,low,751,10,10,741,1.3315579228,4351,models.lotos.primary.n.low,models.lotos.excl_dust_gt_pm10.n.low
