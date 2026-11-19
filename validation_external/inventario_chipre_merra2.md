@@ -27,6 +27,15 @@ Fecha: 2026-11-18. Estado: documento de trabajo. No es una decisión validada y 
 | Recuentos por estrato (f ≥ 0,4 y f ≤ 0,2) en Chipre | Pendiente | Calcularlos tras superar la puerta |
 | Elementos de EBAS para la materia mineral de referencia | No verificado | Comprobar qué elementos publica la estación. Las ecuaciones de Querol usan Al, Si, Ca, Fe, K, Mg, Ti, Mn y otros. La fila 61 solo confirma aluminio y calcio. Si faltan varios, la referencia química no sería equivalente a la de Montseny y Montsec |
 
+## Fracción de Ca disponible para CY0002R (comprobado 2026-11-18/19)
+
+- EBAS, fichero CY0002R 2015 (`...high_vol_sampler..pm10.1y.1d.CY01L_hvs_pm10_02..lev2.nc`): Ca, Mg, Na, K y fosfato con `ebas_method_ref` `GR03L_IC`; Al, Fe, Mn por `GR03L_ICP_MS`; Ti no aparece en los conjuntos localizados. El fichero no documenta la extracción.
+- Bimenyimana et al. 2026 (ACP 26:1605), sección 2.3: los iones se extrajeron con agua ultrapura y 45 min de sonicación (Ca²⁺ soluble); 14 elementos, incluido Ca, se analizaron por ICP-MS tras digestión ácida; sección 2.6: metales en PM10 en AMX y NICTRA, 2015–2023.
+- Depósito Zenodo 10.5281/zenodo.18305165 (CC BY 4.0), `AMX_PM10_chemical composition.xlsx` (md5 6f4ab7b58e68fe89c13db3d2612a9356; SHA-256 43749aa931430dba0579c04346b17f1f7e3ac25cf5820a6697e61a4721bbc292), descargado y leído fuera del Victus: hoja «PM10 composition», diaria 2015-01-01 a 2023-12-31; columnas OC, EC, Cl⁻, NO₃⁻, SO₄²⁻, Na⁺, NH₄⁺, K⁺, Mg²⁺, Ca²⁺, Al, Ti, V, Cr, Mn, Fe, Ni, Cu, Zn, As, Cd, Pb. **No contiene Ca elemental, Si ni P.** 3006 días con Al, Fe, Ca²⁺, Na⁺ y Mg²⁺ a la vez (305–356 por año). Valores bajo el límite de detección como `<IDL` (Al 13, Fe 12, Ti 3).
+- Referencia española: `analysis_real.py@analysis-real-v1.0`, `mineral_matter()` (líneas 97–107), usa la columna `Ca` de la hoja PM10 de Querol; el fichero MSY (SHA-256 f02b5213…) tiene una sola columna `Ca`, agrupada con los elementos, sin `Ca2+`. Atribución a Ca elemental tras digestión ácida (HF, HNO₃, HClO₄): Querol et al., sección 2.2.3, y trabajos del grupo; el fichero no indica el método.
+- Consecuencia: con el depósito público, la referencia química de Chipre no es equivalente a la española en el término de Ca; la condición de la fila 61 no se cumple. Chipre pendiente; calibración de MERRA-2 en pausa. Petición prevista a los autores de correspondencia (E. Bimenyimana, N. Mihalopoulos): Ca elemental diario en PM10 de AMX 2015–2023 y su protocolo de digestión (comprobar si incluye HF).
+- Inferencia, no verificada: el Ti del depósito cubre un término que EBAS no publica.
+
 ## Otros datos mencionados (sin decisión)
 
 - Elche: Excel de Marina con química de Elche Centro (2015–2025) recibidos el 2026-11-17. Faltan una regla de análisis redactada y validada y una decisión registrada que reconcilie su estado (12-11 «fuera del plan»; 17-11 «usar los datos antes de pedir más»). El proyecto lo trata como respaldo no incorporado.
