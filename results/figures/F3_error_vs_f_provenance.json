@@ -1,0 +1,44 @@
+{
+  "input": "results/stage2/samples.csv",
+  "input_sha256": "d8a3d0b1dd5d1cac1dccd685d2700f25e51515e34d234c6b4ce0718587eb573c",
+  "script_sha256": "6f1904e76df0b3641fa26df08df98fcdefd82a0f9238cda04c06c85ceb2713ed",
+  "python": "3.12.3",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.5",
+  "environment_path": "/home/fede/.codex/visualizations/2026/11/19/01a1f301-2756-7832-9658-0612429d698d/f3_env",
+  "finite_points": 165,
+  "counts": {
+    "MSY": {
+      "low": 29,
+      "mid": 53,
+      "high": 23
+    },
+    "MSC": {
+      "low": 9,
+      "mid": 41,
+      "high": 10
+    }
+  },
+  "max_f": {
+    "MSY": "0.6129032258064516",
+    "MSC": "0.6206896551724138"
+  },
+  "threshold_counts": {
+    "0.2": {
+      "low": 4,
+      "mid": 0,
+      "high": 0
+    },
+    "0.4": {
+      "low": 0,
+      "mid": 0,
+      "high": 1
+    }
+  },
+  "excluded_dates": [
+    "2012-08-06",
+    "2012-08-10",
+    "2012-08-18",
+    "2016-06-26"
+  ]
+}

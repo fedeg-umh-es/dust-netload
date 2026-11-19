@@ -1,0 +1,1396 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:ns4="http://www.w3.org/1999/xlink" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="792pt" height="360pt" viewBox="0 0 792 360" version="1.1">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-11-19T18:47:09.751193</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360  L 792 360  L 792 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 68.048594 285.477656  L 407.344297 285.477656  L 407.344297 25.917188  L 68.048594 25.917188  z " style="fill: #ffffff" />
+   </g>
+   <g id="patch_3">
+    <path d="M 164.990223 285.477656  L 261.931853 285.477656  L 261.931853 25.917188  L 164.990223 25.917188  z " clip-path="url(#pab63c348b7)" style="fill: #f2f2f2; stroke: #f2f2f2; stroke-linejoin: miter" />
+   </g>
+   <g id="line2d_1">
+    <path d="M 164.990223 285.477656  L 164.990223 25.917188  " clip-path="url(#pab63c348b7)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #808080; stroke-width: 0.8" />
+   </g>
+   <g id="line2d_2">
+    <path d="M 261.931853 285.477656  L 261.931853 25.917188  " clip-path="url(#pab63c348b7)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #808080; stroke-width: 0.8" />
+   </g>
+   <g id="line2d_3">
+    <path d="M 68.048594 126.622438  L 407.344297 126.622438  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="ma9398facb9" d="M 0 0  L 0 3.5  " style="stroke: #000000; stroke-width: 0.8" />
+      </defs>
+      <g>
+       <use ns4:href="#ma9398facb9" x="68.048594" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="68.048594" y="300.075312" transform="rotate(-0 68.048594 300.075312)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_5">
+      <g>
+       <use ns4:href="#ma9398facb9" x="116.519408" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="116.519408" y="300.075312" transform="rotate(-0 116.519408 300.075312)">0.1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_6">
+      <g>
+       <use ns4:href="#ma9398facb9" x="164.990223" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="164.990223" y="300.075312" transform="rotate(-0 164.990223 300.075312)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <g>
+       <use ns4:href="#ma9398facb9" x="213.461038" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="213.461038" y="300.075312" transform="rotate(-0 213.461038 300.075312)">0.3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_8">
+      <g>
+       <use ns4:href="#ma9398facb9" x="261.931853" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="261.931853" y="300.075312" transform="rotate(-0 261.931853 300.075312)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_9">
+      <g>
+       <use ns4:href="#ma9398facb9" x="310.402667" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="310.402667" y="300.075312" transform="rotate(-0 310.402667 300.075312)">0.5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_10">
+      <g>
+       <use ns4:href="#ma9398facb9" x="358.873482" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="358.873482" y="300.075312" transform="rotate(-0 358.873482 300.075312)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_11">
+      <g>
+       <use ns4:href="#ma9398facb9" x="407.344297" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="407.344297" y="300.075312" transform="rotate(-0 407.344297 300.075312)">0.7</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="237.696445" y="314.076094" transform="rotate(-0 237.696445 314.076094)">Dust-day fraction, f (centred 31-day window)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_12">
+      <defs>
+       <path id="mc3b13a4899" d="M 0 0  L -3.5 0  " style="stroke: #000000; stroke-width: 0.8" />
+      </defs>
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="276.884422" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="280.68325" transform="rotate(-0 61.048594 280.68325)">−25</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_13">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="246.832025" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="250.630853" transform="rotate(-0 61.048594 250.630853)">−20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_14">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="216.779628" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="220.578456" transform="rotate(-0 61.048594 220.578456)">−15</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_15">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="186.727231" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="190.52606" transform="rotate(-0 61.048594 190.52606)">−10</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_16">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="156.674835" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="160.473663" transform="rotate(-0 61.048594 160.473663)">−5</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="126.622438" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="130.421266" transform="rotate(-0 61.048594 130.421266)">0</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="96.570041" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="100.368869" transform="rotate(-0 61.048594 100.368869)">5</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_19">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="66.517645" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="70.316473" transform="rotate(-0 61.048594 70.316473)">10</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_20">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="68.048594" y="36.465248" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="61.048594" y="40.264076" transform="rotate(-0 61.048594 40.264076)">15</text>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(20.537852 228.033359) rotate(-90)">Error of evaluated estimator,</text>
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(32.540586 254.899766) rotate(-90)">e = net load (p50, 31 d) − MM (µg m⁻³)</text>
+    </g>
+   </g>
+   <g id="episode-link-MSY-238">
+    <path d="M 161.863074 190.803014  L 161.863074 154.723223  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-244">
+    <path d="M 271.313301 182.41225  L 286.949047 130.038897  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-270">
+    <path d="M 177.498821 158.701505  L 177.498821 188.83048  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-310">
+    <path d="M 224.406061 95.432752  L 208.770314 50.807301  L 193.134567 153.204594  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-326">
+    <path d="M 132.676347 145.482197  L 132.676347 133.907944  L 132.676347 177.395046  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-328">
+    <path d="M 240.041807 191.875972  L 240.041807 163.268708  L 240.041807 114.209877  L 240.041807 123.362741  L 240.041807 172.477009  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-330">
+    <path d="M 240.041807 169.550425  L 240.041807 153.643722  L 240.041807 163.263368  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-344">
+    <path d="M 245.774914 179.638237  L 229.617976 159.973135  L 213.461038 139.898335  L 213.461038 152.04555  L 208.770314 153.115683  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-346">
+    <path d="M 224.406061 137.305581  L 224.406061 99.904135  L 224.406061 99.694139  L 224.406061 133.32528  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-356">
+    <path d="M 365.127781 150.182092  L 302.584794 152.589734  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-366">
+    <path d="M 177.498821 127.044982  L 177.498821 108.182935  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-372">
+    <path d="M 318.220541 117.41067  L 333.856287 135.58981  L 365.127781 122.746178  L 365.127781 98.79477  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-416">
+    <path d="M 255.677554 140.255301  L 286.949047 122.732967  L 286.949047 134.692682  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-426">
+    <path d="M 193.134567 163.108154  L 193.134567 127.352419  L 193.134567 81.648855  L 208.770314 101.211092  L 208.770314 112.626542  L 208.770314 91.124537  L 208.770314 99.967027  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-430">
+    <path d="M 224.406061 119.653081  L 224.406061 118.610866  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-438">
+    <path d="M 211.665823 126.686583  L 255.677554 66.663809  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-440">
+    <path d="M 302.584794 147.816652  L 240.041807 93.09927  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-458">
+    <path d="M 333.856287 138.702712  L 302.584794 138.993521  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSY-468">
+    <path d="M 244.306102 129.269624  L 178.209536 111.099395  " clip-path="url(#pab63c348b7)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="patch_4">
+    <path d="M 68.048594 285.477656  L 68.048594 25.917188  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="patch_5">
+    <path d="M 68.048594 285.477656  L 407.344297 285.477656  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="sample-2">
+    <title>MSY-238 | 2009-03-31 | f=0.1935483870967742 | e=-10.678112682042318 µg/m³</title><defs>
+     <path id="m0b594aee5a" d="M 0 2.5  C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767  C 2.236584 1.29895 2.5 0.663008 2.5 0  C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767  C 1.29895 -2.236584 0.663008 -2.5 0 -2.5  C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767  C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0  C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767  C -1.29895 2.236584 -0.663008 2.5 0 2.5  z " style="stroke: #333333" />
+    </defs>
+    <g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="161.863074" y="190.803014" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-3">
+    <title>MSY-238 | 2009-04-02 | f=0.1935483870967742 | e=-4.675298514766232 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="161.863074" y="154.723223" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-4">
+    <title>MSY-242 | 2009-05-12 | f=0.3870967741935484 | e=5.418203824434453 µg/m³</title><defs>
+     <path id="mfab547b6aa" d="M -2.5 2.5  L 2.5 2.5  L 2.5 -2.5  L -2.5 -2.5  z " style="stroke: #333333; stroke-linejoin: miter" />
+    </defs>
+    <g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="255.677554" y="94.056436" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-5">
+    <title>MSY-244 | 2009-05-20 | f=0.41935483870967744 | e=-9.282090325677334 µg/m³</title><defs>
+     <path id="mf7ea3169e3" d="M 0 -2.5  L -2.5 2.5  L 2.5 2.5  z " style="stroke: #333333; stroke-linejoin: miter" />
+    </defs>
+    <g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="271.313301" y="182.41225" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-6">
+    <title>MSY-244 | 2009-05-24 | f=0.45161290322580644 | e=-0.5684170211924826 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="286.949047" y="130.038897" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-7">
+    <title>MSY-246 | 2009-06-05 | f=0.45161290322580644 | e=5.573998054513948 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="286.949047" y="93.120038" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-8">
+    <title>MSY-250 | 2009-06-25 | f=0.2903225806451613 | e=-5.61561292239479 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="208.770314" y="160.374964" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-9">
+    <title>MSY-252 | 2009-07-15 | f=0.3793103448275862 | e=0.6789362037197613 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="251.903408" y="122.541706" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-10">
+    <title>MSY-254 | 2009-07-23 | f=0.5172413793103449 | e=-3.624607601234489 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="318.759704" y="148.408067" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-11">
+    <title>MSY-256 | 2009-07-27 | f=0.5172413793103449 | e=-3.9464325989676414 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="318.759704" y="150.34239" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-12">
+    <title>MSY-258 | 2009-07-30 | f=0.4482758620689655 | e=0.8091306846278314 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="285.331556" y="121.759175" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-13">
+    <title>MSY-262 | 2009-10-06 | f=0.0967741935483871 | e=-6.852079892275256 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="114.955834" y="167.806723" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-14">
+    <title>MSY-264 | 2009-10-30 | f=0.06666666666666667 | e=9.129220307675258 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="100.36247" y="71.751448" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-15">
+    <title>MSY-266 | 2009-11-19 | f=0.1935483870967742 | e=7.271886015914464 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="161.863074" y="82.914917" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-16">
+    <title>MSY-270 | 2010-03-19 | f=0.22580645161290322 | e=-5.33718949072729 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="177.498821" y="158.701505" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-17">
+    <title>MSY-270 | 2010-03-20 | f=0.22580645161290322 | e=-10.349930175219413 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="177.498821" y="188.83048" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-18">
+    <title>MSY-276 | 2010-05-22 | f=0.12903225806451613 | e=-6.9206506634089155 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="130.591581" y="168.218866" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-19">
+    <title>MSY-278 | 2010-07-09 | f=0.1935483870967742 | e=-4.635721585057495 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="161.863074" y="154.485347" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-20">
+    <title>MSY-280 | 2010-07-21 | f=0.1935483870967742 | e=-6.271175048433431 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="161.863074" y="164.315206" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-21">
+    <title>MSY-282 | 2010-08-10 | f=0.0967741935483871 | e=0.35073963725737123 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="114.955834" y="124.514325" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-22">
+    <title>MSY-284 | 2010-08-26 | f=0.12903225806451613 | e=-16.37638496778178 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="130.591581" y="225.052362" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-23">
+    <title>MSY-286 | 2010-09-15 | f=0.16129032258064516 | e=-0.9776081970414703 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="146.227327" y="132.498332" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-24">
+    <title>MSY-304 | 2011-02-13 | f=0.037037037037037035 | e=14.733208872426534 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="86.000747" y="38.06879" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-25">
+    <title>MSY-306 | 2011-03-09 | f=0.16129032258064516 | e=7.290656837514986 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="146.227327" y="82.802096" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-26">
+    <title>MSY-310 | 2011-03-25 | f=0.3225806451612903 | e=5.189217796252384 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="224.406061" y="95.432752" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-27">
+    <title>MSY-310 | 2011-03-26 | f=0.2903225806451613 | e=12.61382548096408 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="208.770314" y="50.807301" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-28">
+    <title>MSY-310 | 2011-03-27 | f=0.25806451612903225 | e=-4.422634979832564 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="193.134567" y="153.204594" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-29">
+    <title>MSY-312 | 2011-04-03 | f=0.1935483870967742 | e=-4.811853233725657 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="161.863074" y="155.543983" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-30">
+    <title>MSY-314 | 2011-04-06 | f=0.22580645161290322 | e=-6.855513495585693 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="177.498821" y="167.82736" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-31">
+    <title>MSY-316 | 2011-04-09 | f=0.22580645161290322 | e=-5.589258564842609 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="177.498821" y="160.216561" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-32">
+    <title>MSY-320 | 2011-05-12 | f=0.16129032258064516 | e=-4.93084905183469 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="146.227327" y="156.259204" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-33">
+    <title>MSY-324 | 2011-07-03 | f=0.13333333333333333 | e=-1.8476867233421048 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="132.676347" y="137.727921" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-34">
+    <title>MSY-326 | 2011-07-11 | f=0.13333333333333333 | e=-3.137812837784054 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="132.676347" y="145.482197" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-35">
+    <title>MSY-326 | 2011-07-12 | f=0.13333333333333333 | e=-1.2121339714565948 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="132.676347" y="133.907944" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-36">
+    <title>MSY-326 | 2011-07-13 | f=0.13333333333333333 | e=-8.447347484360447 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="132.676347" y="177.395046" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-37">
+    <title>MSY-328 | 2011-08-22 | f=0.3548387096774194 | e=-10.856627192351608 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="191.875972" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-38">
+    <title>MSY-328 | 2011-08-23 | f=0.3548387096774194 | e=-6.097062834857436 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="163.268708" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-39">
+    <title>MSY-328 | 2011-08-24 | f=0.3548387096774194 | e=2.06515328222957 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="114.209877" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-40">
+    <title>MSY-328 | 2011-08-25 | f=0.3548387096774194 | e=0.5423355616599501 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="123.362741" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-41">
+    <title>MSY-328 | 2011-08-26 | f=0.3548387096774194 | e=-7.629103842373269 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="172.477009" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-42">
+    <title>MSY-330 | 2011-08-30 | f=0.3548387096774194 | e=-7.142190316943336 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="169.550425" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-43">
+    <title>MSY-330 | 2011-08-31 | f=0.3548387096774194 | e=-4.4956954177833985 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="153.643722" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-44">
+    <title>MSY-330 | 2011-09-01 | f=0.3548387096774194 | e=-6.096174360231021 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="163.263368" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-45">
+    <title>MSY-344 | 2012-06-16 | f=0.36666666666666664 | e=-8.820560897654108 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="245.774914" y="179.638237" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-46">
+    <title>MSY-344 | 2012-06-17 | f=0.3333333333333333 | e=-5.5487582857781845 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="229.617976" y="159.973135" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-47">
+    <title>MSY-344 | 2012-06-18 | f=0.3 | e=-2.2087916769184375 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="213.461038" y="139.898335" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-48">
+    <title>MSY-344 | 2012-06-19 | f=0.3 | e=-4.229797663201142 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="213.461038" y="152.04555" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-49">
+    <title>MSY-344 | 2012-06-20 | f=0.2903225806451613 | e=-4.407842336155401 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="208.770314" y="153.115683" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-50">
+    <title>MSY-346 | 2012-06-28 | f=0.3225806451612903 | e=-1.7774194468009377 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="224.406061" y="137.305581" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-51">
+    <title>MSY-346 | 2012-06-29 | f=0.3225806451612903 | e=4.445286512806348 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="224.406061" y="99.904135" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-52">
+    <title>MSY-346 | 2012-06-30 | f=0.3225806451612903 | e=4.480224955053018 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="224.406061" y="99.694139" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-53">
+    <title>MSY-346 | 2012-07-01 | f=0.3225806451612903 | e=-1.115192627958546 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="224.406061" y="133.32528" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-54">
+    <title>MSY-350 | 2012-07-29 | f=0.5483870967741935 | e=-2.419538594716469 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="333.856287" y="141.165025" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-55">
+    <title>MSY-356 | 2012-08-18 | f=0.6129032258064516 | e=-3.919762916119577 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="365.127781" y="150.182092" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-56">
+    <title>MSY-356 | 2012-08-22 | f=0.4838709677419355 | e=-4.320336992522874 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="302.584794" y="152.589734" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-57">
+    <title>MSY-358 | 2012-09-11 | f=0.1935483870967742 | e=-1.2618773169481718 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="161.863074" y="134.206926" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-58">
+    <title>MSY-360 | 2012-09-23 | f=0.25806451612903225 | e=2.773050694543799 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="193.134567" y="109.955074" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-59">
+    <title>MSY-364 | 2012-10-21 | f=0.2916666666666667 | e=5.1797749928513355 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="209.421803" y="95.489507" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-60">
+    <title>MSY-366 | 2013-04-15 | f=0.22580645161290322 | e=-0.07030128460894414 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="177.498821" y="127.044982" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-61">
+    <title>MSY-366 | 2013-04-19 | f=0.22580645161290322 | e=3.067892278094518 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="177.498821" y="108.182935" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-62">
+    <title>MSY-372 | 2013-07-16 | f=0.5161290322580645 | e=1.5326177896158182 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="318.220541" y="117.41067" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-63">
+    <title>MSY-372 | 2013-07-20 | f=0.5483870967741935 | e=-1.4919562413986722 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="333.856287" y="135.58981" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-64">
+    <title>MSY-372 | 2013-07-24 | f=0.6129032258064516 | e=0.6449170322908588 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="365.127781" y="122.746178" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-65">
+    <title>MSY-372 | 2013-07-28 | f=0.6129032258064516 | e=4.629858446156681 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="365.127781" y="98.79477" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-66">
+    <title>MSY-374 | 2013-08-05 | f=0.3548387096774194 | e=-3.6311580075420338 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="148.447438" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-67">
+    <title>MSY-384 | 2014-03-29 | f=0.2 | e=-4.583719545579483 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="164.990223" y="154.17279" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-68">
+    <title>MSY-386 | 2014-04-02 | f=0.2 | e=-3.2361972693112975 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="164.990223" y="146.073535" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-69">
+    <title>MSY-388 | 2014-04-10 | f=0.2 | e=1.040516862991065 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="164.990223" y="120.368433" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-70">
+    <title>MSY-398 | 2014-07-19 | f=0.043478260869565216 | e=0.4296960639966505 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="89.122861" y="124.039759" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-71">
+    <title>MSY-408 | 2014-11-24 | f=0.42857142857142855 | e=-0.8455819500790653 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="275.780657" y="131.704791" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-72">
+    <title>MSY-410 | 2014-11-28 | f=0.375 | e=-2.5951588711343607 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="249.814149" y="142.220587" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-73">
+    <title>MSY-412 | 2015-02-12 | f=0.06451612903225806 | e=6.066151266116512 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="99.320087" y="90.161961" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-74">
+    <title>MSY-416 | 2015-04-09 | f=0.3870967741935484 | e=-2.2681822363874495 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="255.677554" y="140.255301" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-75">
+    <title>MSY-416 | 2015-04-13 | f=0.45161290322580644 | e=0.6471149645664185 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="286.949047" y="122.732967" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-76">
+    <title>MSY-416 | 2015-04-17 | f=0.45161290322580644 | e=-1.3426955911008136 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="286.949047" y="134.692682" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-77">
+    <title>MSY-418 | 2015-04-25 | f=0.5161290322580645 | e=14.41037738906501 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="318.220541" y="40.009162" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-78">
+    <title>MSY-420 | 2015-05-03 | f=0.3870967741935484 | e=-6.5749519282755005 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="255.677554" y="166.141051" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-79">
+    <title>MSY-422 | 2015-05-15 | f=0.22580645161290322 | e=-6.123629449624561 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="177.498821" y="163.428386" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-80">
+    <title>MSY-424 | 2015-06-12 | f=0.13793103448275862 | e=3.0561975563193564 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="134.90489" y="108.253226" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-81">
+    <title>MSY-426 | 2015-07-06 | f=0.25806451612903225 | e=-6.070350510816056 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="193.134567" y="163.108154" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-82">
+    <title>MSY-426 | 2015-07-07 | f=0.25806451612903225 | e=-0.12145138911045095 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="193.134567" y="127.352419" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-83">
+    <title>MSY-426 | 2015-07-08 | f=0.25806451612903225 | e=7.4825285232716885 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="193.134567" y="81.648855" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-84">
+    <title>MSY-426 | 2015-07-09 | f=0.2903225806451613 | e=4.22784021208241 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="208.770314" y="101.211092" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-85">
+    <title>MSY-426 | 2015-07-10 | f=0.2903225806451613 | e=2.3285823136187753 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="208.770314" y="112.626542" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-86">
+    <title>MSY-426 | 2015-07-11 | f=0.2903225806451613 | e=5.906001714259 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="208.770314" y="91.124537" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-87">
+    <title>MSY-426 | 2015-07-12 | f=0.2903225806451613 | e=4.434822810573873 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="208.770314" y="99.967027" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-88">
+    <title>MSY-430 | 2015-08-03 | f=0.3225806451612903 | e=1.1595343984044053 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="224.406061" y="119.653081" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-89">
+    <title>MSY-430 | 2015-08-07 | f=0.3225806451612903 | e=1.3329340274265906 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="224.406061" y="118.610866" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-90">
+    <title>MSY-438 | 2015-12-01 | f=0.2962962962962963 | e=-0.010672221910239532 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="211.665823" y="126.686583" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-91">
+    <title>MSY-438 | 2015-12-05 | f=0.3870967741935484 | e=9.975681777037853 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="255.677554" y="66.663809" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-92">
+    <title>MSY-440 | 2015-12-17 | f=0.4838709677419355 | e=-3.526210189982317 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="302.584794" y="147.816652" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-93">
+    <title>MSY-440 | 2015-12-21 | f=0.3548387096774194 | e=5.577453279240768 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="240.041807" y="93.09927" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-94">
+    <title>MSY-442 | 2016-01-30 | f=0.2 | e=5.956039178622575 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="164.990223" y="90.823788" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-95">
+    <title>MSY-448 | 2016-04-07 | f=0.0967741935483871 | e=4.28186209283052 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="114.955834" y="100.886394" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-96">
+    <title>MSY-452 | 2016-06-10 | f=0.2413793103448276 | e=2.2080698413265 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="185.047112" y="113.35088" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-97">
+    <title>MSY-454 | 2016-06-26 | f=0.41935483870967744 | e=2.639505712806526 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="271.313301" y="110.757743" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-98">
+    <title>MSY-456 | 2016-06-30 | f=0.45161290322580644 | e=-1.221311833122293 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="286.949047" y="133.963108" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-99">
+    <title>MSY-458 | 2016-07-08 | f=0.5483870967741935 | e=-2.0098687218890605 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="333.856287" y="138.702712" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-100">
+    <title>MSY-458 | 2016-07-12 | f=0.4838709677419355 | e=-2.0582523380832587 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="302.584794" y="138.993521" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-101">
+    <title>MSY-460 | 2016-07-20 | f=0.4838709677419355 | e=-1.5156680775703624 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mf7ea3169e3" x="302.584794" y="135.73233" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-102">
+    <title>MSY-466 | 2016-08-17 | f=0.3181818181818182 | e=-2.959065450930245 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="222.273913" y="144.40784" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-103">
+    <title>MSY-468 | 2016-09-02 | f=0.36363636363636365 | e=-0.4404284549096573 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="244.306102" y="129.269624" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-104">
+    <title>MSY-468 | 2016-09-06 | f=0.22727272727272727 | e=2.5826630951797798 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="178.209536" y="111.099395" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-105">
+    <title>MSY-470 | 2016-10-04 | f=0.14285714285714285 | e=6.7952579445138594 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#m0b594aee5a" x="137.292615" y="85.779681" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-106">
+    <title>MSY-472 | 2016-10-28 | f=0.22727272727272727 | e=7.408992433008335 µg/m³</title><g clip-path="url(#pab63c348b7)">
+     <use ns4:href="#mfab547b6aa" x="178.209536" y="82.090842" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="68.048594" y="19.917188" transform="rotate(-0 68.048594 19.917188)">Montseny · n = 105</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 433.984297 285.477656  L 773.28 285.477656  L 773.28 25.917188  L 433.984297 25.917188  z " style="fill: #ffffff" />
+   </g>
+   <g id="patch_7">
+    <path d="M 530.925926 285.477656  L 627.867556 285.477656  L 627.867556 25.917188  L 530.925926 25.917188  z " clip-path="url(#p24de39200d)" style="fill: #f2f2f2; stroke: #f2f2f2; stroke-linejoin: miter" />
+   </g>
+   <g id="line2d_21">
+    <path d="M 530.925926 285.477656  L 530.925926 25.917188  " clip-path="url(#p24de39200d)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #808080; stroke-width: 0.8" />
+   </g>
+   <g id="line2d_22">
+    <path d="M 627.867556 285.477656  L 627.867556 25.917188  " clip-path="url(#p24de39200d)" style="fill: none; stroke-dasharray: 2.96,1.28; stroke-dashoffset: 0; stroke: #808080; stroke-width: 0.8" />
+   </g>
+   <g id="line2d_23">
+    <path d="M 433.984297 126.622438  L 773.28 126.622438  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_9">
+     <g id="line2d_24">
+      <g>
+       <use ns4:href="#ma9398facb9" x="433.984297" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="433.984297" y="300.075312" transform="rotate(-0 433.984297 300.075312)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_25">
+      <g>
+       <use ns4:href="#ma9398facb9" x="482.455112" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="482.455112" y="300.075312" transform="rotate(-0 482.455112 300.075312)">0.1</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_26">
+      <g>
+       <use ns4:href="#ma9398facb9" x="530.925926" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="530.925926" y="300.075312" transform="rotate(-0 530.925926 300.075312)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_27">
+      <g>
+       <use ns4:href="#ma9398facb9" x="579.396741" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="579.396741" y="300.075312" transform="rotate(-0 579.396741 300.075312)">0.3</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_28">
+      <g>
+       <use ns4:href="#ma9398facb9" x="627.867556" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="627.867556" y="300.075312" transform="rotate(-0 627.867556 300.075312)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_29">
+      <g>
+       <use ns4:href="#ma9398facb9" x="676.338371" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="676.338371" y="300.075312" transform="rotate(-0 676.338371 300.075312)">0.5</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_30">
+      <g>
+       <use ns4:href="#ma9398facb9" x="724.809185" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="724.809185" y="300.075312" transform="rotate(-0 724.809185 300.075312)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_31">
+      <g>
+       <use ns4:href="#ma9398facb9" x="773.28" y="285.477656" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="773.28" y="300.075312" transform="rotate(-0 773.28 300.075312)">0.7</text>
+     </g>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="603.632148" y="314.076094" transform="rotate(-0 603.632148 314.076094)">Dust-day fraction, f (centred 31-day window)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_10">
+     <g id="line2d_32">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="276.884422" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_33">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="246.832025" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_34">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="216.779628" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_35">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="186.727231" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_36">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="156.674835" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_37">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="126.622438" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_38">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="96.570041" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_39">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="66.517645" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_40">
+      <g>
+       <use ns4:href="#mc3b13a4899" x="433.984297" y="36.465248" style="stroke: #000000; stroke-width: 0.8" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="episode-link-MSC-6.0">
+    <path d="M 505.792911 159.560341  L 505.792911 109.919385  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-24.0">
+    <path d="M 581.504168 103.019255  L 575.357507 127.500138  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-34.0">
+    <path d="M 534.965161 132.001409  L 544.145239 160.193608  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-38.0">
+    <path d="M 494.572815 125.24396  L 494.572815 96.449251  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-40.0">
+    <path d="M 601.767886 187.213838  L 608.47923 179.829538  L 615.749852 146.486973  L 615.749852 143.723573  L 623.652702 172.953197  L 632.273994 195.573126  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-48.0">
+    <path d="M 595.553679 152.229205  L 579.396741 148.96751  L 563.239803 180.001724  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-52.0">
+    <path d="M 601.767886 273.679453  L 601.767886 247.879153  L 601.767886 178.718094  L 601.767886 170.262116  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-56.0">
+    <path d="M 701.409482 133.300009  L 734.83763 93.095511  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-88.0">
+    <path d="M 575.357507 155.173493  L 581.504168 170.952874  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-114.0">
+    <path d="M 627.867556 140.733497  L 618.63502 109.769561  L 618.63502 110.972653  L 618.63502 180.206034  L 618.63502 118.26688  L 618.63502 135.406934  L 618.63502 141.480075  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-126.0">
+    <path d="M 559.07027 136.314831  L 621.613257 82.483173  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-128.0">
+    <path d="M 668.520497 158.881483  L 605.97751 113.630075  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-142.0">
+    <path d="M 699.791991 155.674611  L 668.520497 128.862059  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="episode-link-MSC-154.0">
+    <path d="M 590.341764 88.913243  L 543.434524 166.782989  " clip-path="url(#p24de39200d)" style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="patch_8">
+    <path d="M 433.984297 285.477656  L 433.984297 25.917188  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="patch_9">
+    <path d="M 433.984297 285.477656  L 773.28 285.477656  " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="sample-107">
+    <title>MSC-6.0 | 2010-05-19 | f=0.14814814814814814 | e=-5.480079237976343 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="505.792911" y="159.560341" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-108">
+    <title>MSC-6.0 | 2010-05-22 | f=0.14814814814814814 | e=2.7789885860135484 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="505.792911" y="109.919385" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-109">
+    <title>MSC-8.0 | 2010-07-09 | f=0.21428571428571427 | e=-9.576887061945126 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="537.850328" y="184.18412" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-110">
+    <title>MSC-10.0 | 2010-07-21 | f=0.21428571428571427 | e=-0.7276983187151638 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="537.850328" y="130.996254" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-111">
+    <title>MSC-24.0 | 2011-03-25 | f=0.30434782608695654 | e=3.927005138339367 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="581.504168" y="103.019255" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-112">
+    <title>MSC-24.0 | 2011-03-26 | f=0.2916666666666667 | e=-0.14602822442090968 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="575.357507" y="127.500138" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-113">
+    <title>MSC-26.0 | 2011-04-03 | f=0.18518518518518517 | e=-6.7713911219010825 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="523.745065" y="167.321745" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-114">
+    <title>MSC-28.0 | 2011-04-06 | f=0.21428571428571427 | e=-0.9817846751107684 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="537.850328" y="132.523435" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-115">
+    <title>MSC-30.0 | 2011-04-09 | f=0.21428571428571427 | e=-17.041428095516125 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="537.850328" y="229.04959" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-116">
+    <title>MSC-32.0 | 2011-04-20 | f=0.10344827586206896 | e=6.236646767367264 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="484.126519" y="89.137201" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-117">
+    <title>MSC-34.0 | 2011-05-09 | f=0.20833333333333334 | e=-0.8949321584155951 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="534.965161" y="132.001409" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-118">
+    <title>MSC-34.0 | 2011-05-12 | f=0.22727272727272727 | e=-5.5854397751632945 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="544.145239" y="160.193608" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-119">
+    <title>MSC-38.0 | 2011-07-11 | f=0.125 | e=0.2293457729731152 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="494.572815" y="125.24396" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-120">
+    <title>MSC-38.0 | 2011-07-12 | f=0.125 | e=5.020096593652536 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="494.572815" y="96.449251" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-121">
+    <title>MSC-40.0 | 2011-08-21 | f=0.34615384615384615 | e=-10.080959667449 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="601.767886" y="187.213838" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-122">
+    <title>MSC-40.0 | 2011-08-22 | f=0.36 | e=-8.852388708996237 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="608.47923" y="179.829538" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-123">
+    <title>MSC-40.0 | 2011-08-23 | f=0.375 | e=-3.3049835325879346 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="615.749852" y="146.486973" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-124">
+    <title>MSC-40.0 | 2011-08-24 | f=0.375 | e=-2.8452198148945858 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="615.749852" y="143.723573" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-125">
+    <title>MSC-40.0 | 2011-08-25 | f=0.391304347826087 | e=-7.708330052533715 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="623.652702" y="172.953197" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-126">
+    <title>MSC-40.0 | 2011-08-26 | f=0.4090909090909091 | e=-11.47174528733149 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="632.273994" y="195.573126" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-127">
+    <title>MSC-48.0 | 2012-06-16 | f=0.3333333333333333 | e=-4.260353461449046 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="595.553679" y="152.229205" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-128">
+    <title>MSC-48.0 | 2012-06-17 | f=0.3 | e=-3.7176854664008774 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="579.396741" y="148.96751" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-129">
+    <title>MSC-48.0 | 2012-06-18 | f=0.26666666666666666 | e=-8.881036443848203 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="563.239803" y="180.001724" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-130">
+    <title>MSC-50.0 | 2012-06-20 | f=0.27586206896551724 | e=-5.721478732538002 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="567.696889" y="161.011268" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-131">
+    <title>MSC-52.0 | 2012-06-28 | f=0.34615384615384615 | e=-24.466769898063767 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="601.767886" y="273.679453" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-132">
+    <title>MSC-52.0 | 2012-06-29 | f=0.34615384615384615 | e=-20.174217097435623 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="601.767886" y="247.879153" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-133">
+    <title>MSC-52.0 | 2012-06-30 | f=0.34615384615384615 | e=-8.66747101642104 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="601.767886" y="178.718094" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-134">
+    <title>MSC-52.0 | 2012-07-01 | f=0.34615384615384615 | e=-7.260598539198387 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="601.767886" y="170.262116" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-135">
+    <title>MSC-56.0 | 2012-07-29 | f=0.5517241379310345 | e=-1.110988129597871 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="701.409482" y="133.300009" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-136">
+    <title>MSC-56.0 | 2012-08-02 | f=0.6206896551724138 | e=5.578078765811874 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="734.83763" y="93.095511" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-140">
+    <title>MSC-64.0 | 2012-08-22 | f=0.5833333333333334 | e=-4.867079586836477 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="716.730716" y="155.875919" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-141">
+    <title>MSC-66.0 | 2012-09-11 | f=0.24 | e=1.8356525258097225 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="550.314252" y="115.589286" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-142">
+    <title>MSC-68.0 | 2012-09-23 | f=0.2857142857142857 | e=1.1622767287908689 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="572.472339" y="119.636598" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-143">
+    <title>MSC-84.0 | 2013-10-28 | f=0.20833333333333334 | e=-3.938001971334617 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="534.965161" y="150.291718" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-144">
+    <title>MSC-88.0 | 2014-03-29 | f=0.2916666666666667 | e=-4.750212634375835 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="575.357507" y="155.173493" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-145">
+    <title>MSC-88.0 | 2014-04-02 | f=0.30434782608695654 | e=-7.375524258900207 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="581.504168" y="170.952874" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-146">
+    <title>MSC-90.0 | 2014-04-10 | f=0.2916666666666667 | e=5.508126246175624 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="575.357507" y="93.515959" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-147">
+    <title>MSC-92.0 | 2014-05-20 | f=0.07407407407407407 | e=-0.8699731171205287 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="469.888604" y="131.851394" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-148">
+    <title>MSC-114.0 | 2015-07-06 | f=0.4 | e=-2.3477426788748055 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="627.867556" y="140.733497" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-149">
+    <title>MSC-114.0 | 2015-07-07 | f=0.38095238095238093 | e=2.8039155855486406 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="618.63502" y="109.769561" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-150">
+    <title>MSC-114.0 | 2015-07-08 | f=0.38095238095238093 | e=2.603749904478775 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="618.63502" y="110.972653" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-151">
+    <title>MSC-114.0 | 2015-07-09 | f=0.38095238095238093 | e=-8.915028796653933 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="618.63502" y="180.206034" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-152">
+    <title>MSC-114.0 | 2015-07-10 | f=0.38095238095238093 | e=1.3901649367314945 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="618.63502" y="118.26688" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-153">
+    <title>MSC-114.0 | 2015-07-11 | f=0.38095238095238093 | e=-1.46152996199796 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="618.63502" y="135.406934" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-154">
+    <title>MSC-114.0 | 2015-07-12 | f=0.38095238095238093 | e=-2.4719553340690084 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="618.63502" y="141.480075" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-155">
+    <title>MSC-120.0 | 2015-08-31 | f=0.22727272727272727 | e=-5.096111426472056 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="544.145239" y="157.252511" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-156">
+    <title>MSC-126.0 | 2015-12-01 | f=0.25806451612903225 | e=-1.6125823687273682 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="559.07027" y="136.314831" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-157">
+    <title>MSC-126.0 | 2015-12-05 | f=0.3870967741935484 | e=7.343718027990402 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="621.613257" y="82.483173" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-158">
+    <title>MSC-128.0 | 2015-12-17 | f=0.4838709677419355 | e=-5.367133443909069 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="668.520497" y="158.881483" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-159">
+    <title>MSC-128.0 | 2015-12-21 | f=0.3548387096774194 | e=2.161618372647369 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="605.97751" y="113.630075" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-160">
+    <title>MSC-130.0 | 2016-01-30 | f=0.16129032258064516 | e=14.792006153236864 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="512.16303" y="37.715391" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-161">
+    <title>MSC-132.0 | 2016-02-23 | f=0.12903225806451613 | e=-11.544306230001894 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#m0b594aee5a" x="496.527284" y="196.009252" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="sample-163">
+    <title>MSC-140.0 | 2016-06-30 | f=0.5833333333333334 | e=6.053787820501846 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="716.730716" y="90.236271" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-164">
+    <title>MSC-142.0 | 2016-07-08 | f=0.5483870967741935 | e=-4.83358669283129 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="699.791991" y="155.674611" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-165">
+    <title>MSC-142.0 | 2016-07-12 | f=0.4838709677419355 | e=-0.37261931305071805 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="668.520497" y="128.862059" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-166">
+    <title>MSC-144.0 | 2016-07-20 | f=0.4838709677419355 | e=8.262966985470957 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mf7ea3169e3" x="668.520497" y="76.958046" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-167">
+    <title>MSC-150.0 | 2016-08-17 | f=0.2903225806451613 | e=7.417041918817906 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="574.706017" y="82.042461" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-168">
+    <title>MSC-152.0 | 2016-08-29 | f=0.3870967741935484 | e=-2.459590601865874 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="621.613257" y="141.405757" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-169">
+    <title>MSC-154.0 | 2016-09-02 | f=0.3225806451612903 | e=6.2739080573650545 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="590.341764" y="88.913243" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="sample-170">
+    <title>MSC-154.0 | 2016-09-06 | f=0.22580645161290322 | e=-6.681755009373596 µg/m³</title><g clip-path="url(#p24de39200d)">
+     <use ns4:href="#mfab547b6aa" x="543.434524" y="166.782989" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="433.984297" y="19.917188" transform="rotate(-0 433.984297 19.917188)">Montsec · n = 60</text>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_41">
+    <defs>
+     <path id="maaad25b2ad" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " style="stroke: #333333" />
+    </defs>
+    <g>
+     <use ns4:href="#maaad25b2ad" x="231.072656" y="345.097656" style="fill: #333333; stroke: #333333" />
+    </g>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="249.072656" y="348.597656" transform="rotate(-0 249.072656 348.597656)">Low</text>
+   </g>
+   <g id="line2d_42">
+    <defs>
+     <path id="m1f084a59f2" d="M -3 3  L 3 3  L 3 -3  L -3 -3  z " style="stroke: #333333; stroke-linejoin: miter" />
+    </defs>
+    <g>
+     <use ns4:href="#m1f084a59f2" x="298.766406" y="345.097656" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="316.766406" y="348.597656" transform="rotate(-0 316.766406 348.597656)">Intermediate</text>
+   </g>
+   <g id="line2d_43">
+    <defs>
+     <path id="meff512e65f" d="M 0 -3  L -3 3  L 3 3  z " style="stroke: #333333; stroke-linejoin: miter" />
+    </defs>
+    <g>
+     <use ns4:href="#meff512e65f" x="411.285156" y="345.097656" style="fill: #333333; stroke: #333333; stroke-linejoin: miter" />
+    </g>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="429.285156" y="348.597656" transform="rotate(-0 429.285156 348.597656)">High</text>
+   </g>
+   <g id="line2d_44">
+    <path d="M 472.269531 345.097656  L 482.269531 345.097656  L 492.269531 345.097656  " style="fill: none; stroke: #8c8c8c; stroke-opacity: 0.45; stroke-width: 0.8; stroke-linecap: square" />
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="500.269531" y="348.597656" transform="rotate(-0 500.269531 348.597656)">Same episode</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pab63c348b7">
+   <rect x="68.048594" y="25.917188" width="339.295703" height="259.560469" />
+  </clipPath>
+  <clipPath id="p24de39200d">
+   <rect x="433.984297" y="25.917188" width="339.295703" height="259.560469" />
+  </clipPath>
+ </defs>
+</svg>
