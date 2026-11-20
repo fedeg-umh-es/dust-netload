@@ -1,0 +1,9 @@
+station,country,period,dust_classification,latitude_deg,longitude_deg,valid_days,dust_days,dust_percent_of_valid,high_f_dust_days
+Víznar,Spain,2001–2016,Official Spanish classification,37.23722222222222,-3.5341666666666667,5455,1733,31.769019248395967,1107
+Alcornocales,Spain,2001–2016,Official Spanish classification,36.23388888888889,-5.663611111111112,2469,797,32.280275415147834,517
+Níjar,Spain,2001–2016,Official Spanish classification,36.98694444444445,-2.1941666666666664,1935,574,29.664082687338503,338
+Zarra,Spain,2001–2016,Official Spanish classification,39.08277777777778,-1.1011111111111112,5584,1268,22.707736389684815,511
+El Pinós,Spain,2001–2016,Official Spanish classification,38.45166666666667,-1.0647222222222223,2317,509,21.968062149331033,195
+Montseny,Spain,2001–2016,Official Spanish classification,41.76,2.5833333333333335,4780,775,16.213389121338913,212
+Montsec,Spain,2001–2016,Official Spanish classification,42.051339999999996,0.7294444444444445,1531,236,15.414761593729589,49
+Agia Marina Xyliatou (CY0002R),Cyprus,PM10 2007–2024 / Al 2009–2024,MERRA-2 calibration pending,,,,,,
