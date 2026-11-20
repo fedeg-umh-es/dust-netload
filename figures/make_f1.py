@@ -36,12 +36,10 @@ CAPTION = (
     "**Figure F1. Spanish monitoring stations and official dust-day frequency.**\n\n"
     "The seven stations are plotted at the Legend coordinates reported in Table T1. Circle colour shows "
     "the percentage of valid days classified as dust days in the official Spanish record for 2001–2016. "
-    "Agia Marina Xyliatou (CY0002R, Cyprus) is omitted because its coordinates were unavailable in "
-    "the repository metadata and local EBAS files. The planned Cyprus dust-day classification uses calibrated "
+    "Cyprus is not shown because its external validation is pending. "
+    "The planned Cyprus dust-day classification uses calibrated "
     "MERRA-2 and is unofficial. The Spanish colour scale applies only to the official Spanish record "
-    "and does not imply comparability with the planned Cyprus classification. "
-    "The contextual coastline is from locally installed, simplified Natural Earth 1:110m land polygons "
-    "with approximate coastline registration.\n"
+    "and does not imply comparability with the planned Cyprus classification.\n"
 )
 
 
@@ -69,12 +67,28 @@ def degrees(value, axis):
     return f"{abs(value):g}°{axis}" if value else "0°"
 
 
+def check_land(stations, land):
+    polygons = land.get_paths()
+    outside = []
+    for row in stations:
+        point = (float(row["longitude_deg"]), float(row["latitude_deg"]))
+        name = row["station"]
+        on_land = any(polygon.contains_point(point) for polygon in polygons)
+        print(f"{name}: {'on land' if on_land else 'outside land polygons'}")
+        if not on_land:
+            outside.append(name)
+    if outside:
+        raise ValueError(f"Stations outside land polygons: {', '.join(outside)}")
+
+
 def draw(stations, polygons):
+    land = PolyCollection(polygons, facecolors="#f6f3e9", edgecolors="#a0aeb1",
+                          linewidths=0.7, zorder=1)
+    check_land(stations, land)
     fig, ax = plt.subplots(figsize=(8.25, 5.95))
     fig.subplots_adjust(left=0.115, right=0.96, top=0.94, bottom=0.23)
     ax.set_facecolor("#eaf2f5")
-    ax.add_collection(PolyCollection(polygons, facecolors="#f6f3e9", edgecolors="#a0aeb1",
-                                     linewidths=0.7, zorder=1))
+    ax.add_collection(land)
     ax.set(xlim=(-10.2, 4.55), ylim=(35, 44.3))
     ax.set_aspect(1 / math.cos(math.radians(39.5)))
     ax.set_xticks([-10, -8, -6, -4, -2, 0, 2, 4])
