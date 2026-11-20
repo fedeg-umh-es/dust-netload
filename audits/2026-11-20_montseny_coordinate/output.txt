@@ -1,0 +1,10 @@
+Verified 672 monthly NetCDF source hashes.
+emep pm10: 2557 days, 2557 unequal, max |A-frozen|=0.00517601906462
+emep dust: 2557 days, 2557 unequal, max |A-frozen|=0.00434362932844
+chimere pm10: 2557 days, 2557 unequal, max |A-frozen|=0.00956244379685
+chimere dust: 2557 days, 2548 unequal, max |A-frozen|=0.00327463219963
+silam pm10: 2557 days, 2557 unequal, max |A-frozen|=0.00579947814945
+silam dust: 2557 days, 2557 unequal, max |A-frozen|=0.00543207397465
+lotos pm10: 2557 days, 2557 unequal, max |A-frozen|=0.00708348582289
+lotos dust: 2557 days, 2557 unequal, max |A-frozen|=0.00777389337898
+STOP: A does not exactly reproduce stage 3. B was not extracted.

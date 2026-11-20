@@ -1,0 +1,27 @@
+audits/2026-11-20_montseny_coordinate/coordinate_primary.py: OK
+results/stage3/results.json: OK
+data/derived/cams_points/day_tables_provenance.json: OK
+data/derived/cams_points/points_provenance.json: OK
+analysis_modeled.py: OK
+analysis_real.py: OK
+modeled_tables.py: OK
+modeled_loader.py: OK
+data/derived/cams_points/day_table_emep.parquet: OK
+audits/2026-11-20_montseny_coordinate/exact_emep_daily.csv: OK
+data/derived/cams_points/day_table_chimere.parquet: OK
+audits/2026-11-20_montseny_coordinate/exact_chimere_daily.csv: OK
+data/derived/cams_points/day_table_silam.parquet: OK
+audits/2026-11-20_montseny_coordinate/exact_silam_daily.csv: OK
+data/derived/cams_points/day_table_lotos.parquet: OK
+audits/2026-11-20_montseny_coordinate/exact_lotos_daily.csv: OK
+figures/make_table_t1.py: OK
+results/tables/T1_stations.csv: OK
+results/tables/T1_stations.md: OK
+?? audits/2026-11-20_montseny_coordinate/
+?? figures/make_table_t1.py
+?? results/tables/T1_stations.csv
+?? results/tables/T1_stations.md
+emep A_exacto == A_congelado; cambio Δ verificado; umbrales A/B: 1.9557805765788918 2.233556462536087
+chimere A_exacto == A_congelado; cambio Δ verificado; umbrales A/B: 1.1025865939953694 1.1809675806803315
+silam A_exacto == A_congelado; cambio Δ verificado; umbrales A/B: 3.309507109414113 3.5786471082674005
+lotos A_exacto == A_congelado; cambio Δ verificado; umbrales A/B: 5.0110683270657015 5.135372850360021

@@ -1,0 +1,38 @@
+A_exact=(41.76, 2.5833333333333335); B=(41.766667, 2.35)
+Verified 672 monthly NetCDF source hashes.
+emep pm10 vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+emep pm10 vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+emep dust vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+emep dust vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+chimere pm10 vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+chimere pm10 vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+chimere dust vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+chimere dust vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+silam pm10 vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+silam pm10 vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+silam dust vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+silam dust vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+lotos pm10 vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+lotos pm10 vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+lotos dust vs points: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+lotos dust vs day_table: 2557 days, 0 bitwise unequal, dtypes=float64/float64, max |A-frozen|=0
+emep pm10 A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.85), (2.55, 2.65)), ((41.75, 41.85), (2.25, 2.35)))]
+  mean B-A=-0.631665112597, max |B-A|=34.3640643867, Pearson r=0.903336600897
+emep dust A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.85), (2.55, 2.65)), ((41.75, 41.85), (2.25, 2.35)))]
+  mean B-A=0.27815252713, max |B-A|=28.1482246406, Pearson r=0.963166493509
+emep dust > PM10 + 0.01, A/B: 0 0
+chimere pm10 A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.85), (2.55, 2.65)), ((41.75, 41.85), (2.25, 2.35)))]
+  mean B-A=-0.850072243975, max |B-A|=23.040553179, Pearson r=0.966757995251
+chimere dust A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.85), (2.55, 2.65)), ((41.75, 41.85), (2.25, 2.35)))]
+  mean B-A=0.0964267014395, max |B-A|=19.1207268336, Pearson r=0.983858136713
+chimere dust > PM10 + 0.01, A/B: 8 8
+silam pm10 A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.849998474121094), (2.549999952316284, 2.6500000953674316)), ((41.75, 41.849998474121094), (2.3499999046325684, 2.450000047683716)))]
+  mean B-A=-0.0169302100642, max |B-A|=29.7824039, Pearson r=0.950541699397
+silam dust A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.849998474121094), (2.549999952316284, 2.6500000953674316)), ((41.75, 41.849998474121094), (2.3499999046325684, 2.450000047683716)))]
+  mean B-A=0.267147858709, max |B-A|=34.8701906893, Pearson r=0.983230988893
+silam dust > PM10 + 0.01, A/B: 35 32
+lotos pm10 A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.849998474121094), (2.549999952316284, 2.6500000953674316)), ((41.75, 41.849998474121094), (2.3499999046325684, 2.450000047683716)))]
+  mean B-A=-1.04824097546, max |B-A|=36.1360649907, Pearson r=0.964264862345
+lotos dust A/B brackets (latitude, longitude): [(((41.7, 41.8), (2.5, 2.6)), ((41.7, 41.8), (2.3, 2.4))), (((41.75, 41.849998474121094), (2.549999952316284, 2.6500000953674316)), ((41.75, 41.849998474121094), (2.3499999046325684, 2.450000047683716)))]
+  mean B-A=0.116829631701, max |B-A|=38.5468044825, Pearson r=0.988856829516
+lotos dust > PM10 + 0.01, A/B: 10 11

@@ -1,0 +1,17 @@
+Remuestreo mensual: {'n_boot': 10000, 'seed': 20261015, 'n_blocks': 84, 'min_valid_share': 0.9}. Versiones: {'numpy': '2.5.4', 'pandas': '3.0.6'}.
+A_exacto: reconstrucción y contraste principal de los cuatro modelos.
+emep: igualdad exacta
+chimere: igualdad exacta
+silam: igualdad exacta
+lotos: igualdad exacta
+Puerta superada en los cuatro modelos. Inicio de B.
+| Modelo | Coordenada | n alta/baja | Δ | IC 90 % | IC 95 % | Categoría | Δ B−A |
+|---|---|---:|---:|---:|---:|---|---:|
+| emep | A_congelado | 1429/860 | -0.803899 | [-1.993088, 0.354679] | [-2.210644, 0.590836] | equivalencia | — |
+| emep | B | 1416/867 | -1.030994 | [-2.175597, 0.107218] | [-2.373236, 0.339711] | equivalencia | -0.227095 |
+| chimere | A_congelado | 1733/648 | -4.813338 | [-6.911124, -2.829986] | [-7.375240, -2.461248] | no_concluyente | — |
+| chimere | B | 1737/646 | -4.736262 | [-6.903050, -2.685543] | [-7.369038, -2.314315] | no_concluyente | +0.077076 |
+| silam | A_congelado | 1793/769 | -3.923694 | [-7.116160, -0.807710] | [-7.813079, -0.128014] | no_concluyente | — |
+| silam | B | 1803/764 | -3.896660 | [-7.112899, -0.759984] | [-7.746254, -0.087648] | no_concluyente | +0.027034 |
+| lotos | A_congelado | 1760/751 | -1.113733 | [-1.850481, -0.456710] | [-1.994848, -0.331871] | efecto_pequeno | — |
+| lotos | B | 1761/759 | -1.111637 | [-1.848305, -0.444183] | [-2.000615, -0.318443] | efecto_pequeno | +0.002095 |
