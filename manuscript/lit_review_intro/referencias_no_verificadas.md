@@ -7,7 +7,7 @@ Búsqueda del 25-nov-2026. Ninguna de estas referencias está en los `.bib` ni d
 | Referencia | Dónde apareció | Motivo | Qué hacer |
 |---|---|---|---|
 | Documento técnico de apoyo de la Comisión sobre fuentes naturales (ISBN 978-92-68-44149-7) | Nota 2 de la Decisión de Ejecución (UE) 2026/2488 | No localizado en la Oficina de Publicaciones ni en la web. Puede recomendar un percentil o una ventana concretos | Localizarlo y leerlo. Si recomienda un método, cambia P1 y P4 |
-| Texto completo y material suplementario de Barnaba et al. (2017), DOI 10.1016/j.atmosenv.2017.04.038 | Referencia ancla | El DOI está verificado (en el `.bib`), pero el texto no se pudo leer. Según Barnaba et al. (2022), contiene un análisis de la variabilidad del PM10 dentro y fuera de episodios que motivó acortar la ventana | Leer, sobre todo el material suplementario y el apéndice E. Puede afectar al veredicto del hueco |
+| Texto completo y material suplementario de Barnaba et al. (2017), DOI 10.1016/j.atmosenv.2017.04.038 | Referencia ancla | **Leído por ChatGPT el 25-nov-2026** (`lectura_barnaba2017_chatgpt.md`): no analiza el error según *f*. Segunda pasada de ChatGPT con comprobación de la tabla E1, la fig. B3 y §2.4 | Cerrado. Solo queda verificarlo a mano si se quiere |
 | Texto completo de Escudero et al. (2007), DOI 10.1016/j.atmosenv.2007.04.047 | Referencia ancla | El DOI está verificado, pero el texto es cerrado. Su contenido solo se conoce por Querol et al. (2026) y por el procedimiento de 2013 | Leerlo y comprobar si discute la composición de la ventana o los episodios largos |
 | Cuevas-Agulló et al. (2024) | Citado por Querol et al. (2026) como prueba de que los episodios son más largos e intensos | No localizado en Crossref con los datos disponibles; no confundir con Rodríguez y López-Darias (2024), que sí está verificado | Localizar el DOI en la lista de referencias de Querol et al. (2026) |
 | Pey (2008) | Citado en el procedimiento de 2013 como origen del cambio de P30 a P40 | Sin DOI localizado (posible tesis o informe) | Solo si se quiere justificar el P40 con su fuente primaria |
@@ -36,4 +36,4 @@ Búsqueda del 25-nov-2026. Ninguna de estas referencias está en los `.bib` ni d
 
 - **Scite** (verificación de citas y texto completo): sin plan activo.
 - **ScienceDirect**: rechazó la descarga directa. Querol et al. (2026) se leyó en la copia abierta de DIGITAL.CSIC.
-- **Repositorios IRIS (Sapienza y Florencia)** para Barnaba et al. (2017): la descarga no se completó.
+- **Repositorios IRIS (Sapienza y Florencia)** para Barnaba et al. (2017): la descarga no se completó. La lectura la hizo después ChatGPT con el PDF editorial.
