@@ -1,14 +1,14 @@
 % =====================================================================
-% DUST-NETLOAD -- Referencias VERIFICADAS para la Introduccion
-% Solo entradas con DOI comprobado en Crossref (o DataCite / doi.org)
-% el 25-nov-2026. Metadatos copiados de Crossref, no de memoria.
-% La normativa sin DOI va en normativa.bib (identificador oficial).
-% Campo "note": nivel de acceso del revisor (no se imprime con plainnat
-% si se elimina; dejarlo o borrarlo a voluntad del autor).
+% DUST-NETLOAD -- Bibliografia unificada de la revision de literatura
+% Fusion (25-nov-2026) de la revision de Claude y la revision paralela de
+% ChatGPT. Claves alineadas con refs.bib del manuscrito v0.9 cuando ya
+% existian alli; claves cortas para las nuevas.
+% Secciones 1-2: con DOI comprobado (Crossref/DataCite/doi.org).
+% Seccion 3: normativa y documentos oficiales sin DOI, con identificador
+% oficial (CELEX/ELI, SEC, MITECO, BURL).
 % =====================================================================
 
-% ---------------- Metodo oficial y evaluaciones ----------------------
-
+% ---------------- 1. Revision de Claude -------------------------------
 @article{escudero2007,
   author  = {Escudero, M. and Querol, X. and Pey, J. and Alastuey, A. and P{\'e}rez, N. and Ferreira, F. and Alonso, S. and Rodr{\'i}guez, S. and Cuevas, E.},
   title   = {A methodology for the quantification of the net {African} dust load in air quality monitoring networks},
@@ -126,8 +126,6 @@
   note    = {Acceso: solo resumen}
 }
 
-% ---------------- Frecuencia de episodios y regimen ------------------
-
 @article{pey2013,
   author  = {Pey, J. and Querol, X. and Alastuey, A. and Forastiere, F. and Stafoggia, M.},
   title   = {African dust outbreaks over the {Mediterranean Basin} during 2001--2011: {PM$_{10}$} concentrations, phenomenology and trends, and its relation with synoptic and mesoscale meteorology},
@@ -187,9 +185,7 @@
   note    = {Acceso: solo resumen}
 }
 
-% ---------------- Composicion y quimica (datos reales) ---------------
-
-@article{querol2019stoten,
+@article{querol2019dustspain,
   author  = {Querol, X. and P{\'e}rez, N. and Reche, C. and Ealo, M. and Ripoll, A. and Tur, J. and Pandolfi, M. and Pey, J. and Salvador, P. and Moreno, T. and Alastuey, A.},
   title   = {African dust and air quality over {Spain}: Is it only dust that matters?},
   journal = {Science of The Total Environment},
@@ -200,7 +196,7 @@
   note    = {Acceso: solo resumen. Articulo asociado al conjunto de datos querol2020data}
 }
 
-@misc{querol2020data,
+@misc{querol2020dustdata,
   author       = {Querol, Xavier},
   title        = {Data for: {African} dust and air quality over {Spain}: Is it only dust that matters?},
   howpublished = {Mendeley Data, version 1},
@@ -243,8 +239,6 @@
   note    = {Acceso: solo resumen}
 }
 
-% ---------------- Usos del metodo (salud y politica) -----------------
-
 @article{stafoggia2016,
   author  = {Stafoggia, Massimo and Zauli-Sajani, Stefano and Pey, Jorge and Samoli, Evangelia and Alessandrini, Ester and Basaga{\~n}a, Xavier and Cernigliaro, Achille and Chiusolo, Monica and Demaria, Moreno and D{\'i}az, Julio and Faustini, Annunziata and Katsouyanni, Klea and Kelessis, Apostolos G. and Linares, Cristina and Marchesi, Stefano and Medina, Sylvia and Pandolfi, Paolo and P{\'e}rez, Noem{\'i} and Querol, Xavier and Randi, Giorgia and Ranzi, Andrea and Tobias, Aurelio and Forastiere, Francesco},
   title   = {Desert Dust Outbreaks in {Southern Europe}: Contribution to Daily {PM10} Concentrations and Short-Term Associations with Mortality and Hospital Admissions},
@@ -278,20 +272,6 @@
   year        = {2012},
   doi         = {10.2800/55574},
   note        = {DOI resuelto en doi.org (Oficina de Publicaciones). Acceso: indice}
-}
-
-% ---------------- Modelos y reanalisis -------------------------------
-
-@article{marecal2015,
-  author  = {Mar{\'e}cal, V. and Peuch, V.-H. and Andersson, C. and Andersson, S. and Arteta, J. and Beekmann, M. and Benedictow, A. and Bergstr{\"o}m, R. and Bessagnet, B. and Cansado, A. and others},
-  title   = {A regional air quality forecasting system over {Europe}: the {MACC-II} daily ensemble production},
-  journal = {Geoscientific Model Development},
-  year    = {2015},
-  volume  = {8},
-  number  = {9},
-  pages   = {2777--2813},
-  doi     = {10.5194/gmd-8-2777-2015},
-  note    = {Acceso: solo resumen}
 }
 
 @article{cuevas2015,
@@ -364,8 +344,6 @@
   note    = {Acceso: solo resumen}
 }
 
-% ---------------- Metodologia estadistica del diseno -----------------
-
 @article{schuirmann1987,
   author  = {Schuirmann, Donald J.},
   title   = {A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence of average bioavailability},
@@ -390,26 +368,270 @@
   note    = {Acceso: solo metadatos}
 }
 
-@article{kunsch1989,
-  author  = {K{\"u}nsch, Hans R.},
-  title   = {The Jackknife and the Bootstrap for General Stationary Observations},
-  journal = {The Annals of Statistics},
-  year    = {1989},
-  volume  = {17},
-  number  = {3},
-  pages   = {1217--1241},
-  doi     = {10.1214/aos/1176347265},
-  note    = {Acceso: solo metadatos}
+% ---------------- 2. Incorporadas de la revision de ChatGPT ----------
+
+@article{achilleos2020,
+  author = {Achilleos, Souzana and Mouzourides, Petros and Kalivitis, Nikos and Katra, Itzhak and Kloog, Itai and Kouis, Panayiotis and Middleton, Nicos and Mihalopoulos, Nikos and Neophytou, Marina and Panayiotou, Andrie and Papatheodorou, Stefania and Savvides, Chrysanthos and Tymvios, Filippos and Vasiliadou, Emily and Yiallouros, Panayiotis and Koutrakis, Petros},
+  title = {Spatio-temporal variability of desert dust storms in Eastern Mediterranean (Crete, Cyprus, Israel) between 2006 and 2017 using a uniform methodology},
+  year = {2020},
+  journal = {Science of The Total Environment},
+  volume = {714},
+  pages = {136693},
+  doi = {10.1016/j.scitotenv.2020.136693},
+  url = {https://doi.org/10.1016/j.scitotenv.2020.136693},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
 }
 
-@article{politis1994,
-  author  = {Politis, Dimitris N. and Romano, Joseph P.},
-  title   = {The Stationary Bootstrap},
-  journal = {Journal of the American Statistical Association},
-  year    = {1994},
-  volume  = {89},
-  number  = {428},
-  pages   = {1303--1313},
-  doi     = {10.1080/01621459.1994.10476870},
-  note    = {Acceso: solo metadatos}
+@article{bimenyimana2026,
+  author = {Bimenyimana, Elie and Sciare, Jean and Pikridas, Michael and Oikonomou, Konstantina and Iakovides, Minas and Vasiliadou, Emily and Savvides, Chrysanthos and Mihalopoulos, Nikos},
+  title = {Persistent high {PM} pollution in the Eastern Mediterranean and Middle East: insights from long-term observations and source apportionment in Cyprus},
+  year = {2026},
+  journal = {Atmospheric Chemistry and Physics},
+  volume = {26},
+  number = {2},
+  pages = {1605--1622},
+  doi = {10.5194/acp-26-1605-2026},
+  url = {https://doi.org/10.5194/acp-26-1605-2026},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@misc{cams2021,
+  author = {{Copernicus Atmosphere Monitoring Service}},
+  title = {{CAMS} European air quality reanalyses},
+  howpublished = {ECMWF, CAMS Atmosphere Data Store},
+  year = {2021},
+  doi = {10.24381/7cc0465a},
+  url = {https://ads.atmosphere.copernicus.eu/doi/10.24381/7cc0465a},
+  note = {CAMS Atmosphere Data Store dataset. Incorporada de la revision paralela de ChatGPT; DOI comprobado por Claude en DataCite}
+}
+
+@article{colette2025,
+  author = {Colette, Augustin and Collin, Gaëlle and Besson, François and Blot, Etienne and Guidard, Vincent and Meleux, Frédérik and Royer, Adrien and Petiot, Valentin and Miller, Claire and Fermond, Oihana and Jeant, Alizé and Adani, Mario and Arteta, Joaquim and Benedictow, Anna and Bergström, Robert and Bowdalo, Dene and Brandt, Jorgen and Briganti, Gino and Carvalho, Ana C. and Christensen, Jesper Heile and Couvidat, Florian and D'Elia, Ilaria and D'Isidoro, Massimo and Denier van der Gon, Hugo and Descombes, Gaël and Di Tomaso, Enza and Douros, John and Escribano, Jeronimo and Eskes, Henk and Fagerli, Hilde and Fatahi, Yalda and Flemming, Johannes and Friese, Elmar and Frohn, Lise and Gauss, Michael and Geels, Camilla and Guarnieri, Guido and Guevara, Marc and Guion, Antoine and Guth, Jonathan and Hänninen, Risto and Hansen, Kaj and Im, Ulas and Janssen, Ruud and Jeoffrion, Marine and Joly, Mathieu and Jones, Luke and Jorba, Oriol and Kadantsev, Evgeni and Kahnert, Michael and Kaminski, Jacek W. and Kouznetsov, Rostislav and Kranenburg, Richard and Kuenen, Jeroen and Lange, Anne Caroline and Langner, Joachim and Lannuque, Victor and Macchia, Francesca and Manders, Astrid and Mircea, Mihaela and Nyiri, Agnes and Olid, Miriam and Pérez García-Pando, Carlos and Palamarchuk, Yuliia and Piersanti, Antonio and Raux, Blandine and Razinger, Miha and Robertson, Lennard and Segers, Arjo and Schaap, Martijn and Siljamo, Pilvi and Simpson, David and Sofiev, Mikhail and Stangel, Anders and Struzewska, Joanna and Tena, Carles and Timmermans, Renske and Tsikerdekis, Thanos and Tsyro, Svetlana and Tyuryakov, Svyatoslav and Ung, Anthony and Uppstu, Andreas and Valdebenito, Alvaro and van Velthoven, Peter and Vitali, Lina and Ye, Zhuyun and Peuch, Vincent-Henri and Rouïl, Laurence},
+  title = {Copernicus Atmosphere Monitoring Service – Regional Air Quality Production System v1.0},
+  year = {2025},
+  journal = {Geoscientific Model Development},
+  volume = {18},
+  number = {19},
+  pages = {6835--6883},
+  doi = {10.5194/gmd-18-6835-2025},
+  url = {https://doi.org/10.5194/gmd-18-6835-2025},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{diemoz2026,
+  author = {Diémoz, Henri and Barnaba, Francesca and Ferrero, Luca and Tombolato, Ivan K. F. and Mapelli, Caterina and Bellini, Annachiara and Desandré, Claudia and Magri, Tiziana and Zublena, Manuela},
+  title = {From real-time to long-term source apportionment of {PM 10} using high-time-resolution measurements of aerosol physical properties: methodology and example application at an urban background site (Aosta, Italy)},
+  year = {2026},
+  journal = {Atmospheric Measurement Techniques},
+  volume = {19},
+  number = {11},
+  pages = {3625--3665},
+  doi = {10.5194/amt-19-3625-2026},
+  url = {https://doi.org/10.5194/amt-19-3625-2026},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{field2007,
+  author = {Field, C. A. and Welsh, A. H.},
+  title = {Bootstrapping Clustered Data},
+  year = {2007},
+  journal = {Journal of the Royal Statistical Society Series B: Statistical Methodology},
+  volume = {69},
+  number = {3},
+  pages = {369--390},
+  doi = {10.1111/j.1467-9868.2007.00593.x},
+  url = {https://doi.org/10.1111/j.1467-9868.2007.00593.x},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{gkikas2013,
+  author = {Gkikas, A. and Hatzianastassiou, N. and Mihalopoulos, N. and Katsoulis, V. and Kazadzis, S. and Pey, J. and Querol, X. and Torres, O.},
+  title = {The regime of intense desert dust episodes in the Mediterranean based on contemporary satellite observations and ground measurements},
+  year = {2013},
+  journal = {Atmospheric Chemistry and Physics},
+  volume = {13},
+  number = {23},
+  pages = {12135--12154},
+  doi = {10.5194/acp-13-12135-2013},
+  url = {https://doi.org/10.5194/acp-13-12135-2013},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{gobbi2013,
+  author = {Gobbi, G. P. and Angelini, F. and Barnaba, F. and Costabile, F. and Baldasano, J. M. and Basart, S. and Sozzi, R. and Bolignano, A.},
+  title = {Changes in particulate matter physical properties during Saharan advections over Rome (Italy): a four-year study, 2001–2004},
+  year = {2013},
+  journal = {Atmospheric Chemistry and Physics},
+  volume = {13},
+  number = {15},
+  pages = {7395--7404},
+  doi = {10.5194/acp-13-7395-2013},
+  url = {https://doi.org/10.5194/acp-13-7395-2013},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{gomezlosada2015,
+  author = {Gómez-Losada, Álvaro and Pires, José Carlos M. and Pino-Mejías, Rafael},
+  title = {Time series clustering for estimating particulate matter contributions and its use in quantifying impacts from deserts},
+  year = {2015},
+  journal = {Atmospheric Environment},
+  volume = {117},
+  pages = {271--281},
+  doi = {10.1016/j.atmosenv.2015.07.027},
+  url = {https://doi.org/10.1016/j.atmosenv.2015.07.027},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{lacima2023,
+  author = {Lacima, Aleksander and Petetin, Hervé and Soret, Albert and Bowdalo, Dene and Jorba, Oriol and Chen, Zhaoyue and Méndez Turrubiates, Raúl F. and Achebak, Hicham and Ballester, Joan and Pérez García-Pando, Carlos},
+  title = {Long-term evaluation of surface air pollution in {CAMSRA} and {MERRA-2} global reanalyses over Europe (2003–2020)},
+  year = {2023},
+  journal = {Geoscientific Model Development},
+  volume = {16},
+  number = {9},
+  pages = {2689--2718},
+  doi = {10.5194/gmd-16-2689-2023},
+  url = {https://doi.org/10.5194/gmd-16-2689-2023},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{nava2012,
+  author = {Nava, S. and Becagli, S. and Calzolai, G. and Chiari, M. and Lucarelli, F. and Prati, P. and Traversi, R. and Udisti, R. and Valli, G. and Vecchi, R.},
+  title = {Saharan dust impact in central Italy: An overview on three years elemental data records},
+  year = {2012},
+  journal = {Atmospheric Environment},
+  volume = {60},
+  pages = {444--452},
+  doi = {10.1016/j.atmosenv.2012.06.064},
+  url = {https://doi.org/10.1016/j.atmosenv.2012.06.064},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{papetta2026,
+  author = {Papetta, Alkistis and Herrero del Barrio, Celia and Aslanoğlu, S. Yeşer and Chadoulis, Rizos-Theodoros and Charalampous, Georgia and Herrero-Anta, Sara and Kouklaki, Dimitra and Mytilinaios, Michail and Moustaka, Anna and Proestakis, Emmanouil and Amiridis, Vassilis and Spyrou, Christos and Gkikas, Antonis and Pikridas, Michael and Kezoudi, Maria and Marenco, Franco and Sciare, Jean and Vandenbussche, Sophie and Solomos, Stavros and Kazadzis, Stelios and Fountoulakis, Ilias},
+  title = {Source-dependent optical and mineral signatures of dust outbreaks over the Mediterranean},
+  year = {2026},
+  journal = {Atmospheric Chemistry and Physics},
+  volume = {26},
+  number = {17},
+  pages = {12395--12434},
+  doi = {10.5194/acp-26-12395-2026},
+  url = {https://doi.org/10.5194/acp-26-12395-2026},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@phdthesis{pey2008,
+  author = {Pey Betrán, Jorge},
+  title = {Caracterización fisico-química de los aerosoles atmosféricos en el Mediterráneo Occidental},
+  year = {2008},
+  school = {Universitat Politècnica de Catalunya},
+  doi = {10.5821/dissertation-2117-94310},
+  url = {https://doi.org/10.5821/dissertation-2117-94310},
+  note = {Incorporada de la revision paralela de ChatGPT; DOI comprobado por Claude en Crossref. Origen del P40 segun miteco2013}
+}
+
+@article{querol2009b,
+  author = {Querol, X and Alastuey, A and Pey, J and Pérez, N and Escudero, M and Castillo, S and Cristóbal, Á and Pallarés, M and González, A and Jiménez, S and Alonso, N and Alonso-Pérez, S and Cuevas, E and Rosa, J de la},
+  title = {African dust influence on ambient {PM} levels in South-Western Europe (Spain and Portugal): A quantitative approach to support implementation of Air Quality Directives},
+  year = {2009},
+  journal = {IOP Conference Series: Earth and Environmental Science},
+  volume = {7},
+  pages = {012018},
+  doi = {10.1088/1755-1307/7/1/012018},
+  url = {https://doi.org/10.1088/1755-1307/7/1/012018},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@techreport{targa2025,
+  author = {Targa, Jaume and Colina, María and Querol, Xavier and Pey, Jorge},
+  title = {Analysis of natural source and winter sanding and salting contributions},
+  year = {2025},
+  institution = {Publications Office of the European Union},
+  doi = {10.2779/0321011},
+  url = {https://doi.org/10.2779/0321011},
+  note = {Incorporada de la revision paralela de ChatGPT; DOI resuelto en doi.org (Oficina de Publicaciones); autores y contenido no comprobados por Claude}
+}
+
+@article{tobias2020,
+  author = {Tobías, Aurelio and Stafoggia, Massimo},
+  title = {Modeling Desert Dust Exposures in Epidemiologic Short-term Health Effects Studies},
+  year = {2020},
+  journal = {Epidemiology},
+  volume = {31},
+  number = {6},
+  pages = {788--795},
+  doi = {10.1097/ede.0000000000001255},
+  url = {https://doi.org/10.1097/ede.0000000000001255},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+@article{vogel2025,
+  author = {Vogel, Franziska and Putero, Davide and Bonasoni, Paolo and Cristofanelli, Paolo and Zanatta, Marco and Marinoni, Angela},
+  title = {Saharan dust transport event characterization in the Mediterranean atmosphere using 21 years of in-situ observations},
+  year = {2025},
+  journal = {Atmospheric Chemistry and Physics},
+  volume = {25},
+  number = {21},
+  pages = {15453--15468},
+  doi = {10.5194/acp-25-15453-2025},
+  url = {https://doi.org/10.5194/acp-25-15453-2025},
+  note = {Incorporada de la revision paralela de ChatGPT (25-nov-2026); DOI comprobado por Claude en Crossref}
+}
+
+% ---------------- 3. Normativa y documentos oficiales (sin DOI) ------
+
+@misc{europeanparliament2008airquality,
+  author       = {{European Parliament and Council of the European Union}},
+  title        = {Directive 2008/50/{EC} of 21 May 2008 on ambient air quality and cleaner air for {Europe}},
+  howpublished = {Official Journal of the European Union, L 152, 11.6.2008, p. 1},
+  year         = {2008},
+  note         = {CELEX 32008L0050. Art. 20: contribuciones de fuentes naturales. Derogada con efecto 12.12.2026 por la Directiva (UE) 2024/2881, art. 31},
+  url          = {http://data.europa.eu/eli/dir/2008/50/oj}
+}
+
+@misc{europeanparliament2024airquality,
+  author       = {{European Parliament and Council of the European Union}},
+  title        = {Directive ({EU}) 2024/2881 of 23 October 2024 on ambient air quality and cleaner air for {Europe} (recast)},
+  howpublished = {Official Journal of the European Union, L, 2024/2881, 20.11.2024},
+  year         = {2024},
+  note         = {CELEX 32024L2881. Art. 16: contribuciones de fuentes naturales; art. 31: derogacion de 2008/50/CE con efecto 12.12.2026},
+  url          = {http://data.europa.eu/eli/dir/2024/2881/oj}
+}
+
+@misc{comision2026,
+  author       = {{European Commission}},
+  title        = {Commission Implementing Decision ({EU}) 2026/2488 of 10 November 2026 laying down rules for the application of Directive ({EU}) 2024/2881 as regards technical details for demonstration and subtraction of exceedances attributable to natural sources},
+  howpublished = {Official Journal of the European Union, L, 2026/2488, 11.11.2026},
+  year         = {2026},
+  note         = {C/2026/7462. Acceso: texto via extraccion automatica (WebFetch); releer arts. 2 y 4 y anexo antes de citarla},
+  url          = {http://data.europa.eu/eli/dec_impl/2026/2488/oj}
+}
+
+@misc{europeancommission2011naturalsources,
+  author       = {{European Commission}},
+  title        = {Commission Staff Working Paper establishing guidelines for demonstration and subtraction of exceedances attributable to natural sources under the Directive 2008/50/{EC} on ambient air quality and cleaner air for {Europe}},
+  howpublished = {SEC(2011) 208 final, Brussels, 15.2.2011; transmitted to the Council as document 6771/11},
+  year         = {2011},
+  note         = {Identificador oficial comprobado en el registro del Consejo. Acceso: resumen y fragmentos citados por barnaba2022},
+  url          = {https://data.consilium.europa.eu/doc/document/ST-6771-2011-INIT/en/pdf}
+}
+
+@techreport{querol2013procedimiento,
+  author       = {{IDAEA-CSIC} and {Universidade Nova de Lisboa} and {AEMET} and {CIEMAT} and {Universidad de Huelva}},
+  title        = {Procedimiento para la identificaci{\'o}n de episodios naturales de {PM10} y {PM2,5}, y la demostraci{\'o}n de causa en lo referente a las superaciones del valor l{\'i}mite diario de {PM10}},
+  institution  = {Ministerio de Agricultura, Alimentaci{\'o}n y Medio Ambiente (Espa{\~n}a) y Ag{\^e}ncia Portuguesa do Ambiente},
+  year         = {2013},
+  type         = {Documento t{\'e}cnico},
+  note         = {Revisi{\'o}n de abril de 2013. Acceso: texto completo via extraccion automatica (WebFetch); comprobar paginas citadas (secc. 1.6, p. 16; secc. 2.2.1, pp. 20--23)},
+  url          = {https://www.miteco.gob.es/content/dam/miteco/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/metodologiaparaepisodiosnaturales-revabril2013_tcm30-186522.pdf}
+}
+
+@techreport{arpalazio2021,
+  author       = {{ARPA Lazio}},
+  title        = {Valutazione della qualit{\`a} dell'aria della {Regione Lazio} 2020},
+  institution  = {Agenzia Regionale per la Protezione Ambientale del Lazio},
+  year         = {2021},
+  type         = {Informe anual},
+  note         = {Publicado en el Bollettino Ufficiale della Regione Lazio n. 72, suplemento 3, 20-7-2021. Anexo 1, metodologia b, p. 83: ventana DIAPASON anclada al episodio. Comprobado por ChatGPT; no abierto por Claude},
+  url          = {https://www.arpalazio.it/documents/20124/55931/Valutazione_QA_2020_rev_07.pdf#page=83}
 }
