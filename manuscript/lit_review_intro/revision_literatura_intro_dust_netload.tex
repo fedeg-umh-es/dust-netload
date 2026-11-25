@@ -1,0 +1,278 @@
+% =====================================================================
+% DUST-NETLOAD -- Revision de literatura y arquitectura de la Introduccion
+% Material de trabajo para el autor. NO es un borrador de la Introduccion.
+% Compilar en Overleaf con pdfLaTeX + BibTeX (natbib).
+% Bibliografias: dust_netload_intro.bib (con DOI) + normativa.bib (sin DOI)
+% Fecha de la busqueda: 25 de noviembre de 2026
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs,longtable,array,pdflscape}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[round,authoryear]{natbib}
+\usepackage{xcolor}
+\setlist{itemsep=2pt,topsep=3pt}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\HECHO}{\textbf{[HECHO]}}
+\newcommand{\INF}{\textbf{[INFERENCIA]}}
+\newcommand{\HIP}{\textbf{[HIPÓTESIS]}}
+\newcommand{\PEND}{\textbf{[PENDIENTE]}}
+\newcommand{\RECO}{\textbf{[RECOMENDACIÓN]}}
+\setlength{\parskip}{4pt}
+
+\title{DUST-NETLOAD\\[2pt]\large Revisión de literatura verificada y arquitectura argumental de la Introducción}
+\author{Material de apoyo para el autor (F. García Crespi)}
+\date{25 de noviembre de 2026}
+
+\begin{document}
+\maketitle
+
+\section*{0. Alcance, supuestos y límites de esta entrega}
+
+\begin{itemize}
+  \item Este documento \textbf{no redacta la Introducción}. Entrega la evidencia verificada, el diagnóstico del hueco y el esqueleto argumental. No incluye texto de ejemplo en inglés para no interferir con la redacción del autor.
+  \item \textbf{Supuesto 1.} La regla ``campo \texttt{doi} obligatorio'' se aplica al fichero principal \texttt{dust\_netload\_intro.bib}. La normativa sin DOI (directivas, decisión de ejecución, guía SEC y procedimiento de 2013) va en \texttt{normativa.bib}, con su identificador oficial (CELEX/ELI o número de documento) comprobado en la fuente. Si el autor prefiere un único fichero, basta con concatenarlos.
+  \item \textbf{Supuesto 2.} Los resultados del proyecto se toman exclusivamente de la lista de resultados congelados facilitada. No se ha consultado el repositorio del Victus.
+  \item \textbf{Límites de acceso.} ScienceDirect bloqueó la descarga directa; Scite no estaba disponible (sin plan activo); la descarga del texto completo de \citet{barnaba2017} desde los repositorios institucionales no se pudo completar. Por ello \citet{escudero2007} se usa solo a través de lo que describen de él fuentes leídas (\citealp{querol2026,miteco2013}). \textbf{Actualización (25-nov-2026):} \citet{barnaba2017} y su material suplementario los ha leído ChatGPT a partir del PDF editorial (informe en \texttt{lectura\_barnaba2017\_chatgpt.md}). En una segunda pasada, ChatGPT comprobó sobre el PDF la tabla~E1, la fig.~B3 y §2.4, y corrigió dos puntos de la primera lectura. Claude no lo ha verificado contra el PDF; lo que se toma de ese informe está marcado como tal. Esto condiciona el veredicto del hueco (sección~4).
+  \item Los textos de EUR-Lex y del procedimiento de 2013 se leyeron mediante extracción automática resumida; las referencias a artículos y páginas deben comprobarse a mano antes del envío.
+\end{itemize}
+
+% =====================================================================
+\section{Estrategia de búsqueda reproducible}
+
+\textbf{Fecha:} 25-nov-2026. \textbf{Fuentes:} API de Crossref (\texttt{query.bibliographic}, ordenación por relevancia), API de OpenAlex (\texttt{search}, con recuento total), Consensus (búsqueda semántica, 50 registros), buscador web general, EUR-Lex, registro del Consejo de la UE, MITECO y DataCite. Las APIs de Crossref devuelven recuentos totales que no son informativos (coincidencia parcial de términos); por eso se informa del número de registros \emph{cribados} (los primeros por relevancia), no del total.
+
+\textbf{Criterios de inclusión.} (i) Define, modifica, aplica o evalúa el método estadístico de carga neta de polvo; (ii) aporta comparación con química, PMF u otro método independiente; (iii) documenta la frecuencia de días con polvo por región; (iv) describe los modelos o reanálisis usados en el diseño; (v) sustenta una decisión estadística del protocolo; (vi) norma o guía oficial vigente.
+\textbf{Exclusión.} Estudios de salud sin cuantificación del polvo neto; regiones fuera de Europa y el Mediterráneo; trabajos de predicción (forecasting) o aprendizaje automático (regla 8); actas sin texto accesible; artículos retirados.
+
+\begin{longtable}{P{1.1cm}P{5.6cm}P{2.6cm}P{1.5cm}P{1.5cm}}
+\toprule
+Bloque & Cadenas principales & Fuente & Cribados & Retenidos\\
+\midrule
+\endhead
+(a) & \textit{natural contributions PM10 desert dust Directive subtraction}; \textit{SEC(2011) 208}; \textit{procedimiento episodios naturales PM10 2013}; consulta directa CELEX 32008L0050, 32024L2881 y ELI dec\_impl/2026/2488 & OpenAlex (16), web, EUR-Lex, Consejo, MITECO & 16 + 20 & 6\\
+(b) & \textit{methodology quantification net African dust load}; \textit{``net dust'' PM10 percentile}; \textit{``net African dust''}; \textit{``African dust'' PM10 ``40th percentile''}; \textit{``desert dust'' ``moving percentile'' PM10} & Crossref (10), OpenAlex (21; 108; 27; 2) & 10 + 60 & 9\\
+(c) & \textit{comparison methodologies desert dust contribution statistical method chemical}; \textit{Saharan dust PM10 net load moving percentile evaluation chemical speciation}; consulta semántica en Consensus sobre el sesgo del método en función de la frecuencia de días con polvo frente a química & Crossref (2$\times$10), Consensus (50) & 70 & 8\\
+(d) & \textit{African dust outbreaks Mediterranean Basin 2001-2011}; \textit{desert dust Cyprus PM10 Agia Marina}; \textit{Achilleos Cyprus PM10 dust}; \textit{``dust days'' frequency percentile background PM10 bias} & Crossref (3$\times$10), OpenAlex (23) & 45 & 6\\
+(e) & \textit{CAMS regional ensemble evaluation dust PM10}; \textit{MACC-II daily ensemble}; \textit{MERRA-2 aerosol reanalysis evaluation}; \textit{BSC-DREAM8b}; modelos operativos de polvo en el Mediterráneo oriental & Crossref (5$\times$5–10) & 40 & 7\\
+(f) & \textit{two one-sided tests equivalence}; \textit{equivalence tests primer}; \textit{block bootstrap stationary observations}; \textit{stationary bootstrap} & Crossref (4$\times$5) & 20 & 4\\
+\bottomrule
+\end{longtable}
+
+\textbf{Resultado global.} Unos 300 registros cribados por título y, cuando procedía, por resumen; 34 referencias con DOI retenidas y 5 documentos oficiales. Las descartadas y las no verificadas están en \texttt{referencias\_no\_verificadas.md}.
+
+\textbf{Búsqueda específica del hueco.} Las cadenas del bloque (d) con ``\textit{dust days} + \textit{frequency} + \textit{percentile} + \textit{bias}'' (23 registros en OpenAlex) y la consulta semántica de Consensus (50 registros) no devolvieron ningún trabajo que estratifique el error del método por la fracción de días con polvo en la ventana. Además, se leyó el texto completo de la evaluación más reciente y próxima \citep{querol2026} buscando explícitamente análisis por frecuencia, duración de episodio, estación o número de días con polvo en la ventana (sección~4).
+
+% =====================================================================
+\section{Tabla de evidencia}
+
+Acceso: \textbf{TC} texto completo leído; \textbf{TCp} texto completo leído parcialmente o solo los pasajes pertinentes; \textbf{R} solo resumen; \textbf{M} solo metadatos (el contenido no se atribuye salvo a través de una fuente leída). Párrafos: P1--P7 de la sección~5.
+
+\begin{landscape}
+\small
+\begin{longtable}{P{2.6cm}P{2.0cm}P{0.9cm}P{7.6cm}P{5.6cm}P{1.4cm}P{1.8cm}}
+\toprule
+Clave & Revista / tipo & Acc. & Qué afirma y con qué datos & Limitaciones declaradas o detectadas & Párrafo & Etiqueta\\
+\midrule
+\endhead
+\multicolumn{7}{l}{\textit{(a) Marco regulatorio}}\\
+\citet{ec2008}\newline{\scriptsize\texttt{ec2008}} & Directiva & TCp & Art.~20: los Estados miembros comunican superaciones atribuibles a fuentes naturales con su evidencia; esas superaciones no computan; la Comisión debía publicar directrices. & Derogada con efecto 12-dic-2026. & P1 & HECHO\\
+\citet{eu2024}\newline{\scriptsize\texttt{eu2024}} & Directiva & TCp & Art.~16 mantiene la sustracción; la Comisión debía adoptar actos de ejecución con los detalles técnicos antes del 31-dic-2026; art.~31 deroga 2008/50/CE con efecto 12-dic-2026. & Lectura por extracción automática. & P1 & HECHO\\
+\citet{eu2026}\newline{\scriptsize\texttt{eu2026}} & Decisión de ejecución & TCp & Desarrolla el art.~16. Permite cualquier método apropiado que cumpla los principios del art.~1 (art.~2.1); el apoyo cualitativo puede incluir un aumento brusco del fondo de PM y un cociente PM$_{2.5}$/PM$_{10}$ bajo (art.~2.2); exige umbral específico cuando se usan modelos para clasificar días (art.~4.3). No prescribe percentil ni ventana. & Muy reciente (11-nov-2026); remite a un documento técnico de apoyo que no se ha localizado (PENDIENTE). & P1, P4 & HECHO\\
+\citet{ec2011}\newline{\scriptsize\texttt{ec2011}} & Guía SEC & R & Directrices de demostración y sustracción. Según la cita literal recogida en \citet{barnaba2022}, el P40 móvil mensual es un indicador específico de la península ibérica, no validado en otros países, y sin estudios específicos se prefiere un indicador más conservador (media de $\pm$15 días o P50 de 30 días). & No leída directamente; contenido vía \citet{barnaba2022}. & P2, P4 & HECHO (vía fuente secundaria)\\
+\citet{miteco2013}\newline{\scriptsize\texttt{miteco2013}} & Procedimiento técnico & TCp & Método oficial ibérico: P40 de una ventana móvil de 30 días con el día evaluado en la posición 15, en estaciones de fondo regional, tras excluir los días con polvo; la versión original usaba P30. Validación frente a materia mineral en Monagrega, Montseny y Castillo de Bellver con R$^2$ de 0,55 a 0,72. Los días con polvo pueden extenderse de un día antes a dos después. & Reconoce que el percentil óptimo debe determinarse por región con 2--3 años de datos. Lectura por extracción automática: comprobar páginas. & P2, P4 & HECHO\\
+\citet{eea2012}\newline{\scriptsize\texttt{eea2012}} & Informe técnico EEA & M & Revisión de los métodos notificados por los Estados miembros para 2008--2009. & Solo índice consultado. & P1 (opcional) & PENDIENTE\\
+\midrule
+\multicolumn{7}{l}{\textit{(b) Método del percentil móvil: origen y aplicaciones}}\\
+\citet{escudero2007}\newline{\scriptsize\texttt{escudero2007}} & Atmos. Environ. & M & Origen del método. Según \citet{querol2026} y \citet{miteco2013}: P30 de 30 días en posición 15 tras eliminar días con polvo, validado con química en tres estaciones de fondo regional. & No leído directamente. & P2 & HECHO (vía fuentes secundarias)\\
+\citet{pey2013}\newline{\scriptsize\texttt{pey2013}} & ACP & TCp & Aplica el procedimiento a estaciones de fondo regional de toda la cuenca (2001--2011). Frecuencia de episodios: menos del 20~\% de los días en el norte, 30--37~\% en el sur; Chipre en torno al 34~\%, con aportes también de desiertos de Oriente Próximo. & Frecuencias anuales, no la fracción dentro de ventanas de 30 días. & P2, P4 & HECHO\\
+\citet{querol2009}\newline{\scriptsize\texttt{querol2009}} & Atmos. Environ. & M & Contribuciones medias de polvo africano al PM$_{10}$ en la cuenca mediterránea. & No leído; solo como antecedente. & P2 (opcional) & PENDIENTE\\
+\citet{stafoggia2016}\newline{\scriptsize\texttt{stafoggia2016}} & Environ. Health Perspect. & R & Usa la carga neta estimada en 13 ciudades del sur de Europa (2001--2010) para efectos a corto plazo; en promedio el 15~\% de los días afectados; gradiente de frecuencia norte-sur y oeste-este. & Estudio de salud: no evalúa el error del método. & P2 & HECHO\\
+\citet{querol2019ei}\newline{\scriptsize\texttt{querol2019ei}} & Environ. Int. & R & Revisión: las diferencias entre estudios de salud pueden deberse a estrategias de monitorización distintas; propone métodos para separar fracciones de PM durante episodios. & Revisión, no evaluación cuantitativa del método. & P2 & HECHO\\
+\citet{barnaba2022}\newline{\scriptsize\texttt{barnaba2022}} & Environ. Int. & TCp & Aplica la variante Diapason (serie propia de cada estación, P50, ventana de $\pm$3 días) a más de 300 estaciones italianas (2006--2012). Número de días con polvo por estación y año de 13 a 184; frecuencias del 5--10~\% (norte) al 21--34~\% (sur). Motivo de acortar la ventana: variaciones meteorológicas importantes dentro de 30 días. & Validación del método resumida desde \citet{barnaba2017}; no estratifica error por frecuencia. & P2, P3, P4 & HECHO\\
+\citet{barnaba2017}\newline{\scriptsize\texttt{barnaba2017}} & Atmos. Environ. & TC* & Variante Diapason: serie propia de cada estación, fondo de $\pm$3 días sin polvo con la mediana. Con un día de referencia sin polvo, la discrepancia entre su PM$_{10}$ y la mediana del fondo es mínima con $\pm$3 días frente a ventanas de 5 a 15 días (Lacio, 2014; fig.~B3). No se especifica cómo se tratan otros días con polvo dentro de la ventana, así que no puede asumirse $f=0$ en esa prueba. Su implementación del método CE usa \textbf{P50} de 30 días en Fontechiari, no P40. Validación diaria en dos campañas de un mes (XRF/PIXE). En octubre de 2013, el método CE adelantó los máximos respecto a la química; los autores señalan tres factores concurrentes: fechas mal clasificadas, heterogeneidad de la pluma y un periodo posterior de vientos del norte que redujo el fondo de 30 días y elevó la carga estimada (§2.4, p.~294). Apéndice E: la contribución anual del polvo difiere entre métodos 0,2--0,4~$\mu$g/m$^3$ en Fontechiari (2012--2014). & No analiza el error según $f$, la duración del episodio ni la estación. No documenta una regla para episodios largos (mínimo de días válidos, ampliación de la ventana). El 2~\% que le atribuye \citet{barnaba2022} no corresponde a la contribución del polvo (sería el PM$_{10}$ descontado). *Lectura y comprobación de ChatGPT sobre el PDF; no verificada por Claude. & P3, P4, Discusión & HECHO (vía informe de ChatGPT)\\
+\midrule
+\multicolumn{7}{l}{\textit{(c) Comparaciones con química real u otros métodos}}\\
+\citet{querol2026}\newline{\scriptsize\texttt{querol2026}} & Atmos. Environ. & TC & Montseny y Barcelona, 2010--2023; 783 días con polvo de 5062 (15,5~\%) en Montseny; 197 muestras químicas en días con polvo. Compara P40/P50 y ventanas de 30/7 días frente a materia mineral. Con P50 y 30 días: pendiente 1,02, R$^2$ 0,88; con P40: pendiente 1,10 (sobrestimación). Error relativo muy dependiente de la concentración (más del 175~\% por debajo de 2~$\mu$g/m$^3$). La ventana de 7 días no puede calcularse en muchos episodios largos (más de 7 días consecutivos). Recomienda P50 de 30 días en fondo regional. & No analiza el error según la fracción de días con polvo en la ventana ni lo somete a prueba de equivalencia. La materia mineral incluye polvo regional; se añaden excedentes de otras especies. & P3, P4 & HECHO\\
+\citet{marconi2014}\newline{\scriptsize\texttt{marconi2014}} & ACP & TCp & Lampedusa 2007--2008: el contenido de polvo según la guía de la CE es 1,79 veces el obtenido como suma de óxidos (R = 0,852, n = 147). Lo atribuyen a un fondo regional alto, equivalente al percentil 48 del conjunto de datos, por encima del P40. & Una estación marina; la causa propuesta es el nivel de fondo, no la frecuencia. & P3 & HECHO\\
+\citet{diapouli2017}\newline{\scriptsize\texttt{diapouli2017}} & ACP & TC & Cinco ciudades (2013--2014). Análisis de sensibilidad de la carga neta frente a la identificación de días (número de modelos), la estación de fondo y el tipo de dato de entrada. P40 en Oporto, Barcelona y Florencia; P50 en Milán y Atenas. Con PM$_{10}$ como entrada la carga es mayor que con la componente mineral. & Un año de datos; la sensibilidad no incluye la frecuencia de días con polvo en la ventana. & P3 & HECHO\\
+\citet{viana2010}\newline{\scriptsize\texttt{viana2010}} & Environ. Sci. Technol. & R & Compara el método hispano-portugués con el de la Universidad de Tel Aviv; correlación con Al (r$^2$ 0,72) y con un factor PMF (r$^2$ 0,79). & Solo resumen. & P3 & HECHO\\
+\citet{gama2020}\newline{\scriptsize\texttt{gama2020}} & Atmosphere & R & Portugal 2016: P40 móvil mensual frente a WRF-CHIMERE; el método de medidas da contribuciones mayores. Advierte del efecto de incendios simultáneos. & Un año; comparación entre métodos, no con química. & P3 & HECHO\\
+\citet{greilinger2019}\newline{\scriptsize\texttt{greilinger2019}} & Appl. Sci. & R & Austria 2013--2018: adapta el método (media de $\pm$15 días y umbrales); buen acuerdo con cargas de corteza en dos episodios. & Régimen de baja frecuencia; dos episodios de contraste. & P3 & HECHO\\
+\citet{aleksandropoulou2013}\newline{\scriptsize\texttt{aleksandropoulou2013}} & Aerosol Air Qual. Res. & R & Atenas 2001--2010: contribución del polvo en días de superación cercana al 50~\% (tráfico) y 72~\% (suburbana). & Sin contraste químico en el resumen. & P4 (opcional) & HECHO\\
+\midrule
+\multicolumn{7}{l}{\textit{(d) Frecuencia de episodios, régimen oriental y tendencias}}\\
+\citet{achilleos2014}\newline{\scriptsize\texttt{achilleos2014}} & J. Air Waste Manag. Assoc. & R & Nicosia y Ayia Marina: fondo de PM$_{10}$ anual de 27,3 a 35,6~$\mu$g/m$^3$; PM$_{10}$ medio cercano a 100~$\mu$g/m$^3$ en días de tormenta de polvo. & Medidas TEOM; no evalúa el método. & P4 & HECHO\\
+\citet{salvador2022}\newline{\scriptsize\texttt{salvador2022}} & npj Clim. Atmos. Sci. & R & Tendencia creciente significativa de los tipos de circulación asociados a episodios africanos en el Mediterráneo occidental (1948--2020). & Tendencia de circulación, no de la fracción $f$. & P4 & HECHO\\
+\citet{rodriguez2024}\newline{\scriptsize\texttt{rodriguez2024}} & ACP & R & Episodios extremos sin precedentes (2020--2022) en España y Portugal; algunos monitores subestiman concentraciones extremas. & Episodios extremos; no se refiere al método de descuento. & P4 (opcional) & HECHO\\
+\citet{querol2019stoten}\newline{\scriptsize\texttt{querol2019stoten}} & Sci. Total Environ. & R & España 2001--2016: el aumento de PM durante episodios no se debe solo a la carga mineral, también a contaminantes acumulados o co-transportados; el Al$_2$O$_3$ es buen trazador en su contexto. Artículo asociado al conjunto de datos \citet{querol2020data}. & Solo resumen. & P5 & HECHO\\
+\citet{querol2020data}\newline{\scriptsize\texttt{querol2020data}} & Conjunto de datos & M & Datos químicos de Montseny y Montsec (DOI de Mendeley comprobado en DataCite). & Verificar en el propio depósito la versión y la licencia. & P5 & HECHO\\
+\citet{millanmartinez2021}\newline{\scriptsize\texttt{millanmartinez2021}} & Environ. Pollut. & R & Doce estaciones del sur de Europa: aumento de fuentes antropogénicas durante episodios norteafricanos (PMF). & No evalúa el método de descuento. & P3 (opcional) & HECHO\\
+\citet{clemente2023}\newline{\scriptsize\texttt{clemente2023}} & Aerosol Air Qual. Res. & R & Mediterráneo occidental, PMF en estación urbana y de fondo de montaña: el polvo sahariano pesa el 33~\% en montaña frente al 9~\% urbano. & Dos campañas de un mes. & Métodos/limitaciones & HECHO\\
+\citet{nicolas2008}\newline{\scriptsize\texttt{nicolas2008}} & Atmos. Environ. & M & PMF en una zona árida mediterránea (Elche). & No leído. Elche no entra en el cuerpo de resultados. & Fuera de la Introducción & PENDIENTE\\
+\midrule
+\multicolumn{7}{l}{\textit{(e) Modelos y reanálisis}}\\
+\citet{marecal2015}\newline{\scriptsize\texttt{marecal2015}} & Geosci. Model Dev. & R & Describe el conjunto regional europeo (CHIMERE, EMEP, LOTOS-EUROS, SILAM y otros) y su evaluación con estaciones. & Evaluación centrada en ozono, NO$_2$ y PM$_{10}$; no específica de polvo. & P5 & HECHO\\
+\citet{cuevas2015}\newline{\scriptsize\texttt{cuevas2015}} & ACP & M & Evaluación del polvo en el reanálisis MACC-II sobre el norte de África y Oriente Próximo. & No leído; reanálisis global, no el regional europeo usado. & P5 (opcional) & PENDIENTE\\
+\citet{basart2012}\newline{\scriptsize\texttt{basart2012}} & Tellus B & R & BSC-DREAM8b: correlación anual media de AOD de 0,35 en versiones operativas y 0,53 con mejoras. & AOD, no concentraciones en superficie. & P5 (opcional) & HECHO\\
+\citet{eleftheriou2025}\newline{\scriptsize\texttt{eleftheriou2025}} & Nat. Hazards Earth Syst. Sci. & R & Once modelos operativos de polvo frente a PM en superficie en Chipre, Grecia e Israel: la habilidad varía mucho con la estación y la fracción (R de $-0{,}24$ a 0,91); ningún modelo es óptimo en todos los casos. & Modelos de predicción de polvo, no el conjunto CAMS regional. & P5, objeción 2 & HECHO\\
+\citet{gelaro2017}, \citet{randles2017}\newline{\scriptsize\texttt{gelaro2017, randles2017}} & J. Climate & M & Descripción de MERRA-2 y de su reanálisis de aerosoles (necesario para la marca de días con polvo en Chipre). & No leídos. Chipre no entra en el cuerpo de resultados. & Métodos & PENDIENTE\\
+\citet{buchard2017}\newline{\scriptsize\texttt{buchard2017}} & J. Climate & R & Evaluación de aerosoles de MERRA-2: buen acuerdo general, con sesgos atribuibles a deficiencias del modelo. & PM$_{2.5}$, no polvo en PM$_{10}$. & Métodos & HECHO\\
+\midrule
+\multicolumn{7}{l}{\textit{(f) Diseño estadístico}}\\
+\citet{schuirmann1987}\newline{\scriptsize\texttt{schuirmann1987}} & J. Pharmacokinet. Biopharm. & M & Procedimiento TOST de dos pruebas unilaterales para equivalencia. & No leído; referencia canónica. & P5, Métodos & PENDIENTE\\
+\citet{lakens2017}\newline{\scriptsize\texttt{lakens2017}} & Soc. Psychol. Personal. Sci. & M & Guía práctica de pruebas de equivalencia con márgenes predefinidos. & No leído. & Métodos & PENDIENTE\\
+\citet{kunsch1989}, \citet{politis1994}\newline{\scriptsize\texttt{kunsch1989, politis1994}} & Ann. Stat.; JASA & M & Bootstrap por bloques y estacionario para datos dependientes. & No leídos; el remuestreo por episodios es una variante que debe justificarse en Métodos. & Métodos & PENDIENTE\\
+\bottomrule
+\end{longtable}
+\end{landscape}
+
+% =====================================================================
+\section{Fricción científica verificada}
+
+\subsection*{Lo que está demostrado}
+\begin{enumerate}
+  \item \HECHO{} La sustracción de contribuciones naturales sigue vigente con la nueva Directiva (art.~16) y su desarrollo de noviembre de 2026 no fija percentil ni ventana: deja el método en manos de los Estados miembros siempre que cumplan unos principios generales \citep{eu2024,eu2026}.
+  \item \HECHO{} El procedimiento ibérico de referencia resta el P40 de una ventana de 30 días calculada solo con días sin polvo \citep{miteco2013}. Se validó con química de forma agregada \citep{escudero2007,miteco2013} y la guía europea advierte de que ese indicador no está validado fuera de la península ibérica \citep[cita recogida en][]{barnaba2022}.
+  \item \HECHO{} Las evaluaciones existentes miden el error de forma agregada o según otros factores: concentración de polvo \citep{querol2026}, nivel de fondo regional \citep{marconi2014}, identificación de días, estación de fondo y tipo de dato \citep{diapouli2017}, tipo de estación \citep{querol2026,barnaba2022} y comparación entre métodos \citep{viana2010,gama2020}.
+  \item \HECHO{} La frecuencia de días con polvo varía mucho entre regímenes: en torno al 15~\% en Montseny \citep{querol2026}, por debajo del 20~\% en el norte de la cuenca y entre el 30 y el 37~\% en el sur, con Chipre cerca del 34~\% \citep{pey2013}; en Italia, de 13 a 184 días por estación y año \citep{barnaba2022}.
+  \item \HECHO{} La composición de la ventana ya aparece como problema práctico: la ventana corta no se puede calcular en episodios largos \citep{querol2026}, y la propuesta de acortar la ventana se justificó por la variabilidad meteorológica dentro de 30 días \citep{barnaba2022}. Con un día de referencia sin polvo, el fondo se estima mejor con $\pm$3 días que con ventanas más largas, y en una campaña de 2013 un periodo de vientos del norte posterior al episodio redujo el fondo de 30 días y elevó la carga estimada, junto con otros dos factores \citep[según la lectura de ChatGPT de][]{barnaba2017}. Se refiere a la longitud de la ventana y a las condiciones meteorológicas, no a $f$.
+\end{enumerate}
+
+\subsection*{Lo que es plausible pero no está demostrado}
+\begin{enumerate}[resume]
+  \item \INF{} Cuando la fracción $f$ de días con polvo en la ventana es alta, el fondo se estima con menos días y con días que pueden no ser representativos del día con polvo. Esto podría hacer que el error dependa de $f$. Ningún trabajo localizado lo ha contrastado.
+  \item \HIP{} Cualquier mecanismo concreto (meteorológico, estacional o de mezcla) que relacione $f$ con el error. El paper no lo evalúa y no debe sugerirlo como causa.
+  \item \INF{} La tendencia creciente del transporte de polvo hacia el Mediterráneo occidental \citep{salvador2022} hace relevante la pregunta a futuro, pero no implica por sí sola un aumento de $f$ en las ventanas de 30 días.
+\end{enumerate}
+
+\textbf{Fricción en una frase.} El método se ha validado en conjunto y su error se ha estudiado según la concentración, el fondo y el tipo de estación, pero no según la proporción de días con polvo en la ventana con la que se calcula el propio fondo, que varía mucho entre regímenes.
+
+% =====================================================================
+\section{Veredicto sobre el hueco}
+
+\textbf{PARCIALMENTE CUBIERTO.}
+
+\begin{itemize}
+  \item \textbf{Cubierto.} La evaluación del error del método frente a química real en Montseny, con un periodo más largo que el del proyecto, distintos percentiles y ventanas, y la dependencia respecto de la concentración \citep{querol2026}. También la validación agregada original \citep{escudero2007,miteco2013} y la sobrestimación en regímenes de fondo alto \citep{marconi2014}.
+  \item \textbf{No cubierto, según la búsqueda documentada.} El contraste de si el error cambia con $f$, con estratos predefinidos, margen de equivalencia y protocolo congelado. En el texto completo de \citet{querol2026} no hay análisis por frecuencia, número de días con polvo en la ventana, duración del episodio ni estación del año.
+  \item \textbf{Barnaba et al. (2017), pendiente cerrado.} \INF{} Según la lectura de ChatGPT del artículo y sus seis suplementos, no analiza el error según $f$: evalúa la longitud de la ventana en días sin polvo (fig.~B3), compara métodos con química en dos campañas y con métricas anuales (apéndice~E), y no estratifica por frecuencia, duración del episodio ni estación. Esto refuerza la parte no cubierta del hueco.
+  \item \textbf{Por qué todavía no ``hueco confirmado''.} (i) No se ha leído el texto completo de \citet{escudero2007}. (ii) El documento técnico de apoyo citado por la Decisión 2026/2488 no se ha localizado. Las comprobaciones sobre el PDF de \citet{barnaba2017} (tabla~E1, fig.~B3 y §2.4) las ha hecho ChatGPT en una segunda pasada, no el autor. \PEND{} Cerrar (i) y (ii) antes de afirmar la novedad en la Introducción.
+  \item \textbf{Advertencia de solapamiento.} \INF{} Los datos químicos reales proceden del mismo grupo y, al menos en Montseny, del mismo emplazamiento que \citet{querol2026}. La contribución debe presentarse como un estimando distinto sobre datos parcialmente compartidos, no como una nueva validación del método.
+  \item \textbf{Nota sobre el estimador.} \INF{} El estimador evaluado (P50, 31 días centrada) se parece más a la configuración que recomienda \citet{querol2026} (P50, 30 días) que al procedimiento oficial (P40, 30 días, posición 15). Es una decisión de encuadre que corresponde al autor: el paper evalúa una variante cercana a la recomendada recientemente, con la desviación respecto del procedimiento oficial declarada y cuantificada.
+\end{itemize}
+
+% =====================================================================
+\section{Arquitectura de la Introducción}
+
+Secuencia: contexto $\rightarrow$ problema $\rightarrow$ fricción $\rightarrow$ pregunta $\rightarrow$ qué hacemos $\rightarrow$ qué encontramos $\rightarrow$ contribuciones. Siete párrafos.
+
+\subsection*{P1. Contexto regulatorio}
+\begin{itemize}
+  \item \textbf{Función:} situar por qué importa cuantificar la carga neta de polvo.
+  \item \textbf{Afirmación central:} la normativa europea permite restar las contribuciones naturales demostradas al evaluar el cumplimiento, y el desarrollo de 2026 deja abierta la elección del método.
+  \item \textbf{Evidencia:} art.~20 de 2008/50/CE; art.~16 de 2024/2881; arts.~2 y 4 de la Decisión 2026/2488.
+  \item \textbf{Claves:} \texttt{ec2008}, \texttt{eu2024}, \texttt{eu2026}, \texttt{ec2011}.
+  \item \textbf{No afirmar:} que el método del percentil sea obligatorio en la UE; que la Decisión 2026/2488 lo adopte.
+\end{itemize}
+
+\subsection*{P2. El método y sus usos}
+\begin{itemize}
+  \item \textbf{Función:} presentar el método evaluado y por qué sus estimaciones tienen consecuencias.
+  \item \textbf{Afirmación central:} el método del percentil móvil, aplicado en España y Portugal desde la propuesta de \citet{escudero2007}, se ha extendido a otras regiones y alimenta tanto el cumplimiento como los estudios de salud.
+  \item \textbf{Evidencia:} procedimiento P40/30 días; aplicaciones a escala de cuenca e Italia; uso en epidemiología.
+  \item \textbf{Claves:} \texttt{escudero2007}, \texttt{miteco2013}, \texttt{pey2013}, \texttt{barnaba2022}, \texttt{stafoggia2016}, \texttt{querol2019ei}.
+  \item \textbf{No afirmar:} que el error del método altere conclusiones de salud publicadas.
+\end{itemize}
+
+\subsection*{P3. Qué se sabe de su error}
+\begin{itemize}
+  \item \textbf{Función:} reconocer las evaluaciones existentes antes de plantear la fricción.
+  \item \textbf{Afirmación central:} las comparaciones con química indican buen acuerdo agregado en fondo regional, pero con errores que dependen de la concentración, del nivel de fondo y del tipo de estación, y con variantes del método que alteran el resultado.
+  \item \textbf{Evidencia:} pendiente 1,10 con P40 frente a 1,02 con P50 y error relativo dependiente de la concentración \citep{querol2026}; factor 1,79 en Lampedusa \citep{marconi2014}; sensibilidad a la identificación y al tipo de dato \citep{diapouli2017}; comparación entre métodos \citep{viana2010,gama2020,greilinger2019}; con un día de referencia sin polvo, la estimación del fondo mejora con ventanas cortas \citep[fig.~B3]{barnaba2017}.
+  \item \textbf{Claves:} \texttt{querol2026}, \texttt{marconi2014}, \texttt{diapouli2017}, \texttt{viana2010}, \texttt{gama2020}, \texttt{greilinger2019}, \texttt{barnaba2017}.
+  \item \textbf{No afirmar:} que el método esté sesgado en general, ni que sea insesgado; que \citet{barnaba2017} evalúe el P40 oficial (usa P50); que ambos métodos coincidan dentro del 2~\% en la contribución del polvo.
+  \item \textbf{Nota para la Discusión:} un revisor puede objetar que \citet{barnaba2017} ya mostró que la ventana corta estima mejor el fondo. La respuesta es que la pregunta del paper no es qué ventana es óptima, sino si el error depende de $f$; pero el resultado de la fig.~B3 debe reconocerse.
+\end{itemize}
+
+\subsection*{P4. Fricción}
+\begin{itemize}
+  \item \textbf{Función:} identificar el aspecto no evaluado.
+  \item \textbf{Afirmación central:} el fondo se calcula con los días sin polvo de la ventana, la frecuencia de días con polvo varía mucho entre regímenes, y ninguna evaluación ha contrastado si el error cambia con esa fracción.
+  \item \textbf{Evidencia:} frecuencias por región \citep{pey2013,barnaba2022,querol2026}; advertencia de la guía sobre la validez fuera de la península (vía \citealp{barnaba2022}); limitaciones de la ventana en episodios largos \citep{querol2026}; ausencia de una regla documentada para episodios largos en la variante de $\pm$3 días y caso de 2013 en que un periodo de vientos del norte posterior al episodio redujo el fondo de 30 días y elevó la carga estimada, junto con otros dos factores \citep{barnaba2017}.
+  \item \textbf{Claves:} \texttt{pey2013}, \texttt{barnaba2022}, \texttt{barnaba2017}, \texttt{querol2026}, \texttt{ec2011}, \texttt{achilleos2014}, \texttt{salvador2022}.
+  \item \textbf{No afirmar:} un mecanismo físico; que una $f$ alta cause sesgo; que el caso de 2013 sea evidencia sobre $f$ (es un caso de una campaña de unos diez días); que el adelanto de los máximos se deba a la longitud de la ventana (los autores no lo atribuyen por separado); que la fig.~B3 corresponda a ventanas con $f=0$; que el hueco esté ``confirmado'' sin los PENDIENTES de la sección~4.
+\end{itemize}
+
+\subsection*{P5. Pregunta y diseño}
+\begin{itemize}
+  \item \textbf{Función:} formular la pregunta y el diseño sin entrar en detalle metodológico.
+  \item \textbf{Afirmación central:} se contrasta si el error en la carga neta diaria difiere entre ventanas con $f \geq 0{,}4$ y con $f \leq 0{,}2$, con margen de equivalencia de 5~$\mu$g/m$^3$ por día con polvo, protocolo congelado antes de calcular y bootstrap por episodios, usando química real como referencia y un mundo modelado como prueba de robustez.
+  \item \textbf{Evidencia:} datos químicos \citep{querol2020data,querol2019stoten}; conjunto regional europeo \citep{marecal2015}; marco estadístico \citep{schuirmann1987,lakens2017}.
+  \item \textbf{Claves:} \texttt{querol2020data}, \texttt{querol2019stoten}, \texttt{marecal2015}, \texttt{schuirmann1987}, \texttt{lakens2017}.
+  \item \textbf{No afirmar:} que el reanálisis sea la verdad de referencia; que se evalúe exactamente el procedimiento oficial (declarar aquí o en Métodos la desviación P50/31 días).
+\end{itemize}
+
+\subsection*{P6. Qué encontramos (en términos prudentes)}
+\begin{itemize}
+  \item \textbf{Función:} anticipar el resultado sin cifras nuevas.
+  \item \textbf{Afirmación central:} dentro del rango observado de $f$ (hasta 0,62), con química real no se detecta una dependencia relevante del error respecto de $f$; en el mundo modelado la conclusión depende del modelo.
+  \item \textbf{Evidencia:} resultados congelados (etapas 2 y 3).
+  \item \textbf{No afirmar:} ausencia de sesgo; validez general del procedimiento oficial; extrapolación a $f > 0{,}62$ o al Mediterráneo oriental; exclusión de efectos pequeños. Recordar que un sesgo común a ambos estratos se cancela en $\Delta$.
+\end{itemize}
+
+\subsection*{P7. Contribuciones numeradas (solo con resultados congelados)}
+\begin{enumerate}
+  \item Un contraste preespecificado de equivalencia de la dependencia del error respecto de $f$ con química real en dos estaciones de fondo regional: $\Delta = -0{,}15$~$\mu$g/m$^3$ por día con polvo, IC~90~\% $[-2{,}63;\ 2{,}27]$, dentro de $\pm 5$; la equivalencia se mantiene en abril--septiembre.
+  \item La comprobación de que esa conclusión no es robusta en un mundo modelado: equivalencia con EMEP, resultado no concluyente con CHIMERE y SILAM y efecto pequeño con LOTOS-EUROS, lo que indica que la evaluación con reanálisis depende del modelo.
+  \item La sensibilidad a la definición de la ventana: con la ventana de 7 días centrada en cada día con polvo, $\Delta = +4{,}35$, IC~90~\% $[0{,}67;\ 8{,}22]$, no concluyente.
+  \item Una consecuencia regulatoria condicional: en el escenario B no cambia la superación de 45~$\mu$g/m$^3$ en ningún día elegible; es un escenario, no una cota general.
+\end{enumerate}
+
+\subsection*{Test SKIP}
+Leyendo solo la afirmación central de cada párrafo: la normativa permite restar el polvo y no fija el método (P1); el método más usado es el percentil móvil, cuyas estimaciones se usan en cumplimiento y salud (P2); su error se ha estudiado según la concentración, el fondo y el tipo de estación (P3); no según la fracción de días con polvo de la ventana, que varía mucho entre regímenes (P4); contrastamos esa dependencia con un diseño de equivalencia congelado (P5); con química real no aparece una dependencia relevante dentro del rango observado, pero el resultado modelado depende del modelo (P6); de ahí cuatro contribuciones acotadas (P7). \textbf{El argumento se reconstruye sin huecos.} El punto débil es el paso P3$\rightarrow$P4: debe quedar claro que \citet{querol2026} no estratifica por $f$.
+
+\textbf{Aclaración pendiente para la contribución 3.} \PEND{} La lista de resultados congelados describe la ventana de 7 días como ``centrada en cada día con polvo'', y aparte declara como no ejecutado el análisis secundario de ventana corta anclada al episodio. Conviene confirmar en el registro de decisiones si la ventana de 7 días se refiere a la definición de $f$ o al cálculo del fondo, para no describirla de forma ambigua.
+
+% =====================================================================
+\section{Riesgos de lectura: tres objeciones de un revisor Q1}
+
+\paragraph{Objeción 1. ``\citet{querol2026} ya evaluó el método en Montseny frente a química, con más datos. ¿Qué añade este trabajo?''}
+\textbf{Lo que responde la evidencia.} \HECHO{} El texto completo de \citet{querol2026} no estratifica el error por $f$ ni aplica pruebas de equivalencia; evalúa el acuerdo agregado y la dependencia de la concentración. \textbf{Lo que no responde.} La coincidencia de emplazamiento y grupo de datos obliga a explicar qué parte de los datos se comparte y por qué el estimando es distinto. \RECO{} Citar \citet{querol2026} en P3 de forma explícita, con su resultado, y formular P4 en contraste directo con él.
+
+\paragraph{Objeción 2. ``El margen de $\pm 5$~$\mu$g/m$^3$ es amplio para cargas netas típicas de unos 8~$\mu$g/m$^3$''.}
+\textbf{Lo que responde la evidencia.} \HECHO{} En Montseny la carga mineral media en días con polvo es de 7,6~$\mu$g/m$^3$ y la carga neta química de 7,7~$\mu$g/m$^3$ \citep{querol2026}; un margen de 5~$\mu$g/m$^3$ equivale a una fracción grande de la carga típica. \textbf{Lo que no responde.} La literatura localizada no ofrece un umbral de relevancia regulatoria para la diferencia entre estratos. \citet{querol2026} solo indica que por debajo de unos 3~$\mu$g/m$^3$ las estimaciones son demasiado inciertas para el cumplimiento. \textbf{Riesgo alto.} \RECO{} Justificar el margen en Métodos con su lógica regulatoria preespecificada y declarar en Limitaciones que no excluye efectos menores de 5~$\mu$g/m$^3$.
+
+\paragraph{Objeción 3. ``La motivación apela a regímenes de $f$ alta, pero los datos llegan solo a $f = 0{,}62$ y proceden del Mediterráneo occidental''.}
+\textbf{Lo que responde la evidencia.} \HECHO{} La frecuencia anual en Chipre ronda el 34~\% \citep{pey2013} y los modelos de polvo tienen allí una habilidad muy variable \citep{eleftheriou2025}. \textbf{Lo que no responde.} Nada en los resultados congelados permite hablar de $f > 0{,}62$ ni del régimen oriental; la validación en Chipre está pendiente. \RECO{} En P4 presentar la variación de $f$ como motivo de la pregunta, no como promesa de cobertura; en P6 delimitar el rango; tratar Chipre como trabajo pendiente declarado.
+
+% =====================================================================
+\section{Control de calidad final}
+
+\subsection*{Afirmaciones que podrían ser más fuertes que su evidencia}
+\begin{itemize}
+  \item ``Ningún trabajo localizado contrasta el error según $f$'': se apoya en la búsqueda documentada y en la lectura completa de \citet{querol2026}, y en la lectura de ChatGPT de \citet{barnaba2017}, pero no en el texto completo de \citet{escudero2007}. Se ha mantenido el veredicto en PARCIALMENTE CUBIERTO por eso.
+  \item Lo que se atribuye a \citet{ec2011} y \citet{escudero2007} procede de fuentes secundarias leídas, y lo de \citet{barnaba2017}, de la lectura de ChatGPT; está marcado como tal en la tabla.
+  \item \textbf{Corrección (25-nov-2026):} la versión anterior atribuía a \citet{barnaba2017}, a través de \citet{barnaba2022}, un acuerdo dentro del 2~\% en la contribución anual del polvo. Según la tabla~E1, la diferencia en la contribución del polvo es de 0,2--0,4~$\mu$g/m$^3$ (16--67~\%); el 1,9~\% corresponde al PM$_{10}$ descontado.
+  \item La lectura de \citet{eu2024}, \citet{eu2026} y \citet{miteco2013} se hizo mediante extracción automática resumida: los números de artículo y página deben comprobarse a mano.
+  \item La inferencia sobre la representatividad de los días sin polvo con $f$ alta (punto 6 de la sección~3) es una inferencia, no un hecho; no debe aparecer en la Introducción como mecanismo.
+\end{itemize}
+
+\subsection*{Referencias sin verificar o con acceso insuficiente}
+\begin{itemize}
+  \item Todas las referencias de los dos \texttt{.bib} tienen DOI o identificador oficial comprobado; los metadatos (volumen, número, páginas y año) se han cotejado automáticamente con Crossref.
+  \item Acceso solo a metadatos (no usar para afirmar su contenido): \texttt{escudero2007}, \texttt{querol2009}, \texttt{nicolas2008}, \texttt{cuevas2015}, \texttt{gelaro2017}, \texttt{randles2017}, \texttt{schuirmann1987}, \texttt{lakens2017}, \texttt{kunsch1989}, \texttt{politis1994}, \texttt{eea2012}, \texttt{querol2020data}.
+  \item No verificadas o descartadas: ver \texttt{referencias\_no\_verificadas.md}.
+\end{itemize}
+
+\subsection*{Cifras que no proceden de los resultados congelados}
+Todas las cifras del proyecto ($\Delta$, intervalos, $f$ máximo, 45~$\mu$g/m$^3$) proceden de la lista de resultados congelados. Las demás cifras proceden de la literatura y llevan su fuente: 15,5~\% de días con polvo, pendientes 1,02 y 1,10, R$^2$ 0,88, error superior al 175~\%, 7,6 y 7,7~$\mu$g/m$^3$ \citep{querol2026}; 1,79, R = 0,852 y percentil 48 \citep{marconi2014}; 30--37~\%, menos del 20~\% y 34~\% \citep{pey2013}; 13--184 días \citep{barnaba2022}; $\pm$3 días y 0,2--0,4~$\mu$g/m$^3$ \citep[vía ChatGPT]{barnaba2017}; R$^2$ 0,55--0,72 \citep{miteco2013}; r$^2$ 0,72 y 0,79 \citep{viana2010}; 50 y 72~\% \citep{aleksandropoulou2013}; 27,3--35,6 y unos 100~$\mu$g/m$^3$ \citep{achilleos2014}; 33 y 9~\% \citep{clemente2023}; 0,35 y 0,53 \citep{basart2012}; R de $-0{,}24$ a 0,91 \citep{eleftheriou2025}; 15~\% \citep{stafoggia2016}. \PEND{} El umbral de 45~$\mu$g/m$^3$ debe citarse en el manuscrito con la tabla correspondiente del anexo de \citet{eu2024}, que no se ha comprobado aquí.
+
+\bibliographystyle{plainnat}
+\bibliography{dust_netload_intro,normativa}
+\end{document}
