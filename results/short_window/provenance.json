@@ -1,0 +1,39 @@
+{
+  "start_commit": "c1fef678d6c5930a7d6c25f90ca0d2d8faf436b3",
+  "seed": 20261015,
+  "n_boot": 10000,
+  "sesoi": 5.0,
+  "script_sha256": "21daefa2cbed5ec62ca7d2cf04333d5518dc273e22516cff1ecfc77dc68f9066",
+  "analysis_real_sha256": "e995dd3f97045e77acad080c181030023dbf9a9ec53c1504182ea1b4e2d7f4c2",
+  "inputs_sha256": {
+    "BCN PM_speciation_ 2009-2016supplementary.xlsx": "34d634db63a4bd9db9ce61ed40a44391afda6291f11178e8ba90ed6c72b40567",
+    "MSC PM_speciation_ 2009-2016supplementary.xlsx": "900acd355d36299088af198644812c5ba1d2c52bd4c910c8c2050d141b9b688a",
+    "MSY PM_speciation_ 2009-2016supplementary.xlsx": "f02b52133296133d626ca21c987a61a52f9826e1470ed125ff6963922176779c",
+    "Supplementary net dust contributions Spain.xlsx": "45ec917871e1ba046cce141c123d1d325c2474a154ac8afbcc0a0bdf22fe74eb"
+  },
+  "frozen_inputs_sha256": {
+    "results/stage2/results.json": "128e860c4278562f67c89b2431ccf35fda288860620be0dfcb066c10dd42aec2",
+    "results/stage2/samples.csv": "d8a3d0b1dd5d1cac1dccd685d2700f25e51515e34d234c6b4ce0718587eb573c"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6"
+  },
+  "data_audit": {
+    "MSY": {
+      "sin_present_pm_missing": 0,
+      "series": [
+        "2001-01-01",
+        "2016-12-31"
+      ]
+    },
+    "MSC": {
+      "sin_present_pm_missing": 0,
+      "series": [
+        "2001-01-01",
+        "2016-12-31"
+      ]
+    }
+  }
+}

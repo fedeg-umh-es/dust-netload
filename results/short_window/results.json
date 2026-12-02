@@ -1,0 +1,131 @@
+{
+  "variants": {
+    "principal": {
+      "y": "e_short",
+      "n": {
+        "high": 36,
+        "low": 36
+      },
+      "delta": 0.6022118974601758,
+      "ci90": [
+        -1.847263639145199,
+        3.115345050597011
+      ],
+      "ci95": [
+        -2.3047348656446562,
+        3.6718953473211937
+      ],
+      "valid_boot": 10000,
+      "valid_boot_frac": 1.0,
+      "decision": "equivalencia"
+    },
+    "diapason_fiel": {
+      "y": "e_short_diapason",
+      "n": {
+        "high": 33,
+        "low": 24
+      },
+      "delta": -1.6912851073746802,
+      "ci90": [
+        -4.2705829492725735,
+        0.9633255178999901
+      ],
+      "ci95": [
+        -4.716227139080148,
+        1.4928842058294205
+      ],
+      "valid_boot": 10000,
+      "valid_boot_frac": 1.0,
+      "decision": "equivalencia"
+    }
+  },
+  "strata_counts": [
+    {
+      "station": "MSC",
+      "stratum": "high",
+      "samples": 14,
+      "episodes": 11,
+      "samples_with_background": 13,
+      "episodes_with_background": 10,
+      "samples_lost": 1,
+      "episodes_lost": 1,
+      "samples_pm10_below_background": 2,
+      "episodes_with_pm10_below_background": 2,
+      "samples_diapason": 11,
+      "episodes_diapason": 9
+    },
+    {
+      "station": "MSC",
+      "stratum": "low",
+      "samples": 9,
+      "episodes": 7,
+      "samples_with_background": 9,
+      "episodes_with_background": 7,
+      "samples_lost": 0,
+      "episodes_lost": 0,
+      "samples_pm10_below_background": 1,
+      "episodes_with_pm10_below_background": 1,
+      "samples_diapason": 8,
+      "episodes_diapason": 7
+    },
+    {
+      "station": "MSY",
+      "stratum": "high",
+      "samples": 23,
+      "episodes": 16,
+      "samples_with_background": 23,
+      "episodes_with_background": 16,
+      "samples_lost": 0,
+      "episodes_lost": 0,
+      "samples_pm10_below_background": 1,
+      "episodes_with_pm10_below_background": 1,
+      "samples_diapason": 22,
+      "episodes_diapason": 15
+    },
+    {
+      "station": "MSY",
+      "stratum": "low",
+      "samples": 29,
+      "episodes": 26,
+      "samples_with_background": 27,
+      "episodes_with_background": 24,
+      "samples_lost": 2,
+      "episodes_lost": 2,
+      "samples_pm10_below_background": 11,
+      "episodes_with_pm10_below_background": 10,
+      "samples_diapason": 16,
+      "episodes_diapason": 15
+    }
+  ],
+  "gate_D": {
+    "result": {
+      "y": "e_q50_w31",
+      "n": {
+        "high": 33,
+        "low": 38
+      },
+      "delta": -0.15406520078700683,
+      "ci90": [
+        -2.631899508028562,
+        2.2712900960857576
+      ],
+      "ci95": [
+        -3.1093196936137235,
+        2.737156022921721
+      ],
+      "valid_boot": 10000,
+      "valid_boot_frac": 1.0,
+      "decision": "equivalencia"
+    },
+    "abs_diff_delta": 0.0,
+    "abs_diff_ci90": 0.0,
+    "samples_column_identical": true,
+    "expected": {
+      "delta": -0.15406520078700683,
+      "ci90": [
+        -2.631899508028562,
+        2.2712900960857576
+      ]
+    }
+  }
+}
