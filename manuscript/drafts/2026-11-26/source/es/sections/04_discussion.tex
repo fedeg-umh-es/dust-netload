@@ -1,0 +1,35 @@
+\section{Discusión}
+\label{sec:discussion}
+
+\subsection{Qué establece la comparación con química}
+
+La comparación con química respalda la equivalencia del error medio entre los estratos de $f$ alta y baja para el estimador p50 con una ventana centrada de 31 días en Montseny y Montsec. La diferencia ajustada por estación fue de $-0{,}15$~\ugm{} por día con polvo y el intervalo del 90\,\%, de $-2{,}63$ a $+2{,}27$, quedó dentro del margen preespecificado de $\pm 5$~\ugm{} por día con polvo (figura~\ref{fig:forest} y tabla~\ref{tab:chemistry-contrasts}). El análisis restringido a abril--septiembre y el ajustado por mes dieron la misma decisión de equivalencia. El intervalo principal sigue siendo compatible con diferencias menores en ambos sentidos. Un sesgo común a los dos estratos se cancelaría en $\Delta$, por lo que el sesgo absoluto queda sin determinar.
+
+\subsection{Qué aportan las comparaciones con CAMS}
+
+La comparación con CAMS en siete estaciones quedó por debajo del criterio de robustez entre modelos. Las cuatro estimaciones fueron negativas, lo que indica errores con signo más bajos en los días con $f$ alta dentro de cada modelo. La magnitud y la categoría de decisión variaron entre modelos. CHIMERE cumplió el criterio de efecto relevante con los tres umbrales fijos, mientras que EMEP mantuvo la equivalencia (tabla~\ref{tab:fixed-thresholds}). Las comparaciones con CAMS muestran cómo se comporta el estimador con distintas series modelizadas y clasificaciones de días con polvo. La comparación con química aporta la evidencia observacional en las dos estaciones españolas.
+
+En CHIMERE y SILAM, la mayor parte del $\Delta$ negativo corresponde al término de selección. Este término compara el PM$_{10}$ modelizado sin polvo del día evaluado con su media en los días sin marca de polvo de la ventana de fondo (figura~\ref{fig:decomposition} y tabla~\ref{tab:decomposition}). En CHIMERE, el ajuste por mes cambió $\Delta$ de $-4{,}81$ a $-1{,}85$~\ugm{} por día con polvo. Este cambio es compatible con una contribución de las diferencias estacionales entre estratos. La descomposición es algebraica y deja abierta la causa física de esas diferencias.
+
+El contraste de SILAM fue sensible a una incoherencia en los datos del reanálisis. El término de selección utiliza el PM$_{10}$ modelizado menos el polvo modelizado. En SILAM, el polvo superó al PM$_{10}$ total en más de \SI{0.01}{\ugm} en el 14,4\,\% de las observaciones de $f$ alta y el 8,3\,\% de las de $f$ baja del contraste principal (tabla~\ref{tab:dust-exclusion}). Al excluir esas observaciones de ambos estratos, $\Delta$ pasó de $-3{,}92$ a $-1{,}18$~\ugm{} por día con polvo (tabla~\ref{tab:cams-contrasts}). Este cambio corresponde al contraste total. Queda por determinar cuánto corresponde al término de selección.
+
+\subsection{Cobertura de las fracciones altas de días con polvo}
+
+El resultado con química se aplica al rango observado en el que pudimos estimar el error en las dos estaciones. Queda pendiente comprobar si se puede trasladar a condiciones de polvo más persistente en el sureste peninsular.
+
+Las observaciones utilizables del estrato alto llegaron a $f = 0{,}613$ en Montseny y $f = 0{,}621$ en Montsec. En Montsec, una muestra llegó a $f = 0{,}893$, pero había muy pocas observaciones sin polvo para estimar el fondo. Al aumentar la proporción de días con polvo en la ventana, disminuyen los días sin polvo disponibles para estimar el fondo.
+
+El análisis de sensibilidad con una ventana de 7 días, centrada por separado en cada día con polvo, conservó 13 muestras de $f$ alta y 31 de $f$ baja con error estimable. Su resultado fue no concluyente (tabla~\ref{tab:chemistry-contrasts}). El cambio en la cobertura de muestras limita lo que podemos atribuir solo a la longitud de la ventana.
+
+\citet{barnaba2017dustguidelines} motivaron un análisis de sensibilidad con ventana corta. Propusimos un fondo por episodio con los tres días anteriores a su inicio y los tres posteriores a su final, con el mismo anclaje que \href{https://www.arpalazio.it/documents/20124/55931/Valutazione_QA_2020_rev_07.pdf#page=83}{ARPA Lazio}. Fijamos un mínimo de dos días válidos sin polvo. Calculamos $f$ con la ventana principal centrada de 31 días. El análisis por episodio queda pendiente.
+% DE FEDE (no editado): contradice los resultados; la ventana corta ya se calculo (results/short_window, commit b854999).
+
+La validación externa prevista en Chipre para valores altos de $f$ quedó sin ejecutar. Requería una calibración satisfactoria de los días con polvo de MERRA-2 y una referencia química comparable que incluyera Ca elemental.
+
+\subsection{Implicaciones para el descuento de polvo}
+
+El resultado de equivalencia se aplica al p50 con ventana centrada de 31 días. El procedimiento del p40 descrito para la península ibérica utiliza 30 días, con el día evaluado en la posición 15 (figura~\ref{fig:scheme}). El análisis secundario del p40 conservó la ventana centrada de 31 días, por lo que evalúa el cambio de percentil dentro de la implementación estudiada. Queda por comprobar el contraste de error del procedimiento p40 con su propia ventana.
+
+C4 fue un análisis de sensibilidad condicional que especificamos después de conocer los resultados principales. Los dos escenarios muestran cómo los cambios en el diferencial de $f$ alta podrían afectar a las contribuciones anuales (escenario A) y al número de días por encima del umbral diario (escenario B) si el contraste químico de Montseny y Montsec se pudiera trasladar a las cinco estaciones. En el escenario A, los cambios examinados en la media anual quedaron dentro de $\pm 0{,}6$~\ugm{} en todas las estaciones. En el escenario B, con ambos cambios se mantuvo el número de días elegibles que superaban el umbral histórico del escenario de \SI{45}{\ugm}.
+
+Estos resultados dependen de los cambios examinados, de la posición de las concentraciones ajustadas respecto al umbral y de las observaciones disponibles. En Níjar, solo el 18,6\,\% de los días del periodo considerado cumplió los requisitos del escenario del umbral diario. Los resultados cuantifican cambios condicionados a esa cobertura. Para acotar de manera general la carga descontable haría falta información sobre el error absoluto, la variación de un día a otro y la posibilidad de trasladar el resultado más allá de las dos estaciones con química.

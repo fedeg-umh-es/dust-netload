@@ -1,0 +1,116 @@
+\section{Datos y métodos}
+\label{sec:methods}
+
+\subsection{Diseño del estudio}
+
+Evaluamos si el error del método del percentil móvil al estimar la carga neta diaria de polvo africano en PM$_{10}$ depende de la fracción $f$ de días con polvo en la ventana con la que calculamos el fondo regional. Evaluamos el método en dos conjuntos de datos. En las observaciones, la referencia es la materia mineral reconstruida a partir de la especiación química de los días con polvo en dos estaciones españolas de fondo regional, donde estos días son relativamente poco frecuentes. En los datos modelizados, la referencia es el polvo en superficie simulado por modelos regionales de transporte químico. En este caso disponemos de la contribución diaria de polvo del modelo y podemos descomponer el error en sus distintos términos. La validación externa prevista en Chipre quedó sin realizar (sección~\ref{sec:cyprus}). Fijamos la pregunta, los datos, el estimando y las reglas de decisión en un protocolo de análisis que registramos y etiquetamos en el repositorio antes de calcular los errores (sección~\ref{sec:reproducibility}).
+
+\subsection{Datos observados}
+
+Las concentraciones de PM$_{10}$, la clasificación oficial diaria de días con polvo y la carga neta oficial proceden del conjunto de datos público de \citet{querol2020dustdata}, descrito por \citet{querol2019dustspain} y publicado con licencia CC~BY~4.0. Cubre unas 40 estaciones españolas de fondo regional entre 2001 y 2016. La columna sin aportes naturales (\emph{SIN NAF}) coincide con el PM$_{10}$ en los días sin polvo y queda vacía en los días con polvo, por lo que recoge la clasificación de los expertos. En Montseny, el PM$_{10}$ se publicó en números enteros en 2002, 2003, 2011 y 2014. Esto no afecta a la clasificación de los días con polvo y el fondo se calcula con los valores decimales de SIN NAF. La figura~\ref{fig:stations} y la tabla~\ref{tab:stations} muestran las estaciones y sus frecuencias de días con polvo.
+
+\input{figures/F1}
+\input{tables/T1}
+
+Para la referencia química utilizamos la especiación del PM$_{10}$ que acompaña al mismo conjunto de datos para Montseny (747 muestras, 2009--2016) y Montsec (778 muestras, 2009--2017, con clasificación de días con polvo solo hasta 2016). Ambas series incluyen Al$_2$O$_3$, SiO$_2$, Ca, Fe, K, Mg, Na y Ti. Los archivos no proporcionan Si y Al elementales e indican que el SiO$_2$ se obtiene como $3\times$Al$_2$O$_3$. La relación se cumple exactamente en todas las muestras de Montseny y en las de Montsec salvo en 79, en las que el Al$_2$O$_3$ es negativo y el SiO$_2$ se fijó en cero (diferencias de hasta \SI{0.44}{\ugm}). Ninguna de esas muestras corresponde a un día con polvo de los estratos analizados. En el 1,7\,\% de las muestras de Montsec faltan Ti y Mn. En esos casos fijamos en cero su contribución a la materia mineral.
+
+\subsection{Datos modelizados}
+
+Utilizamos los reanálisis regionales europeos de calidad del aire de CAMS \citep{ecmwf2021camsreanalysis}, que proporcionan PM$_{10}$ y polvo en superficie con resolución horaria y espacial de \ang{0.1}. Analizamos por separado cuatro modelos para 2018--2024. Son EMEP \citep{simpson2012emepmodel}, CHIMERE \citep{mailler2017chimere}, SILAM \citep{sofiev2015silam} y LOTOS-EUROS \citep{manders2017lotoseuros}. CAMS describe su producto de polvo como experimental, por lo que exigimos que el resultado se reproduzca entre modelos. El protocolo preveía utilizar la mediana del conjunto de modelos como referencia y MONARCH en un análisis de sensibilidad. El análisis principal prescindió de ambos porque el conjunto de modelos no constituye un modelo independiente y el análisis no los requiere. Recortamos los campos horarios a la península ibérica y calculamos medias diarias en UTC cuando había al menos 18 de los 24 valores horarios.
+
+Interpolamos bilinealmente el PM$_{10}$ y el polvo a las coordenadas de cada estación. Elegimos esta interpolación porque la malla de CAMS se desplaza \ang{0.05} en 2020 y usar la celda más cercana introduciría un escalón en las series de ese año. El análisis principal utiliza siete estaciones. Víznar, Níjar, Alcornocales, Zarra y El Pinós, en el sur y el este de España, tienen fracciones oficiales de días con polvo del 22 al 32\,\%. Las otras dos son Montseny y Montsec. Un análisis de sensibilidad preespecificado incluye las 27 estaciones del conjunto de observaciones con clasificación oficial de polvo y más de un año de días válidos.
+
+En CHIMERE, SILAM y LOTOS-EUROS hay días y estaciones en los que el polvo del modelo supera el PM$_{10}$ total, aunque la documentación de CAMS define el polvo como una fracción del PM$_{10}$ \citep{ecmwf2026camsdocumentation}. EMEP no presenta estos casos. Entre los días con al menos \SI{5}{\ugm} de polvo, estos casos representan entre el 4 y el 10\,\% en CHIMERE, entre el 2 y el 4\,\% en LOTOS-EUROS y entre el 7 y el 25\,\% en SILAM. Conservamos todos los días en el análisis principal. En un análisis de sensibilidad preespecificado excluimos estos casos del cálculo del error medio, pero los conservamos para calcular $f$ y el fondo. Utilizamos los reanálisis tal como se distribuyeron e incluimos los cuatro modelos.
+
+\subsection{Método del percentil móvil}
+
+Para cada día, calculamos el fondo regional como el percentil $q$ del PM$_{10}$ de los días sin polvo en una ventana centrada de 31 días (15 antes y 15 después). La carga neta de polvo es la diferencia entre el PM$_{10}$ y ese fondo y solo se calcula para días con polvo. Exigimos al menos 10 días sin polvo en la ventana para estimar el fondo. El percentil principal es $q=50$, siguiendo la recomendación de \citet{querol2026receptor}. Los análisis secundarios utilizan $q=40$, el percentil del procedimiento oficial \citep{europeancommission2011naturalsources,querol2013procedimiento}, y $q=30$, el percentil de la validación original \citep{escudero2007netdust}. La ventana de 7 días, con un mínimo de 3 días sin polvo, se usa como análisis de sensibilidad. La figura~\ref{fig:scheme} muestra el estimador evaluado y la ventana del procedimiento ibérico del p40.
+
+\input{figures/F2}
+
+Esta implementación difiere del procedimiento oficial en tres aspectos. Los documentamos porque el código estaba congelado antes de ejecutarlo. La ventana oficial tiene 30 días y sitúa el día evaluado en la posición 15 (14 días antes y 15 después) \citep{europeancommission2011naturalsources,querol2013procedimiento}. El fondo oficial se redondea a un entero y las cargas netas negativas se fijan en cero. En Montseny, con el percentil 40 oficial, la ventana de 30 días reproduce el 99,65\,\% de los valores publicados del fondo y nuestra ventana centrada de 31 días reproduce el 79\,\%. El protocolo había previsto un error medio de 0,2 a 0,3~\ugm. Por tanto, evaluamos el algoritmo del percentil móvil tal como se implementó en este estudio.
+
+\subsection{Fracción de días con polvo}
+
+La fracción de días con polvo $f$ de un día $d$ es la proporción de días con polvo entre los días válidos de esa misma ventana centrada, de $d-15$ a $d+15$, ambos inclusive. Solo la calculamos si la ventana contiene al menos 20 días válidos. Las ventanas se estratifican en $f$ alta ($f \geq 0{,}4$) y $f$ baja ($f \leq 0{,}2$). Las ventanas intermedias solo entran en el análisis secundario que trata $f$ como variable continua. En las ventanas con $f$ alta puede faltar una estimación del fondo si quedan menos de 10 días sin polvo. Informamos de estas pérdidas por estrato porque se producen cuando el polvo es frecuente.
+
+\subsection{Cargas de polvo de referencia}
+
+En las observaciones, la referencia principal para cada día con polvo $d$ que cuenta con datos químicos es la materia mineral reconstruida, $\mathrm{MM}_d$. Utilizamos la suma de la ec.~(24) de \citet[sección~2.3]{querol2026receptor}, con los componentes calculados mediante las ecs.~(3)--(5), (7)--(8), (10)--(11) y (14)--(21). Para la ec.~(14), recuperamos el Al a partir del Al$_2$O$_3$ del archivo. Usamos los valores de SiO$_2$ del archivo, que siguen la ec.~(22) con las excepciones descritas arriba, y tomamos el Fe total como Fe del polvo. En nuestra implementación, fijamos en cero los valores negativos del Na de sal marina y del Mg y Ca del polvo, así como los valores ausentes o negativos de Ti, P y Mn.
+Como $\mathrm{MM}_d$ incluye material mineral local además de polvo africano, el error definido más abajo contiene una contribución mineral local. Una contribución común a los dos estratos se cancela en $\Delta$, pero una que varíe entre estratos, por ejemplo por resuspensión estacional, se mantiene. Por ese motivo utilizamos una referencia alternativa en los análisis de sensibilidad, $\mathrm{MM}^{\mathrm{alt}}_d$. Restamos de $\mathrm{MM}_d$ la mediana de la materia mineral en las muestras químicas sin polvo de la misma estación dentro de $\pm$15 días. La referencia alternativa está disponible para todos los días con polvo de ambos estratos.
+
+En los datos modelizados, la referencia es el polvo en superficie del propio modelo, $D_d$. Un día se clasifica como día con polvo si $D_d$ supera un umbral específico del modelo y la estación. Fijamos el umbral en el cuantil $(1-p)$ de la serie diaria de polvo de 2018--2024, donde $p$ es la fracción oficial de días con polvo de la estación en 2001--2016. Los análisis de sensibilidad emplean umbrales fijos de 2, 3 y \SI{5}{\ugm}. También repetimos 50 veces una perturbación que retira al azar la marca de polvo de un 10\,\% de los días con polvo y marca el mismo número de días sin polvo, manteniendo la frecuencia.
+
+\subsection{Estimando y umbral de relevancia}
+
+Para cada día con polvo, el error es $e_d = \widehat{L}_d - L^{\mathrm{ref}}_d$, donde $\widehat{L}_d$ es la carga neta estimada por el método y $L^{\mathrm{ref}}_d$ es la carga de referencia ($\mathrm{MM}_d$ o $D_d$), ambas en \ugm. El estimando principal es la diferencia en el error medio entre ventanas con $f$ alta y baja,
+\begin{equation}
+\Delta = \bar{e}\,(f \geq 0.4) - \bar{e}\,(f \leq 0.2).
+\label{eq:delta}
+\end{equation}
+Un sesgo del método independiente de $f$ se cancela en $\Delta$. El contraste es bilateral.
+
+El menor efecto considerado relevante es de \SI{5}{\ugm} por día con polvo. Corresponde a un cambio de \SI{1}{\ugm} (5\,\%) en la media anual respecto al límite anual de 2030 de \SI{20}{\ugm} \citep{europeanparliament2024airquality}, dado que Víznar, Níjar y Alcornocales tienen entre 64 y 76 días con polvo al año en ventanas con $f$ alta (71 de media). El cálculo es $365/71 \approx 5{,}1$~\ugm.
+
+\subsection{Descomposición del error en los datos modelizados}
+
+Sea $D$ el polvo del modelo, $N = \mathrm{PM}_{10} - D$ el componente sin polvo, $nd$ los días sin polvo de la ventana y $Q_q$ su percentil $q$. El error de cada día con polvo $t$ se descompone exactamente como
+\begin{equation}
+e_t = \underbrace{\left(N_t - \bar{N}_{nd}\right)}_{\text{selección}}
+    + \underbrace{\left(\bar{N}_{nd} - Q_q(N_{nd})\right)}_{\text{percentil}}
+    + \underbrace{\left(Q_q(N_{nd}) - Q_q(N_{nd} + D_{nd})\right)}_{\text{polvo residual}} .
+\label{eq:decomposition}
+\end{equation}
+El término de selección mide cuánto se aparta el fondo sin polvo del día con polvo del fondo medio de los días sin polvo. El término del percentil mide la diferencia entre esa media y el percentil elegido. El término de polvo residual recoge el polvo presente en los días clasificados como días sin polvo. El código comprueba que la identidad se cumple con una tolerancia de $10^{-9}$ y que las aportaciones de los tres términos suman $\Delta$.
+
+El protocolo también preveía caracterizar la variabilidad muestral asociada a disponer de pocos días sin polvo mediante la dispersión de $Q_q$ en función del número de días sin polvo en la ventana. Ese análisis quedó sin realizar. La medida y la agrupación seguían sin definir cuando se conocieron los resultados (sección~\ref{sec:reproducibility}).
+
+\subsection{Análisis estadístico y reglas de decisión}
+
+El contraste con observaciones combina Montseny y Montsec con un efecto fijo de estación. La tabla~\ref{tab:chemistry-support} distingue las muestras contadas antes de estimar el error de las muestras con error finito. Fijamos la regla para combinar las estaciones después de conocer los recuentos iniciales y antes de calcular los errores. En ese recuento, 29 de las 37 muestras con $f$ alta correspondían a junio--agosto, frente a 12 de las 38 muestras con $f$ baja. Por ello repetimos el contraste para abril--septiembre y con efectos fijos de mes.
+
+\input{tables/T2}
+
+En las observaciones, obtenemos los intervalos de confianza por bootstrap de conglomerados. Cada conglomerado es un episodio de días consecutivos con polvo, y el remuestreo se hace dentro de cada estación \citep{davison1997bootstrap}. En los datos modelizados, los días con polvo se definen por separado para cada modelo y estación, por lo que no hay una lista común de episodios. Remuestreamos en bloques los 84 meses naturales de 2018--2024 \citep{kunsch1989blockbootstrap} y usamos las mismas extracciones para todas las estaciones y modelos. Así conservamos la dependencia entre modelos que compara el criterio de robustez. Si un episodio abarca dos meses, queda dividido entre bloques, lo que puede subestimar ligeramente la dependencia. Todos los análisis usan 10\,000 réplicas, intervalos percentiles y la semilla 20261015. Un contraste se declara no estimable si menos del 90\,\% de las réplicas son válidas.
+
+Clasificamos cada contraste según la primera de las reglas siguientes que se cumpla, con un margen de \SI{5}{\ugm}.
+\begin{enumerate}
+  \item \emph{Efecto relevante}. El intervalo del 95\,\% excluye el cero y $|\widehat{\Delta}| \geq 5$~\ugm.
+  \item \emph{Efecto pequeño}. El intervalo del 95\,\% excluye el cero y el del 90\,\% queda estrictamente dentro de $(-5, 5)$~\ugm.
+  \item \emph{Equivalencia}. El intervalo del 90\,\% queda estrictamente dentro de $(-5, 5)$~\ugm. Esto corresponde a dos pruebas unilaterales con $\alpha = 0{,}05$ \citep{schuirmann1987tost,lakens2017equivalence}.
+  \item \emph{No concluyente}. No se cumple ninguna de las reglas anteriores.
+\end{enumerate}
+Con las observaciones, se afirma que hay dependencia de $f$ solo si el contraste principal y el de abril--septiembre se clasifican ambos como efecto relevante o ambos como efecto pequeño. Con los datos modelizados, consideramos robusto el efecto si $\Delta$ tiene el mismo signo y $|\Delta| \geq$ \SI{5}{\ugm} en al menos tres de los cuatro modelos. En caso contrario, se informa de que el resultado depende del modelo y la conclusión se apoya en las observaciones.
+
+Los análisis secundarios no intervienen en la decisión. Incluyen la pendiente del error $e$ en función de $f$ continua (en \ugm{} por unidad de $f$, con efectos fijos de estación), los percentiles 40 y 30, la ventana de 7 días, la referencia química alternativa y el contraste solo en Montseny. La sensibilidad a la clasificación de los expertos se examina añadiendo o quitando al azar un 10\,\% de los días con polvo. En los datos modelizados, el análisis con 27 estaciones repite el contraste principal, el de abril--septiembre y el criterio de robustez.
+
+\subsection{Sensibilidad con ventana corta por episodio}
+\label{sec:shortwindow}
+\citet{barnaba2017dustguidelines} motivaron el uso de una ventana más corta para el fondo al mostrar que las condiciones meteorológicas pueden variar a lo largo de 30 días. Añadimos un análisis de sensibilidad secundario y separado, especificado antes de calcularlo, en el que todos los días de un episodio de polvo comparten un mismo fondo. Un episodio es un bloque de días consecutivos con polvo, definido como en el análisis principal. El fondo es la mediana de las observaciones válidas de PM$_{10}$ de días sin polvo en los tres días naturales anteriores al inicio del episodio y los tres posteriores a su final, con un mínimo de dos observaciones; si hay menos, el episodio queda sin fondo, la ventana no se amplía y se informa de los episodios perdidos. Se excluyen los días con polvo de otros episodios dentro de esos seis días, y dos episodios pueden compartir días sin polvo. La carga neta de cada día con polvo es su PM$_{10}$ menos el fondo del episodio. La fracción de días con polvo, $f$, y los estratos son los del análisis principal (ventana centrada de 31 días), de modo que la ventana corta sirve solo para estimar el fondo. El estimando, el contraste, el margen de $\pm 5$~\ugm{}, los efectos fijos de estación, el bootstrap por episodios, el número de réplicas y la semilla son los del análisis principal con química, en Montseny y Montsec. El análisis no se aplicó a CAMS y no forma parte de la lista cerrada de contrastes de la figura~\ref{fig:forest}.
+
+Informamos dos variantes. En la variante principal se conservan las cargas netas negativas, sin truncarlas ni redondearlas. En una variante de sensibilidad, que llamamos «DIAPASON fiel», se excluyen los días con PM$_{10}$ inferior al fondo del episodio y no se ponen a cero. Es una selección sobre la propia carga neta y no se interpreta como estimador alternativo. Las muestras sin fondo, o excluidas en esta variante, salen del contraste pero permanecen en el bootstrap como episodios que se pueden extraer sin aportar muestra, como en todos los contrastes congelados. \chk{validar con Fede el tratamiento de conglomerados vacíos en el bootstrap (DECISIONES, fila 85).}
+
+El anclaje del fondo al episodio quedó resuelto por comunicación personal de F.~Barnaba (30 de noviembre de 2026). \chk{Fede: pegar la redacción exacta de la fila 82 de DECISIONES para esta atribución. No afirmo nada sobre ISPRA más allá de «a mi leal saber».}
+El mínimo de dos observaciones y el tratamiento de los episodios perdidos son definiciones operativas nuestras. Se trata de una implementación propia y no hemos verificado que reproduzca el código de \citet{barnaba2017dustguidelines} ni el de ARPA Lazio. El código reprodujo exactamente la $\Delta$ y el intervalo del 90\,\% congelados del contraste principal antes de calcular las variantes con ventana corta. El análisis de sensibilidad de 7 días que sí se completó usó una ventana centrada en cada día con polvo.
+
+\subsection{Validación externa prevista con mayor frecuencia de polvo}
+\label{sec:cyprus}
+
+La validación externa prevista en Agia Marina Xyliatou (Chipre, CY0002R) buscaba evaluar el método en condiciones de polvo más frecuente. El diseño habría utilizado una clasificación de días con polvo de MERRA-2 calibrada frente a la clasificación oficial de las siete estaciones españolas, con un kappa medio de Cohen de al menos 0,6, y una referencia química basada en mediciones de EBAS \citep{torseth2012emep,gelaro2017merra2,cohen1960kappa}. La calibración y la validación externa quedaron sin ejecutar. Seguía pendiente confirmar las mediciones de calcio elemental necesarias para obtener una referencia de materia mineral comparable.
+
+\subsection{Corrección preespecificada}
+
+Si se encuentra un efecto relevante, se evalúa una única corrección fijada de antemano. La ventana se amplía hasta reunir $N$ días sin polvo. Se elige $N \in \{10, 15, 20\}$ mediante validación dejando fuera un año cada vez en Montseny y se evalúa en Montsec sin reajustar.
+
+\subsection{Sensibilidad condicional del descuento de polvo}
+
+Una vez conocidos los resultados principales, definimos C4 como un análisis de sensibilidad condicional. Los dos escenarios suponen que el error diferencial entre días con polvo de $f$ alta y baja estimado en Montseny y Montsec puede trasladarse a Víznar, Níjar, Alcornocales, Zarra y El Pinós. Los escenarios solo modifican el diferencial de $f$ alta y ofrecen estimaciones condicionadas a los cambios examinados y a la cobertura disponible.
+
+En el escenario A, aplicamos cada extremo $\delta$ del intervalo de confianza del 90\,\% del contraste principal del p50 con ventana centrada de 31 días a la proporción observada de días elegibles clasificados como días con polvo y $f \geq 0{,}4$. La elegibilidad exigía PM$_{10}$ válido y $f$ calculable. El cambio hipotético en la contribución media anual fue $-\delta$ multiplicado por esa proporción, calculada para cada estación en 2001--2016.
+
+En el escenario B, utilizamos los extremos del intervalo de confianza del 90\,\% del contraste secundario del p40 con ventana centrada de 31 días. Restamos cada cambio de manera uniforme de la carga neta de polvo publicada en los días con polvo y $f$ alta. Tanto la carga de referencia como la modificada se acotaron entre cero y el PM$_{10}$ medido. En los días sin polvo el descuento fue cero. Contamos los días con PM$_{10}$ ajustado estrictamente superior a \SI{45}{\ugm} en las mismas observaciones elegibles, tanto en la referencia como con cada cambio. En los días con polvo, la elegibilidad también exigía una carga publicada. El periodo del escenario excluyó 2004--2006 en Víznar, Níjar y Zarra. Para Alcornocales y El Pinós se mantuvo 2001--2016. El umbral de \SI{45}{\ugm} se utilizó como referencia del escenario.
+
+\subsection{Reproducibilidad}
+\label{sec:reproducibility}
+
+El protocolo se registró y etiquetó (\texttt{protocol-v1.0}, 15 de octubre de 2026) antes de calcular los errores. El código de los análisis con observaciones y con datos modelizados se etiquetó por separado antes de ejecutarlo (\texttt{analysis-real-v1.0} y \texttt{analysis-modeled-v1.0}). Las aclaraciones al protocolo, las dos enmiendas (validación externa y análisis de ventana corta) y una desviación (diferencias de implementación del percentil móvil) se registraron con sus fechas antes de los cálculos correspondientes. Quedó sin realizar un análisis descriptivo preespecificado, la dispersión de $Q_q$ según el número de días sin polvo. Los resultados con datos observados se reprodujeron a partir del código congelado. La descarga del reanálisis registra el hash SHA-256 de cada archivo procesado. El protocolo, el código y los resultados congelados se archivan en el repositorio Git privado del estudio.

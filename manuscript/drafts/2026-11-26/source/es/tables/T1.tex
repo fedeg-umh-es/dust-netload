@@ -1,0 +1,28 @@
+\begin{landscape}
+\fontsize{9}{11}\selectfont\setlength{\dusttablewidth}{\linewidth}\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.115\dusttablewidth}>{\raggedright\arraybackslash}p{0.059\dusttablewidth}>{\raggedright\arraybackslash}p{0.119\dusttablewidth}>{\raggedright\arraybackslash}p{0.120\dusttablewidth}>{\raggedright\arraybackslash}p{0.063\dusttablewidth}>{\raggedright\arraybackslash}p{0.063\dusttablewidth}>{\raggedright\arraybackslash}p{0.058\dusttablewidth}>{\raggedright\arraybackslash}p{0.058\dusttablewidth}>{\raggedright\arraybackslash}p{0.081\dusttablewidth}>{\raggedright\arraybackslash}p{0.099\dusttablewidth}@{}}
+\caption{Cobertura de las estaciones y frecuencia de días con polvo.}\label{tab:stations}\\
+\toprule
+\textbf{Estación} & \textbf{País} & \textbf{Periodo} & \textbf{Clasificación de días con polvo} & \textbf{Lat. (\textdegree{}N)} & \textbf{Lon. (\textdegree{}E)} & \textbf{Días válidos} & \textbf{Días con polvo} & \textbf{Días con polvo (\% de válidos)} & \textbf{Días con polvo y f \ensuremath{\geq} 0,4} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Estación} & \textbf{País} & \textbf{Periodo} & \textbf{Clasificación de días con polvo} & \textbf{Lat. (\textdegree{}N)} & \textbf{Lon. (\textdegree{}E)} & \textbf{Días válidos} & \textbf{Días con polvo} & \textbf{Días con polvo (\% de válidos)} & \textbf{Días con polvo y f \ensuremath{\geq} 0,4} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Víznar & España & 2001--2016 & Clasificación oficial española & 37,2372 & -3,5342 & 5455 & 1733 & 31,8 & 1107 \\
+Alcornocales & España & 2001--2016 & Clasificación oficial española & 36,2339 & -5,6636 & 2469 & 797 & 32,3 & 517 \\
+Níjar & España & 2001--2016 & Clasificación oficial española & 36,9869 & -2,1942 & 1935 & 574 & 29,7 & 338 \\
+Zarra & España & 2001--2016 & Clasificación oficial española & 39,0828 & -1,1011 & 5584 & 1268 & 22,7 & 511 \\
+El Pinós & España & 2001--2016 & Clasificación oficial española & 38,4517 & -1,0647 & 2317 & 509 & 22,0 & 195 \\
+Montseny & España & 2001--2016 & Clasificación oficial española & 41,7600 & 2,5833 & 4780 & 775 & 16,2 & 212 \\
+Montsec & España & 2001--2016 & Clasificación oficial española & 42,0513 & 0,7294 & 1531 & 236 & 15,4 & 49 \\
+Agia Marina Xyliatou (CY0002R) & Chipre & PM$_{10}$ 2007--2024 / Al 2009--2024 & Calibración de MERRA-2 pendiente & --- & --- & --- & --- & --- & --- \\
+\end{longtable}
+Las coordenadas españolas proceden de la hoja Legend del archivo de Querol utilizado para extraer los datos de CAMS. Para Montseny, Legend indica 02º35'00''E (2,5833 \textdegree{}E) y EBAS (ES1778R), 2,35 \textdegree{}E. Con la coordenada de EBAS se mantienen las cuatro categorías de los contrastes principales de CAMS. El cambio absoluto máximo en $\Delta$ es de 0,23~\ugm{}.\par
+Un día válido tiene una observación de PM$_{10}$. Si la entrada SIN NAF está vacía, ese día se clasifica como día con polvo. El porcentaje utiliza todos los días válidos de 2001--2016. La última columna recoge los días con polvo y $f \geq 0{,}4$ del registro oficial de 2001--2016. Los recuentos de muestras químicas se presentan por separado. Aquí, $f$ es la fracción de días con polvo entre los días válidos de una ventana centrada de 31 días con al menos 20 días válidos.\par
+Los recuentos descriptivos se obtuvieron directamente de las series regionales diarias del archivo de Querol (SHA-256 \nolinkurl{45ec917871e1ba046cce141c123d1d325c2474a154ac8afbcc0a0bdf22fe74eb}), sin utilizar una tabla independiente de la etapa 0.\par
+Chipre es una estación prevista para validación externa. Los periodos corresponden a las series de mediciones de EBAS. Para informar del número de días con polvo se requiere un umbral de MERRA-2 calibrado en España y un kappa medio de Cohen por estación de al menos 0,6. Los guiones indican valores sin informar. La clasificación oficial española y la prevista para Chipre proceden de fuentes distintas.\par
+\end{landscape}

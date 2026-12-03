@@ -1,0 +1,39 @@
+\begingroup
+\fontsize{9}{11}\selectfont\setlength{\dusttablewidth}{\linewidth}\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.119\dusttablewidth}>{\raggedright\arraybackslash}p{0.143\dusttablewidth}>{\raggedright\arraybackslash}p{0.057\dusttablewidth}>{\raggedright\arraybackslash}p{0.104\dusttablewidth}>{\raggedright\arraybackslash}p{0.103\dusttablewidth}>{\raggedright\arraybackslash}p{0.107\dusttablewidth}>{\raggedright\arraybackslash}p{0.094\dusttablewidth}>{\raggedright\arraybackslash}p{0.112\dusttablewidth}@{}}
+\caption{Decomposition by CAMS model and dust-day fraction stratum at seven stations.}\label{tab:decomposition}\\
+\toprule
+\textbf{Model} & \textbf{Stratum / contrast} & \textbf{n} & \textbf{Selection} & \textbf{Percentile} & \textbf{Residual dust} & \textbf{Error} & \textbf{Sum of terms} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Model} & \textbf{Stratum / contrast} & \textbf{n} & \textbf{Selection} & \textbf{Percentile} & \textbf{Residual dust} & \textbf{Error} & \textbf{Sum of terms} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+EMEP & High & 1429 & 1.75 & 0.28 & \ensuremath{-}1.68 & 0.35 & 0.35 \\
+EMEP & Low & 860 & 1.98 & 0.46 & \ensuremath{-}0.66 & 1.79 & 1.79 \\
+EMEP & Station-adjusted \ensuremath{\Delta} & --- & 0.26 & \ensuremath{-}0.23 & \ensuremath{-}0.83 & \ensuremath{-}0.80 & --- \\
+CHIMERE & High & 1733 & 1.82 & 0.14 & \ensuremath{-}0.27 & 1.69 & 1.69 \\
+CHIMERE & Low & 648 & 6.16 & 0.40 & \ensuremath{-}0.11 & 6.44 & 6.44 \\
+CHIMERE & Station-adjusted \ensuremath{\Delta} & --- & \ensuremath{-}4.39 & \ensuremath{-}0.26 & \ensuremath{-}0.17 & \ensuremath{-}4.81 & --- \\
+SILAM & High & 1793 & \ensuremath{-}3.53 & 0.30 & \ensuremath{-}1.33 & \ensuremath{-}4.57 & \ensuremath{-}4.57 \\
+SILAM & Low & 769 & \ensuremath{-}0.50 & 0.45 & \ensuremath{-}0.82 & \ensuremath{-}0.88 & \ensuremath{-}0.88 \\
+SILAM & Station-adjusted \ensuremath{\Delta} & --- & \ensuremath{-}3.38 & \ensuremath{-}0.12 & \ensuremath{-}0.42 & \ensuremath{-}3.92 & --- \\
+LOTOS-EUROS & High & 1760 & \ensuremath{-}0.99 & 0.12 & \ensuremath{-}1.56 & \ensuremath{-}2.42 & \ensuremath{-}2.42 \\
+LOTOS-EUROS & Low & 751 & \ensuremath{-}0.14 & 0.26 & \ensuremath{-}1.23 & \ensuremath{-}1.11 & \ensuremath{-}1.11 \\
+LOTOS-EUROS & Station-adjusted \ensuremath{\Delta} & --- & \ensuremath{-}0.51 & \ensuremath{-}0.16 & \ensuremath{-}0.44 & \ensuremath{-}1.11 & --- \\
+\end{longtable}
+High and low rows give means over usable dust days with f \ensuremath{\geq} 0.4 and f \ensuremath{\leq} 0.2, respectively. The \ensuremath{\Delta} rows give the station-adjusted high-minus-low contrasts shown in Fig.~\ref{fig:decomposition}. Values are in \ugm{} per dust day, except for n, the number of usable dust days. The sum of terms is the stored mean of the daily sums. Dashes mark fields absent from the \ensuremath{\Delta} block. The CSV retains full precision.\par
+\medskip\noindent\begin{tabular}{@{}ll@{}}
+\toprule
+Model & Maximum absolute daily identity residual (\ugm{}) \\
+\midrule
+EMEP & 1.42e-14 \\
+CHIMERE & 1.42e-14 \\
+SILAM & 1.14e-13 \\
+LOTOS-EUROS & 3.55e-15 \\
+\bottomrule
+\end{tabular}\par
+\endgroup

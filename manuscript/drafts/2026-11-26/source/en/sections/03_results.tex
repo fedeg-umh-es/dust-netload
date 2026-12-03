@@ -1,0 +1,139 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Chemistry-based contrast at Montseny and Montsec}
+
+The primary chemistry contrast included 33 dust-day samples with a high
+fraction of dust days ($f \geq 0.4$) and 38 with a low fraction
+($f \leq 0.2$). Table~\ref{tab:chemistry-support} shows the sample and episode
+counts. Figure~\ref{fig:errors} shows the signed errors for the samples with
+estimable errors, including the intermediate stratum.
+
+\input{figures/F3}
+
+For the p50 estimator with a centred 31-day window, the station-adjusted
+difference in mean error between the two strata was
+$\Delta = -0.15$~\ugm{} per dust day (90\% CI $-2.63$ to $2.27$, 95\% CI
+$-3.11$ to $2.74$). The 90\% interval lay within the prespecified
+equivalence margin of $\pm 5$~\ugm{} per dust day
+(Table~\ref{tab:chemistry-contrasts}, Fig.~\ref{fig:forest}).
+
+\input{tables/T3}
+\input{figures/F4}
+
+Restricting the analysis to April--September gave the same decision
+($\Delta = +1.81$, 90\% CI $-0.36$ to $4.09$, 30 high-$f$ and 26 low-$f$
+samples). With adjustment for month, $\Delta$ was $+1.71$ (90\% CI $-0.65$
+to $4.84$), with 9,999 valid bootstrap replicates out of 10,000. The
+bootstrap resampled dust episodes before selecting usable observations.
+An episode could therefore be drawn without contributing a sample to the
+contrast.
+
+The largest $f$ among samples entering the primary contrast was 0.613 at
+Montseny and 0.621 at Montsec. At Montsec, $f$ reached 0.893 in a sample
+for which the background could not be estimated. With a 7-day window
+centred on each dust day, only 13 high-$f$ and 31 low-$f$ samples had an
+available error. That contrast was inconclusive ($\Delta = +4.35$, 90\% CI
+$0.67$ to $8.22$).
+
+\subsection{Secondary short-window sensitivity}
+
+In a secondary sensitivity analysis, all days of a dust episode shared one
+background, the median of the valid non-dust PM$_{10}$ observations in the
+three days before the episode began and the three days after it ended
+(Section~\ref{sec:shortwindow}). Of the 75 dust-day samples in the two strata, 72 had a
+background. Three samples, each from a different episode (one high-$f$ at Montsec and two low-$f$ at Montseny), had fewer than two valid
+non-dust days among the six, so their episodes had no background and the window was not widened
+(Table~\ref{tab:short-window-counts}). The high-$f$ stratum includes the four Montsec
+samples excluded from the primary contrast because the 31-day window did not
+contain enough non-dust observations.
+
+The primary variant, which keeps negative net loads, used 36 high-$f$ and 36 low-$f$ samples. The station-adjusted difference was
+$\Delta = +0.60$~\ugm{} per dust day (90\% CI $-1.85$ to $3.12$, 95\% CI
+$-2.30$ to $3.67$), within the equivalence margin of $\pm 5$~\ugm{} per dust day, with 10,000 valid bootstrap replicates
+out of 10,000. A second variant, which we call ``DIAPASON-faithful'', excluded the dust days on which PM$_{10}$ was below the episode
+background (3 high-$f$ and 12 low-$f$ samples, and more of them at Montseny with low $f$). It used 33 high-$f$ and 24 low-$f$ samples and gave
+$\Delta = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin.
+This exclusion is a selection on the net load itself, which removes more samples from the low-$f$ stratum, so we report it as a sensitivity analysis and
+do not interpret it as an alternative estimator, as an effect or as a correction of the method.
+Reproducing the frozen $\Delta$ and 90\% interval of the primary contrast with this code gave identical values.
+Neither variant is included in Fig.~\ref{fig:forest}.
+
+\subsection{CAMS model contrasts}
+
+At seven stations, all four CAMS models gave a negative $\Delta$
+(Table~\ref{tab:cams-contrasts}, Fig.~\ref{fig:forest}). EMEP met the
+equivalence criterion ($\Delta = -0.80$, 90\% CI $-1.99$ to $0.35$), and
+LOTOS-EUROS met the small-effect criterion ($-1.11$, 90\% CI $-1.85$ to
+$-0.46$). The contrasts for CHIMERE ($-4.81$, 90\% CI $-6.91$ to $-2.83$)
+and SILAM ($-3.92$, 90\% CI $-7.12$ to $-0.81$) were inconclusive. The
+protocol required at least three models to agree in sign and reach
+$|\Delta| \geq 5$~\ugm{} per dust day. All four estimates fell below that
+magnitude.
+
+\input{tables/T4}
+
+At 27 stations, the sensitivity analysis gave $\Delta = +0.01$ for EMEP
+(equivalence), $-3.59$ for CHIMERE (inconclusive), $-1.23$ for SILAM
+(equivalence) and $-0.75$ for LOTOS-EUROS (small effect).
+
+\subsection{Sensitivity to dust-day classification and model consistency}
+
+CHIMERE met the relevant-effect criterion at each fixed dust-day
+threshold of 2, 3 and \SI{5}{\ugm} ($\Delta = -5.85$, $-6.36$ and
+$-9.29$, respectively). EMEP met the equivalence criterion throughout,
+with $\Delta$ ranging from $+0.31$ at the lowest threshold to $-1.12$ at
+the highest. SILAM showed a small effect at \SI{2}{\ugm} and was
+inconclusive at 3 and \SI{5}{\ugm}. LOTOS-EUROS showed a small effect at
+2 and \SI{3}{\ugm} and equivalence at \SI{5}{\ugm}
+(Table~\ref{tab:fixed-thresholds}).
+
+In a separate sensitivity analysis, we unmarked approximately 10\% of
+the dust days for each model and station and marked the same number of
+previously unmarked days. For SILAM, the point estimate reached
+$\Delta \leq -5$~\ugm{} per dust day in 30 of 50 runs
+(Table~\ref{tab:perturbation}). This count describes the perturbation runs.
+We did not derive a confidence interval or assign a protocol category
+from it.
+
+We examined days on which modelled dust exceeded modelled PM$_{10}$ by
+more than \SI{0.01}{\ugm} (Table~\ref{tab:dust-exclusion}). For SILAM, this
+exclusion removed 14.4\% of the high-$f$ observations and 8.3\% of the
+low-$f$ observations in the primary contrast. Its $\Delta$ changed from
+$-3.92$ to $-1.18$ (90\% CI $-3.30$ to $1.44$), and its classification
+changed from inconclusive to equivalence. For CHIMERE the corresponding
+exclusions were 3.3\% and 0.8\%, and the contrast remained inconclusive
+($\Delta = -4.11$, 90\% CI $-6.11$ to $-2.21$). LOTOS-EUROS retained a
+small effect ($\Delta = -0.79$) after exclusions of 3.1\% and 1.3\%. EMEP
+had no flagged observations in either stratum and retained its original
+estimate ($\Delta = -0.80$, equivalence). The contrasts after exclusion
+are given in Table~\ref{tab:cams-contrasts}.
+
+In the algebraic decomposition of the primary CAMS estimates, the
+selection term accounted for most of $\Delta$ in CHIMERE and SILAM
+(Fig.~\ref{fig:decomposition}, Table~\ref{tab:decomposition}).
+
+\input{figures/F5}
+
+\subsection{Conditional regulatory scenarios (C4)}
+
+The primary chemistry contrast met the equivalence criterion, and we
+applied no correction. In scenario A, the hypothetical change in the
+annual mean contribution associated with the high-$f$ differential stayed
+within $\pm 0.6$~\ugm{} at each of the five stations. In scenario B,
+neither shift changed the number of eligible days on which adjusted
+PM$_{10}$ exceeded \SI{45}{\ugm}.
+
+Scenario B excluded 2004--2006 at V\'{\i}znar, N\'{\i}jar and Zarra
+because the published net load did not agree with the reconstruction
+from PM$_{10}$ and PERC 40 for those periods. At N\'{\i}jar, only 883 days
+were eligible (18.6\% of the target period).
+
+\subsection{External validation feasibility}
+
+We excluded Elche from the external chemistry validation. Al was below
+the detection limit, and the quartz filter affected Si. The Ti-based
+alternative failed the prespecified regional test from Montseny to
+Montsec. With eight high-$f$ and seven low-$f$ episodes, the 90\% interval
+($-2.903$ to $0.657$) extended below the lower equivalence limit of
+$-2.5$~\ugm{} per dust day.

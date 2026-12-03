@@ -1,0 +1,29 @@
+\begingroup
+\fontsize{9}{11}\selectfont\setlength{\dusttablewidth}{\linewidth}\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.110\dusttablewidth}>{\raggedright\arraybackslash}p{0.110\dusttablewidth}>{\raggedright\arraybackslash}p{0.111\dusttablewidth}>{\raggedright\arraybackslash}p{0.074\dusttablewidth}>{\raggedright\arraybackslash}p{0.105\dusttablewidth}>{\raggedright\arraybackslash}p{0.105\dusttablewidth}>{\raggedright\arraybackslash}p{0.110\dusttablewidth}>{\raggedright\arraybackslash}p{0.116\dusttablewidth}@{}}
+\caption{CAMS sensitivity to fixed dust-day thresholds at seven stations.}\label{tab:fixed-thresholds}\\
+\toprule
+\textbf{Threshold (\ugm{})} & \textbf{Model} & \textbf{n (high\slash low)} & \textbf{\ensuremath{\Delta}} & \textbf{90\% CI} & \textbf{95\% CI} & \textbf{Valid replicates} & \textbf{Category} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Threshold (\ugm{})} & \textbf{Model} & \textbf{n (high\slash low)} & \textbf{\ensuremath{\Delta}} & \textbf{90\% CI} & \textbf{95\% CI} & \textbf{Valid replicates} & \textbf{Category} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+2.0 & EMEP & 1850/737 & +0.31 & [\ensuremath{-}0.84, 1.43] & [\ensuremath{-}1.06, 1.62] & 10000 & equivalence \\
+2.0 & CHIMERE & 1091/692 & \ensuremath{-}5.85 & [\ensuremath{-}8.27, \ensuremath{-}3.54] & [\ensuremath{-}8.75, \ensuremath{-}3.09] & 10000 & relevant effect \\
+2.0 & SILAM & 2587/551 & \ensuremath{-}2.86 & [\ensuremath{-}4.96, \ensuremath{-}0.68] & [\ensuremath{-}5.28, \ensuremath{-}0.24] & 10000 & small effect \\
+2.0 & LOTOS-EUROS & 3504/347 & \ensuremath{-}0.82 & [\ensuremath{-}1.51, \ensuremath{-}0.20] & [\ensuremath{-}1.65, \ensuremath{-}0.09] & 10000 & small effect \\
+3.0 & EMEP & 1340/874 & \ensuremath{-}0.11 & [\ensuremath{-}1.29, 1.02] & [\ensuremath{-}1.50, 1.26] & 10000 & equivalence \\
+3.0 & CHIMERE & 762/614 & \ensuremath{-}6.36 & [\ensuremath{-}9.72, \ensuremath{-}3.30] & [\ensuremath{-}10.47, \ensuremath{-}2.71] & 10000 & relevant effect \\
+3.0 & SILAM & 2185/675 & \ensuremath{-}3.26 & [\ensuremath{-}5.96, \ensuremath{-}0.66] & [\ensuremath{-}6.47, \ensuremath{-}0.11] & 10000 & inconclusive \\
+3.0 & LOTOS-EUROS & 2479/599 & \ensuremath{-}1.09 & [\ensuremath{-}1.78, \ensuremath{-}0.44] & [\ensuremath{-}1.90, \ensuremath{-}0.32] & 10000 & small effect \\
+5.0 & EMEP & 1007/917 & \ensuremath{-}1.12 & [\ensuremath{-}2.72, 0.29] & [\ensuremath{-}3.04, 0.57] & 10000 & equivalence \\
+5.0 & CHIMERE & 433/585 & \ensuremath{-}9.29 & [\ensuremath{-}14.21, \ensuremath{-}4.68] & [\ensuremath{-}15.22, \ensuremath{-}3.97] & 10000 & relevant effect \\
+5.0 & SILAM & 1428/854 & \ensuremath{-}3.90 & [\ensuremath{-}7.40, \ensuremath{-}0.46] & [\ensuremath{-}8.14, 0.24] & 10000 & inconclusive \\
+5.0 & LOTOS-EUROS & 1433/850 & \ensuremath{-}0.63 & [\ensuremath{-}1.60, 0.41] & [\ensuremath{-}1.76, 0.64] & 10000 & equivalence \\
+\end{longtable}
+A day is classified as a dust day when the modelled dust concentration strictly exceeds the stated threshold. \ensuremath{\Delta} is the station-adjusted difference in mean error between the high (f \ensuremath{\geq} 0.4) and low (f \ensuremath{\leq} 0.2) strata. Estimates and confidence intervals are in \ugm{} per dust day for the p50 estimator with a centred 31-day window. Confidence intervals use the calendar-month block bootstrap. The table reports the sensitivity results. The primary analysis uses dust-day thresholds calibrated by model and station to reproduce the official dust-day frequency; here they are replaced by fixed thresholds, so the strata, and therefore n, change between rows. All contrasts use the same 84 calendar-month blocks and bootstrap draws as the primary analysis. These are prespecified sensitivity analyses of the modelled world; they do not determine the protocol decision, which rests on the chemistry data. Categories follow protocol v1.0 (see caption of Fig.~\ref{fig:forest}).\par
+\endgroup

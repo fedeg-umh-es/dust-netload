@@ -1,0 +1,85 @@
+% =====================================================================
+% DUST-NETLOAD -- borrador de manuscrito v0.8 (23-11-2026)
+% Plantilla elsarticle (la del borrador antiguo de Overleaf). La revista
+% no esta elegida; la plantilla se cambia sin coste si hace falta.
+%
+% MARCAS DEL BORRADOR
+%   \refpend{...}   referencia pendiente (rojo). Las de Metodos ya estan
+%                    sustituidas por \citet/\citep con claves de refs.bib.
+%   \chk{...}        punto abierto que hay que comprobar (naranja).
+%   \todo{...}       texto pendiente (azul).
+% =====================================================================
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{lmodern}
+\usepackage{booktabs,longtable,graphicx,array,pdflscape}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{lineno}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{1em}
+% Enable \linenumbers if required by the target journal.
+
+\newlength{\dusttablewidth}
+\sisetup{per-mode=symbol,output-decimal-marker={,}}
+\newcommand{\ugm}{\si{\micro\gram\per\cubic\metre}}
+\newcommand{\refpend}[1]{\textcolor{red}{[#1]}}
+\newcommand{\chk}[1]{\textcolor{orange}{[POR COMPROBAR: #1]}}
+\newcommand{\todo}[1]{\textcolor{blue}{[PENDIENTE: #1]}}
+
+\myfooter[L]{Borrador de lectura --- 25 de noviembre de 2026}
+
+\abstracttitle{Resumen}
+\keywordtitle{Palabras clave}
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Dependencia del descuento de polvo africano mediante percentiles móviles respecto a la frecuencia de días con polvo}
+% Titulo provisional; se revisa con los resultados finales.
+
+\author[umh]{Federico Garc\'{\i}a Crespi\corref{cor1}}
+\ead{fedeg@umh.es}
+\cortext[cor1]{Autor de correspondencia}
+\author[umhphysics]{Marina Alfosea Sim\'{o}n}
+% \chk: nombre oficial en ingles del Departamento de Tecnologia Informatica
+% y Computacion de la UMH.
+\affiliation[umh]{organization={Departamento de Tecnología Informática y Computación,
+  Universidad Miguel Hern\'andez},
+  city={Elche}, country={España}}
+\affiliation[umhphysics]{organization={Departamento de Física Aplicada,
+  Universidad Miguel Hern\'andez},
+  city={Elche}, country={España}}
+
+\begin{abstract}
+El método del percentil móvil estima la contribución diaria del polvo africano al PM$_{10}$ restando un fondo calculado con días sin polvo. Cuando los días con polvo ocupan una fracción mayor de la ventana, quedan menos observaciones para estimar ese fondo. Comprobamos si el error medio de un estimador p50 con ventana centrada de 31 días difería entre días con polvo en ventanas con una fracción alta ($f \geq 0{,}4$) y baja ($f \leq 0{,}2$) de días con polvo. Utilizamos como referencia observacional la materia mineral estimada a partir de la composición química del PM$_{10}$ en Montseny y Montsec. En otra comparación, con siete estaciones españolas, utilizamos como referencia la concentración diaria de polvo de cada uno de cuatro modelos de reanálisis del Servicio de Vigilancia Atmosférica de Copernicus (CAMS).
+
+En la comparación con química, la diferencia en el error medio entre $f$ alta y baja, ajustada por estación, fue de $-0{,}15$~\ugm{} por día con polvo (intervalo de confianza del 90\,\% de $-2{,}63$ a $+2{,}27$). El intervalo quedó dentro del margen de equivalencia preespecificado de $\pm 5$~\ugm{} por día con polvo. Las cuatro estimaciones de CAMS con siete estaciones fueron negativas, con distintas magnitudes y categorías de decisión. La comparación con CAMS quedó por debajo del criterio de robustez preespecificado entre modelos. En dos escenarios condicionales que trasladaron los cambios derivados de la comparación con química a cinco estaciones españolas, el cambio hipotético en la contribución media anual se mantuvo dentro de $\pm 0{,}6$~\ugm{} en cada estación y el número de días elegibles por encima de \SI{45}{\ugm} se mantuvo.
+
+La comparación con química respalda la equivalencia del error medio entre ambos estratos para el estimador p50 evaluado en Montseny y Montsec, dentro del rango de fracciones de días con polvo en que pudimos estimar el error. La conclusión se refiere a la diferencia en el error medio entre estratos. El sesgo absoluto y el comportamiento del procedimiento p40 de 30 días siguen siendo cuestiones abiertas.
+\end{abstract}
+
+\begin{keyword}
+Polvo africano \sep PM$_{10}$ \sep contribuciones naturales \sep fondo regional \sep normativa de calidad del aire
+\end{keyword}
+
+\end{frontmatter}
+
+\input{sections/01_introduction}
+\input{sections/02_methods}
+\input{sections/03_results}
+\input{sections/04_discussion}
+\input{sections/05_conclusions}
+\input{sections/06_declarations}
+\input{sections/07_supplement}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{../refs}
+
+\end{document}

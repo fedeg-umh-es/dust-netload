@@ -1,0 +1,39 @@
+\begingroup
+\fontsize{9}{11}\selectfont\setlength{\dusttablewidth}{\linewidth}\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.119\dusttablewidth}>{\raggedright\arraybackslash}p{0.143\dusttablewidth}>{\raggedright\arraybackslash}p{0.057\dusttablewidth}>{\raggedright\arraybackslash}p{0.104\dusttablewidth}>{\raggedright\arraybackslash}p{0.103\dusttablewidth}>{\raggedright\arraybackslash}p{0.107\dusttablewidth}>{\raggedright\arraybackslash}p{0.094\dusttablewidth}>{\raggedright\arraybackslash}p{0.112\dusttablewidth}@{}}
+\caption{Descomposición por modelo CAMS y estrato de fracción de días con polvo en siete estaciones.}\label{tab:decomposition}\\
+\toprule
+\textbf{Modelo} & \textbf{Estrato / contraste} & \textbf{n} & \textbf{Selección} & \textbf{Percentil} & \textbf{Polvo residual} & \textbf{Error} & \textbf{Suma de términos} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Modelo} & \textbf{Estrato / contraste} & \textbf{n} & \textbf{Selección} & \textbf{Percentil} & \textbf{Polvo residual} & \textbf{Error} & \textbf{Suma de términos} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+EMEP & Alta & 1429 & 1,75 & 0,28 & \ensuremath{-}1,68 & 0,35 & 0,35 \\
+EMEP & Baja & 860 & 1,98 & 0,46 & \ensuremath{-}0,66 & 1,79 & 1,79 \\
+EMEP & \ensuremath{\Delta} ajustado por estación & --- & 0,26 & \ensuremath{-}0,23 & \ensuremath{-}0,83 & \ensuremath{-}0,80 & --- \\
+CHIMERE & Alta & 1733 & 1,82 & 0,14 & \ensuremath{-}0,27 & 1,69 & 1,69 \\
+CHIMERE & Baja & 648 & 6,16 & 0,40 & \ensuremath{-}0,11 & 6,44 & 6,44 \\
+CHIMERE & \ensuremath{\Delta} ajustado por estación & --- & \ensuremath{-}4,39 & \ensuremath{-}0,26 & \ensuremath{-}0,17 & \ensuremath{-}4,81 & --- \\
+SILAM & Alta & 1793 & \ensuremath{-}3,53 & 0,30 & \ensuremath{-}1,33 & \ensuremath{-}4,57 & \ensuremath{-}4,57 \\
+SILAM & Baja & 769 & \ensuremath{-}0,50 & 0,45 & \ensuremath{-}0,82 & \ensuremath{-}0,88 & \ensuremath{-}0,88 \\
+SILAM & \ensuremath{\Delta} ajustado por estación & --- & \ensuremath{-}3,38 & \ensuremath{-}0,12 & \ensuremath{-}0,42 & \ensuremath{-}3,92 & --- \\
+LOTOS-EUROS & Alta & 1760 & \ensuremath{-}0,99 & 0,12 & \ensuremath{-}1,56 & \ensuremath{-}2,42 & \ensuremath{-}2,42 \\
+LOTOS-EUROS & Baja & 751 & \ensuremath{-}0,14 & 0,26 & \ensuremath{-}1,23 & \ensuremath{-}1,11 & \ensuremath{-}1,11 \\
+LOTOS-EUROS & \ensuremath{\Delta} ajustado por estación & --- & \ensuremath{-}0,51 & \ensuremath{-}0,16 & \ensuremath{-}0,44 & \ensuremath{-}1,11 & --- \\
+\end{longtable}
+Las filas alta y baja dan las medias de los días con polvo utilizables con $f \geq 0{,}4$ y $f \leq 0{,}2$, respectivamente. Las filas de $\Delta$ dan los contrastes entre los dos estratos, ajustados por estación, de la figura~\ref{fig:decomposition}. Los valores se expresan en \ugm{} por día con polvo, salvo $n$, el número de días con polvo utilizables. La suma de términos es la media archivada de las sumas diarias. Los guiones indican campos ausentes del bloque de $\Delta$. El CSV conserva la precisión completa.\par
+\medskip\noindent\begin{tabular}{@{}ll@{}}
+\toprule
+Modelo & Residuo diario absoluto máximo de la identidad (\ugm{}) \\
+\midrule
+EMEP & 1.42e-14 \\
+CHIMERE & 1.42e-14 \\
+SILAM & 1.14e-13 \\
+LOTOS-EUROS & 3.55e-15 \\
+\bottomrule
+\end{tabular}\par
+\endgroup

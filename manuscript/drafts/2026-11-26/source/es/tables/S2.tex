@@ -1,0 +1,21 @@
+\begingroup
+\fontsize{9}{11}\selectfont\setlength{\dusttablewidth}{\linewidth}\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.113\dusttablewidth}>{\raggedright\arraybackslash}p{0.060\dusttablewidth}>{\raggedright\arraybackslash}p{0.091\dusttablewidth}>{\raggedright\arraybackslash}p{0.113\dusttablewidth}>{\raggedright\arraybackslash}p{0.093\dusttablewidth}>{\raggedright\arraybackslash}p{0.093\dusttablewidth}>{\raggedright\arraybackslash}p{0.093\dusttablewidth}>{\raggedright\arraybackslash}p{0.102\dusttablewidth}>{\raggedright\arraybackslash}p{0.102\dusttablewidth}@{}}
+\caption{Sensibilidad de CAMS a cambios en la clasificación de días con polvo en siete estaciones.}\label{tab:perturbation}\\
+\toprule
+\textbf{Modelo} & \textbf{Rep.} & \textbf{Est. finitas} & \textbf{\ensuremath{\Delta} original} & \textbf{\ensuremath{\Delta} mín.} & \textbf{Mediana de \ensuremath{\Delta}} & \textbf{\ensuremath{\Delta} máx.} & \textbf{\ensuremath{\Delta} \ensuremath{\geq} +5} & \textbf{\ensuremath{\Delta} \ensuremath{\leq} \ensuremath{-}5} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Modelo} & \textbf{Rep.} & \textbf{Est. finitas} & \textbf{\ensuremath{\Delta} original} & \textbf{\ensuremath{\Delta} mín.} & \textbf{Mediana de \ensuremath{\Delta}} & \textbf{\ensuremath{\Delta} máx.} & \textbf{\ensuremath{\Delta} \ensuremath{\geq} +5} & \textbf{\ensuremath{\Delta} \ensuremath{\leq} \ensuremath{-}5} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+EMEP & 50 & 50 & \ensuremath{-}0,80 & \ensuremath{-}2,21 & \ensuremath{-}1,61 & \ensuremath{-}1,17 & 0 & 0 \\
+CHIMERE & 50 & 50 & \ensuremath{-}4,81 & \ensuremath{-}4,63 & \ensuremath{-}3,86 & \ensuremath{-}3,41 & 0 & 0 \\
+SILAM & 50 & 50 & \ensuremath{-}3,92 & \ensuremath{-}6,00 & \ensuremath{-}5,09 & \ensuremath{-}4,49 & 0 & 30 \\
+LOTOS-EUROS & 50 & 50 & \ensuremath{-}1,11 & \ensuremath{-}2,05 & \ensuremath{-}1,58 & \ensuremath{-}1,28 & 0 & 0 \\
+\end{longtable}
+En cada repetición, se retiró al azar la marca de polvo de aproximadamente el 10\,\% de los días inicialmente marcados dentro de cada modelo y estación y se marcó el mismo número de días que inicialmente carecían de marca. Así se conserva el número de días con polvo. Se repitió el análisis con la clasificación modificada. $\Delta$ es la diferencia en el error medio ajustada por estación entre los estratos alto ($f \geq 0{,}4$) y bajo ($f \leq 0{,}2$), para el estimador p50 con ventana centrada de 31 días, en \ugm{} por día con polvo. Las dos últimas columnas cuentan las estimaciones puntuales finitas que alcanzan o rebasan, respectivamente, $+5$ y $-5$. El mínimo y el máximo describen las repeticiones de la perturbación. Estos resúmenes se presentan sin intervalos de confianza ni categorías de decisión del protocolo.\par
+\endgroup

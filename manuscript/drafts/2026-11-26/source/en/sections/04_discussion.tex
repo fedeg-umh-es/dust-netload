@@ -1,0 +1,103 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What the chemistry comparison establishes}
+
+The chemistry comparison supports equivalence of the high-minus-low
+difference in mean error for the p50 estimator with a centred 31-day
+window at Montseny and Montsec. The station-adjusted difference was
+$-0.15$~\ugm{} per dust day, and the 90\% confidence interval from
+$-2.63$ to $+2.27$ lay within the prespecified margin of
+$\pm 5$~\ugm{} per dust day (Fig.~\ref{fig:forest},
+Table~\ref{tab:chemistry-contrasts}). The April--September restriction
+and the month-adjusted analysis gave the same equivalence decision.
+The primary interval remains compatible with smaller differences in
+either direction. A bias shared by both strata would cancel in
+$\Delta$, leaving the absolute bias undetermined.
+
+\subsection{What the CAMS comparisons add}
+
+The seven-station CAMS comparison did not meet the criterion for
+robustness across models. All four estimates were negative, indicating
+lower signed errors on high-$f$ days within each model, but their
+magnitudes and decisions differed. CHIMERE met the relevant-effect
+criterion at all three fixed thresholds, while EMEP retained
+equivalence (Table~\ref{tab:fixed-thresholds}). The CAMS comparisons
+show how the estimator behaves under different modelled series and
+dust-day classifications. The chemistry comparison provides the
+observational evidence for the two Spanish sites.
+
+The decomposition locates most of the negative $\Delta$ in CHIMERE and
+SILAM in the selection term. This term compares modelled non-dust
+PM$_{10}$ on the target day with its mean on unmarked days in the
+background window (Fig.~\ref{fig:decomposition},
+Table~\ref{tab:decomposition}). In CHIMERE, adjustment for month moved
+$\Delta$ from $-4.81$ to $-1.85$~\ugm{} per dust day, consistent with a
+contribution from seasonal differences between the strata. The
+decomposition is algebraic and leaves the physical cause of those
+differences undetermined.
+
+SILAM's contrast was sensitive to an inconsistency in the reanalysis
+inputs. The selection term uses modelled PM$_{10}$ minus modelled dust.
+In SILAM, dust exceeded total PM$_{10}$ by more than \SI{0.01}{\ugm} on
+14.4\% of high-$f$ observations and 8.3\% of low-$f$ observations in the
+primary contrast (Table~\ref{tab:dust-exclusion}). Excluding these
+observations from both strata changed $\Delta$ from $-3.92$ to
+$-1.18$~\ugm{} per dust day (Table~\ref{tab:cams-contrasts}). This change
+concerns the total contrast and leaves the contribution of the selection
+term to that change unresolved.
+
+\subsection{Coverage of high dust-day fractions}
+
+The chemistry result applies to the observed range with estimable errors
+at the two sites. Its transferability to more persistent dust conditions
+in southeastern Spain remains untested.
+
+The chemistry comparison included dust days in the high-$f$ stratum,
+with usable observations reaching $f = 0.613$ at Montseny and $f = 0.621$
+at Montsec. At Montsec, $f$ reached 0.893 on a sampled day for which too
+few non-dust observations were available to estimate the background.
+As dust days occupy more of the window, fewer non-dust days remain
+available for the background estimate.
+
+The completed sensitivity analysis with a 7-day window centred
+separately on each dust day retained 13 high-$f$ and 31 low-$f$ samples
+with estimable errors and was inconclusive
+(Table~\ref{tab:chemistry-contrasts}). The change in sample coverage
+limits what the comparison can attribute to window length alone.
+
+\citet{barnaba2017dustguidelines} motivated a shorter-window sensitivity analysis. We proposed a single background per episode from the three days before its start and the three after its end, matching the anchoring used by \href{https://www.arpalazio.it/documents/20124/55931/Valutazione_QA_2020_rev_07.pdf#page=83}{ARPA Lazio}. We set a minimum of two valid non-dust days. The main centred 31-day window still defines $f$. The episode-based analysis remains to be run.
+% DE FEDE (no editado): contradice los resultados; la ventana corta ya se calculo (results/short_window, commit b854999).
+
+The proposed high-$f$ external validation in Cyprus was not run. It required a satisfactory
+MERRA-2 dust-day calibration and a comparable chemical reference,
+including elemental Ca.
+
+\subsection{Implications for dust deductions}
+
+The equivalence result applies to p50 with a centred 31-day window.
+The p40 procedure described for the Iberian Peninsula uses 30 days,
+with the evaluated day in position 15 (Fig.~\ref{fig:scheme}). The
+secondary p40 analysis retained the centred 31-day window, so it
+addresses the change in percentile within the evaluated implementation.
+The error contrast for the p40 procedure with its own window remains
+untested.
+
+C4 was a conditional sensitivity analysis specified after the main
+results were known. Its two scenarios illustrate how shifts in the
+high-$f$ differential could affect annual contributions (scenario A) and
+daily threshold counts (scenario B) if the chemistry contrast transferred
+from Montseny and Montsec to the five scenario stations. In scenario A,
+the annual mean changes under the tested shifts stayed within
+$\pm 0.6$~\ugm{} at every station. In scenario B, neither shift changed
+the number of eligible days exceeding the historical scenario threshold of
+\SI{45}{\ugm}.
+
+These outcomes depend on the
+shifts examined, the positions of the adjusted concentrations relative
+to the threshold, and the available observations. At N\'{\i}jar, only
+18.6\% of the target-period days were eligible for the threshold
+scenario. The scenarios quantify conditional changes over that
+coverage. A general bound on the discountable load would require
+information about absolute error, day-to-day variation and
+transferability beyond the two chemistry sites.

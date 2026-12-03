@@ -1,0 +1,360 @@
+% =====================================================================
+% 2. DATA AND METHODS -- v0.4 (19-11-2026)
+% Base: borrador antiguo de Overleaf (generado de PROTOCOLO_v1.0.md,
+% protocol-v1.0 8901d70, y analysis_real.py, analysis-real-v1.0 956b7ad).
+% Actualizado con lo registrado despues de congelar (DECISIONES, filas
+% 43-47, 61, 62 y 64) y con las comprobaciones del 19-11-2026 en el Victus
+% (lineas del protocolo y de analysis_real.py; cociente SiO2/Al2O3; MM_alt).
+% Cada parrafo lleva en comentario la fuente que lo respalda.
+% Elche no aparece: reserva sin regla de analisis validada (fila 63).
+% =====================================================================
+\section{Data and methods}
+\label{sec:methods}
+
+\subsection{Study design}
+% Fuente: protocolo v1.0; Chipre fila 61.
+We test whether the error of the moving-percentile method in estimating the
+daily net African dust load in PM$_{10}$ depends on the fraction $f$ of dust
+days in the window used to compute the regional background. We evaluated the
+method in two settings. In observed data, the reference is the mineral
+matter reconstructed from chemical speciation on dust days at two Spanish
+regional background sites, where dust days are relatively infrequent. In a
+modelled setting, the reference is the surface dust simulated by regional
+chemical transport models, where the dust contribution is known on every day
+and the error can be decomposed into its sources. The planned external validation in Cyprus was not conducted
+(Section~\ref{sec:cyprus}). The question, data, estimand and decision rules
+were fixed in an analysis protocol that was committed and tagged in the
+project repository before any error was computed
+(Section~\ref{sec:reproducibility}).
+
+\subsection{Observed data}
+% Fuente: borrador antiguo; comprobacion SiO2/Al2O3 del 19-11-2026.
+PM$_{10}$ concentrations, the official daily dust-day flag and the official
+net dust load were taken from the public dataset of \citet{querol2020dustdata}, described in \citet{querol2019dustspain},
+released under a CC~BY~4.0 licence. It covers about 40 Spanish regional
+background stations for 2001--2016. In this dataset, the column without
+natural contributions (\emph{SIN NAF}) equals PM$_{10}$ on non-dust days and
+is left empty on dust days, so it encodes the expert dust-day flag. At
+Montseny, PM$_{10}$ is reported as integers in 2002, 2003, 2011 and 2014; the
+dust flag is unaffected, and the background is computed from the decimal
+SIN NAF values. The study sites and their dust-day frequencies are shown in
+Fig.~\ref{fig:stations} and Table~\ref{tab:stations}.
+
+\input{figures/F1}
+\input{tables/T1}
+
+The chemical reference uses the PM$_{10}$ speciation data distributed with the
+same dataset for Montseny (747 samples, 2009--2016) and Montsec (778 samples,
+2009--2017, with the dust flag available only up to 2016). Both series
+include Al$_2$O$_3$, SiO$_2$, Ca, Fe, K, Mg, Na and Ti. Elemental Si and Al
+are not provided: SiO$_2$ is given as $3\times$Al$_2$O$_3$, as labelled in the
+data files. This relation holds exactly in all Montseny samples and in all
+Montsec samples except 79, in which Al$_2$O$_3$ is negative and SiO$_2$ is
+set to zero (differences of at most \SI{0.44}{\ugm}); none of these samples
+is a dust day of the analysed strata.
+Ti and Mn are missing in 1.7\,\% of the Montsec samples; their contribution
+to mineral matter is then set to zero.
+
+\subsection{Modelled data}
+% Fuente: borrador antiguo + aclaraciones del 19-10 (filas 43-46).
+% Sustituido: "within each model PM10 and dust are mutually consistent"
+% (falso en 3 de 4 modelos), ensemble/MONARCH (no usados, desviacion 4) y
+% "grid cells containing the stations" (ahora interpolacion bilineal).
+The modelled setting uses the CAMS European regional air-quality reanalyses
+\citep{ecmwf2021camsreanalysis}, which provide hourly surface PM$_{10}$ and
+surface dust at \ang{0.1} resolution. We analyse four models separately for
+2018--2024: EMEP \citep{simpson2012emepmodel}, CHIMERE \citep{mailler2017chimere},
+SILAM \citep{sofiev2015silam} and LOTOS-EUROS \citep{manders2017lotoseuros}. CAMS
+describes its dust product as experimental, which is why the modelled result
+is required to replicate across models. The protocol foresaw the ensemble
+median as a reference and MONARCH as a sensitivity analysis; neither was
+used, because the ensemble is not an independent model and the main analysis
+does not need them. Hourly fields were cropped to the Iberian Peninsula and
+averaged into UTC daily means, requiring at least 18 of 24 hourly values.
+
+PM$_{10}$ and dust were interpolated bilinearly to the coordinates of each
+station. Bilinear interpolation replaced the nearest grid cell because the
+CAMS grid shifts by \ang{0.05} in 2020, which would otherwise introduce a step
+in the station series that year. The main analysis uses seven stations:
+Víznar, Níjar, Alcornocales, Zarra and El Pinós in southern and eastern Spain,
+with official dust-day fractions of 22--32\,\%, and Montseny and Montsec. A
+pre-specified sensitivity analysis uses the 27 stations of the observed
+dataset with an official dust-day flag and more than one year of valid days.
+
+In CHIMERE, SILAM and LOTOS-EUROS, some station-days have model dust larger
+than total PM$_{10}$, contrary to the definition of dust as a fraction of
+PM$_{10}$ in the CAMS documentation \citep{ecmwf2026camsdocumentation}; EMEP
+has none. Among days with dust of at
+least \SI{5}{\ugm}, these days represent 4--10\,\% in CHIMERE, 2--4\,\% in
+LOTOS-EUROS and 7--25\,\% in SILAM. The main analysis keeps all days; a
+pre-specified sensitivity analysis excludes them from the mean error, while
+keeping them for $f$ and for the background. We neither correct the
+reanalysis nor discard models.
+
+\subsection{Moving-percentile method}
+% Fuente: protocolo l.45-46; analysis_real.py l.39-40, 85-93; fila 64.
+On each day, the regional background is the $q$-th percentile of PM$_{10}$ on
+the non-dust days of a centred 31-day window (15 days before and 15 after). The
+net dust load is PM$_{10}$ minus this background and is computed on dust days
+only. A background value requires at least 10 non-dust days in the window.
+The primary percentile is $q=50$, the current recommendation of
+\citet{querol2026receptor}; $q=40$, the percentile of the official procedure
+\citep{europeancommission2011naturalsources,querol2013procedimiento}, and
+$q=30$, the percentile of the original validation \citep{escudero2007netdust},
+are secondary analyses, and a 7-day window (at least 3
+non-dust days) is a sensitivity analysis. Figure~\ref{fig:scheme} shows the
+evaluated estimator and the window used in the Iberian p40 procedure.
+
+\input{figures/F2}
+
+This implementation differs from the official procedure in three respects,
+which we report rather than correct because the code was frozen before
+execution: the official window has 30 days, with the target day in position 15
+(14 days before and 15 after)
+\citep{europeancommission2011naturalsources,querol2013procedimiento}, the official background is rounded to an integer, and negative net
+loads are set to zero. With the official 40th percentile at Montseny, a
+30-day window reproduces 99.65\,\% of the published background values and our
+centred 31-day window 79\,\%; the protocol had anticipated a mean error of
+0.2--0.3~\ugm. We therefore evaluate the moving-percentile
+algorithm as implemented here and do not claim to reproduce the official
+procedure exactly.
+
+\subsection{Dust-day fraction}
+% Fuente: protocolo l.45 y codigo (comprobado 19-11-2026).
+The dust-day fraction $f$ of a day $d$ is the proportion of dust days among the
+valid days of the same centred window, from $d-15$ to $d+15$ inclusive, and is
+computed only when the window contains at least 20 valid days. Windows are
+stratified as high ($f \geq 0.4$) or low ($f \leq 0.2$); intermediate windows
+enter only the secondary analysis that treats $f$ as continuous. Dust days in
+high-$f$ windows can lack a background because fewer than 10 non-dust days
+remain; we report these losses by stratum, because they are themselves a
+consequence of frequent dust.
+
+\subsection{Reference dust loads}
+% Fuente: protocolo l.48-49; analysis_real.py l.207-209; MM_alt sin NaN
+% (comprobado 19-11-2026). Notacion: MM_d para quimica, D para el modelo.
+In observed data, the primary reference on each dust day $d$ with chemistry is
+the reconstructed mineral matter, $\mathrm{MM}_d$. We use the sum in
+Eq.~(24) of \citet[Section~2.3]{querol2026receptor}, with the component
+calculations in Eqs.~(3)--(5), (7)--(8), (10)--(11) and (14)--(21).
+For Eq.~(14), we recover Al from the reported Al$_2$O$_3$. We use the
+reported SiO$_2$ values, which follow Eq.~(22) with the exceptions described
+above, and take total Fe as dust Fe. In our implementation, negative values
+of sea-salt Na and dust Mg and Ca, and missing or negative Ti, P and Mn,
+are set to zero.
+Because $\mathrm{MM}_d$ includes local mineral material as well as African
+dust, the error defined below contains a local mineral component. A component
+that is the same in both strata cancels in $\Delta$, but a component that
+changes between strata, for instance through seasonal resuspension, does not.
+For this reason we use an alternative reference in sensitivity analyses,
+$\mathrm{MM}^{\mathrm{alt}}_d$, which subtracts from $\mathrm{MM}_d$ the median
+mineral matter of the non-dust chemistry samples of the same station within
+$\pm$15 days. This alternative reference is available for every dust day of
+both strata.
+
+In the modelled setting, the reference is the model's own surface dust,
+$D_d$. A modelled dust day is a day on which $D_d$ exceeds a threshold
+specific to the station and model, set at the $(1-p)$ quantile of the daily
+dust series of 2018--2024, where $p$ is the official 2001--2016 dust-day
+fraction of the station. Fixed thresholds of 2, 3 and \SI{5}{\ugm} are
+sensitivity analyses. An oracle perturbation that removes 10\,\% of the dust
+days at random and flags the same number of non-dust days, preserving the
+frequency, is repeated 50 times.
+
+\subsection{Estimand and relevance threshold}
+% Fuente: borrador antiguo (protocolo).
+For each dust day, the error is $e_d = \widehat{L}_d - L^{\mathrm{ref}}_d$,
+where $\widehat{L}_d$ is the net dust load estimated by the method and
+$L^{\mathrm{ref}}_d$ the reference load ($\mathrm{MM}_d$ or $D_d$), both in
+\ugm. The primary estimand is the difference in mean error between high- and
+low-$f$ windows,
+\begin{equation}
+\Delta = \bar{e}\,(f \geq 0.4) - \bar{e}\,(f \leq 0.2).
+\label{eq:delta}
+\end{equation}
+A bias of the method that does not depend on $f$ cancels in $\Delta$. The
+contrast is two-sided.
+
+The smallest effect size of interest is \SI{5}{\ugm} per dust day. It
+corresponds to a change of \SI{1}{\ugm} (5\,\%) in the annual mean relative to
+the 2030 annual limit value of \SI{20}{\ugm} \citep{europeanparliament2024airquality}, given
+that Víznar, Níjar and Alcornocales have between 64 and 76 dust days per year
+in high-$f$ windows (mean 71): $365/71 \approx 5.1$~\ugm.
+
+\subsection{Error decomposition in the modelled setting}
+% Fuente: protocolo l.67 (comprobado 19-11-2026); fila 46.
+Let $D$ be the model dust, $N = \mathrm{PM}_{10} - D$ the non-dust component,
+$nd$ the non-dust days of the window and $Q_q$ their $q$-th percentile. The
+error on each dust day $t$ decomposes exactly as
+\begin{equation}
+e_t = \underbrace{\left(N_t - \bar{N}_{nd}\right)}_{\text{selection}}
+    + \underbrace{\left(\bar{N}_{nd} - Q_q(N_{nd})\right)}_{\text{percentile}}
+    + \underbrace{\left(Q_q(N_{nd}) - Q_q(N_{nd} + D_{nd})\right)}_{\text{residual dust}} .
+\label{eq:decomposition}
+\end{equation}
+The selection term measures how far the non-dust background of the dust day
+departs from that of the non-dust days; the percentile term, the gap between
+their mean and the chosen percentile; and the residual-dust term, the dust
+present on days flagged as non-dust. The code checks that the identity holds
+to $10^{-9}$ and that the contributions of the three terms add up to $\Delta$.
+% Fila 65 de DECISIONES (19-11-2026): omision declarada.
+The protocol also specified reporting the sampling noise associated with few
+non-dust days as the dispersion of $Q_q$ as a function of the number of
+non-dust days in the window. This analysis was not performed, and its measure
+and grouping were not defined in advance; we did not define them after the
+results were known (Section~\ref{sec:reproducibility}).
+
+\subsection{Statistical analysis and decision rules}
+% Fuente: protocolo l.95-98; decide() en analysis_real.py l.182-191 y
+% l.221-223; bootstrap del mundo modelado fila 45; robustez fila 41/47.
+The observed-data contrast pools Montseny and Montsec with a station fixed
+effect. Table~\ref{tab:chemistry-support} distinguishes samples counted before
+error estimation from samples with a finite error. The pooling rule was fixed
+after the initial counts were known and before any error was computed. Before
+error estimation, 29 of the 37 high-$f$ samples fell in June--August,
+compared with 12 of the 38 low-$f$ samples. The contrast was therefore
+repeated for April--September only and with month fixed effects.
+
+\input{tables/T2}
+
+In observed data, confidence intervals are obtained by cluster bootstrap,
+with each cluster a dust episode of consecutive dust days, resampled within
+station \citep{davison1997bootstrap}. In the modelled setting there is no common list of episodes, because
+dust days are defined separately for each model and station; we therefore
+resample the 84 calendar months of 2018--2024 as blocks \citep{kunsch1989blockbootstrap}, with the same draws
+for all stations and models, which preserves the dependence between models
+that the robustness criterion compares. An episode that crosses a month
+boundary is split between blocks, which may underestimate the dependence
+slightly. All analyses use 10\,000 replicates, percentile intervals and seed
+20261015; a contrast is declared non-estimable when fewer than 90\,\% of the
+replicates are valid.
+
+Each contrast is classified by the first of the following rules that holds,
+with a margin of \SI{5}{\ugm}:
+\begin{enumerate}
+  \item \emph{relevant effect}: the 95\,\% interval excludes zero and
+        $|\widehat{\Delta}| \geq 5$~\ugm;
+  \item \emph{small effect}: the 95\,\% interval excludes zero and the 90\,\%
+        interval lies strictly within $(-5, 5)$~\ugm;
+  \item \emph{equivalence}: the 90\,\% interval lies strictly within
+        $(-5, 5)$~\ugm, which corresponds to two one-sided tests at
+        $\alpha = 0.05$ \citep{schuirmann1987tost,lakens2017equivalence};
+  \item \emph{inconclusive}: none of the above.
+\end{enumerate}
+In observed data, a dependence on $f$ is claimed only if the primary contrast
+and the April--September contrast are both classified as a relevant effect or
+both as a small effect. In the modelled setting, the effect is considered
+robust if $\Delta$ has the same sign and $|\Delta| \geq$ \SI{5}{\ugm} in at
+least three of the four models; otherwise it is reported as model-dependent,
+and the conclusion rests on the observed data.
+
+Secondary analyses, which do not determine the decision, are the slope of $e$
+against continuous $f$ (in \ugm{} per unit of $f$, with station fixed effects), the 40th and 30th percentiles, the 7-day window, the
+alternative chemical reference and Montseny alone. The expert dust flag is
+tested by randomly adding or removing 10\,\% of dust days. In the modelled
+setting, the 27-station sensitivity analysis repeats the primary and
+April--September contrasts and the robustness criterion only.
+
+\subsection{Episode-based short-window sensitivity}
+\label{sec:shortwindow}
+\citet{barnaba2017dustguidelines} motivated a shorter background window by
+showing that meteorological conditions can vary over a 30-day period. We
+added a separate secondary sensitivity analysis, specified before it was
+computed, in which all days of a dust episode share one background. An
+episode is a block of consecutive dust days, defined as in the primary
+analysis. The background is the median of the valid non-dust PM$_{10}$
+observations in the three calendar days before the episode starts and the
+three after it ends, with at least two such observations required; if fewer
+are available the episode has no background, the window is not widened, and
+the lost episodes are reported. Dust days of other episodes within those six
+days are excluded, and two episodes can share non-dust days. The net load of
+each dust day is its PM$_{10}$ minus the episode background. The fraction of
+dust days, $f$, and the strata are those of the primary analysis (centred
+31-day window), so the short window serves only to estimate the background.
+The estimand, test, margin of $\pm 5$~\ugm{}, station fixed effects, episode
+bootstrap, replicate count and seed are those of the primary chemistry
+analysis, at Montseny and Montsec. The analysis was not applied to CAMS and
+is not included in the closed list of contrasts of Fig.~\ref{fig:forest}.
+
+We report two variants. In the primary variant negative net loads are kept,
+without truncation or rounding. In a sensitivity variant, which we call
+``DIAPASON-faithful'', days with PM$_{10}$ below the episode background are
+excluded and not set to zero. This is a selection on the net load itself and
+is not interpreted as an alternative estimator. Samples without a background,
+or excluded in this variant, leave the contrast but remain in the bootstrap as
+episodes that can be drawn without contributing a sample, as in every frozen
+contrast. \chk{validar con Fede el tratamiento de conglomerados vac\'{\i}os en el bootstrap (DECISIONES, fila 85).}
+
+The anchoring of the background to the episode was settled through personal
+communication from F.~Barnaba (30 November 2026).
+\chk{Fede: pegar la redacci\'on exacta de la fila 82 de DECISIONES para esta atribuci\'on. No afirmo nada sobre ISPRA m\'as all\'a de ``to my knowledge''.}
+The minimum of two observations and the handling of lost episodes are our
+operational definitions. This is our own implementation, and we have not
+verified that it reproduces the code of \citet{barnaba2017dustguidelines} or
+that of ARPA Lazio. The code reproduced the frozen $\Delta$ and 90\% interval
+of the primary contrast exactly before the short-window variants were computed.
+The completed 7-day sensitivity used a window centred on each dust day
+separately.
+
+\subsection{Planned external validation at high dust frequency}
+\label{sec:cyprus}
+External validation at Agia Marina Xyliatou, Cyprus (CY0002R), was planned to
+assess performance under more frequent dust conditions. The design would
+have used a MERRA-2 dust-day flag calibrated against the official flags at
+the seven Spanish stations, with a minimum mean Cohen's kappa of 0.6, and a
+chemical reference based on EBAS measurements
+\citep{torseth2012emep,gelaro2017merra2,cohen1960kappa}. The calibration and
+external validation were not run. Confirmation of the elemental calcium
+measurements needed for a comparable mineral-matter reference remained
+pending.
+
+\subsection{Pre-specified correction}
+% Fuente: protocolo (C3). No se activo: la etapa 2 dio equivalencia.
+If a relevant effect is found, a single correction specified in advance is
+evaluated: a window that expands until it contains $N$ non-dust days, with
+$N \in \{10, 15, 20\}$ selected by leave-one-year-out at Montseny and
+evaluated at Montsec without refitting.
+
+\subsection{Conditional sensitivity of dust deductions}
+After the main results were known, we specified C4 as a conditional
+sensitivity analysis. The two scenarios assumed that the differential
+error between high- and low-$f$ dust days estimated at Montseny and
+Montsec transferred to V\'{\i}znar, N\'{\i}jar, Alcornocales, Zarra and
+El Pin\'{o}s. The scenarios vary only the high-$f$ differential. They
+provide conditional estimates for the tested shifts and coverage.
+
+In scenario A, each endpoint $\delta$ of the 90\,\% confidence interval
+for the primary p50 contrast with a centred 31-day window was applied to
+the observed proportion of eligible days classified as dust days with
+$f \geq 0.4$. Eligibility required valid PM$_{10}$ and calculable $f$.
+The hypothetical change in the annual mean contribution was $-\delta$
+times that proportion, calculated for each station over 2001--2016.
+
+In scenario B, the shifts were the endpoints of the 90\,\% confidence
+interval for the secondary p40 contrast with a centred 31-day window.
+Each shift was subtracted uniformly from the published net dust load on
+high-$f$ dust days. Both the reference and shifted loads were constrained
+to the interval from zero to measured PM$_{10}$. The deduction was zero
+on non-dust days. We counted days with adjusted PM$_{10}$ strictly above
+\SI{45}{\ugm} on the same eligible observations under the reference and
+each shift. Eligibility also required a published load on dust days.
+The target periods excluded 2004--2006 at V\'{\i}znar, N\'{\i}jar and
+Zarra. Alcornocales and El Pin\'{o}s retained 2001--2016. The
+\SI{45}{\ugm} threshold served as a scenario benchmark.
+
+\subsection{Reproducibility}
+\label{sec:reproducibility}
+% Fuente: borrador antiguo + DECISIONES.
+The analysis protocol was committed and tagged (\texttt{protocol-v1.0},
+15~October~2026) before any error was computed, and the analysis code for the
+observed and modelled settings was tagged separately
+(\texttt{analysis-real-v1.0} and \texttt{analysis-modeled-v1.0}) before being
+run. Clarifications to the protocol, two amendments (the external validation
+and the short-window analysis) and one deviation (the implementation
+differences in the moving-percentile method) were recorded with their dates
+before the corresponding computations. One pre-specified descriptive analysis,
+the dispersion of $Q_q$ as a function of the number of non-dust days, was not
+performed. The observed-data results were
+reproduced from the frozen code. The reanalysis download records the SHA-256
+hash of every processed file. The protocol, code and frozen results are
+archived in the study's private Git repository.

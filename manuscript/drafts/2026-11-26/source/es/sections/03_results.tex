@@ -1,0 +1,68 @@
+\section{Resultados}
+\label{sec:results}
+
+\subsection{Contraste con química en Montseny y Montsec}
+
+El contraste principal con química incluyó 33 muestras de días con polvo con una fracción alta de días con polvo ($f \geq 0{,}4$) y 38 con una fracción baja ($f \leq 0{,}2$). La tabla~\ref{tab:chemistry-support} muestra los recuentos de muestras y episodios. La figura~\ref{fig:errors} muestra los errores con signo de las muestras con error estimable, incluidas las del estrato intermedio.
+
+\input{figures/F3}
+
+Para el estimador p50 con una ventana centrada de 31 días, la diferencia en el error medio entre estratos, ajustada por estación, fue $\Delta = -0{,}15$~\ugm{} por día con polvo (IC del 90\,\% de $-2{,}63$ a $2{,}27$, IC del 95\,\% de $-3{,}11$ a $2{,}74$). El intervalo del 90\,\% quedó dentro del margen de equivalencia preespecificado de $\pm 5$~\ugm{} por día con polvo (tabla~\ref{tab:chemistry-contrasts} y figura~\ref{fig:forest}).
+
+\input{tables/T3}
+\input{figures/F4}
+
+Al restringir el análisis a abril--septiembre obtuvimos la misma decisión ($\Delta = +1{,}81$, IC del 90\,\% de $-0{,}36$ a $4{,}09$, con 30 muestras de $f$ alta y 26 de $f$ baja). Con el ajuste por mes, $\Delta$ fue de $+1{,}71$ (IC del 90\,\% de $-0{,}65$ a $4{,}84$), con 9999 réplicas válidas de 10\,000. El bootstrap remuestreó los episodios antes de seleccionar las observaciones utilizables. Por tanto, un episodio podía salir en el remuestreo sin aportar muestras al contraste.
+
+El mayor $f$ entre las muestras del contraste principal fue 0,613 en Montseny y 0,621 en Montsec. En Montsec se alcanzó un $f$ de 0,893 en una muestra para la que no se pudo estimar el fondo. Con una ventana de 7 días centrada en cada día con polvo, solo se pudo calcular el error de 13 muestras con $f$ alta y 31 con $f$ baja. Ese contraste fue no concluyente ($\Delta = +4{,}35$, IC del 90\,\% de $0{,}67$ a $8{,}22$).
+
+\subsection{Análisis secundario con ventana corta}
+
+En un análisis de sensibilidad secundario, todos los días de un episodio de polvo compartieron un mismo
+fondo: la mediana de las observaciones válidas de PM$_{10}$ de días sin polvo en los tres días anteriores al inicio del
+episodio y los tres posteriores a su final (sección~\ref{sec:shortwindow}). De las 75 muestras de días con polvo de los dos estratos, 72 tuvieron
+fondo. Tres muestras, cada una de un episodio distinto (una de $f$ alta en Montsec y dos de $f$ baja en Montseny), tenían menos de dos días válidos sin
+polvo entre los seis, de modo que sus episodios quedaron sin fondo y la ventana no se amplió
+(tabla~\ref{tab:short-window-counts}). El estrato de $f$ alta incluye las cuatro muestras de Montsec excluidas del contraste
+principal porque la ventana de 31 días no contenía suficientes observaciones sin polvo.
+
+La variante principal, que conserva las cargas netas negativas, usó 36 muestras de $f$ alta y 36 de $f$ baja. La diferencia ajustada por estación fue
+$\Delta = +0{,}60$~\ugm{} por día con polvo (IC del 90\,\% de $-1{,}85$ a $3{,}12$; IC del 95\,\% de
+$-2{,}30$ a $3{,}67$), dentro del margen de equivalencia de $\pm 5$~\ugm{} por día con polvo, con 10\,000 réplicas válidas
+de 10\,000. Una segunda variante, que llamamos «DIAPASON fiel», excluyó los días con polvo en los que el PM$_{10}$ fue inferior al fondo del episodio
+(3 muestras de $f$ alta y 12 de $f$ baja, con más exclusiones en Montseny con $f$ baja). Usó 33 muestras de $f$ alta y 24 de $f$ baja y dio
+$\Delta = -1{,}69$ (IC del 90\,\% de $-4{,}27$ a $0{,}96$; IC del 95\,\% de $-4{,}72$ a $1{,}49$), también dentro del margen.
+Esta exclusión es una selección sobre la propia carga neta y retira más muestras del estrato de $f$ baja, por lo que se informa como análisis de sensibilidad y
+no se interpreta como estimador alternativo, como efecto ni como corrección del método.
+Al reproducir con este código la $\Delta$ y el intervalo del 90\,\% congelados del contraste principal se obtuvieron valores idénticos.
+Ninguna de las dos variantes figura en la figura~\ref{fig:forest}.
+
+\subsection{Contrastes de los modelos CAMS}
+
+En siete estaciones, los cuatro modelos CAMS dieron un $\Delta$ negativo (tabla~\ref{tab:cams-contrasts} y figura~\ref{fig:forest}). EMEP cumplió el criterio de equivalencia ($\Delta = -0{,}80$, IC del 90\,\% de $-1{,}99$ a $0{,}35$) y LOTOS-EUROS cumplió el criterio de efecto pequeño ($-1{,}11$, IC del 90\,\% de $-1{,}85$ a $-0{,}46$). Los contrastes de CHIMERE ($-4{,}81$, IC del 90\,\% de $-6{,}91$ a $-2{,}83$) y de SILAM ($-3{,}92$, IC del 90\,\% de $-7{,}12$ a $-0{,}81$) fueron no concluyentes. El protocolo exigía que al menos tres modelos coincidieran en el signo y alcanzaran $|\Delta| \geq 5$~\ugm{} por día con polvo. Las cuatro estimaciones quedaron por debajo de esa magnitud.
+
+\input{tables/T4}
+
+En el análisis de sensibilidad con 27 estaciones, obtuvimos $\Delta = +0{,}01$ para EMEP (equivalencia), $-3{,}59$ para CHIMERE (no concluyente), $-1{,}23$ para SILAM (equivalencia) y $-0{,}75$ para LOTOS-EUROS (efecto pequeño).
+
+\subsection{Sensibilidad a la clasificación de los días con polvo y a la coherencia de los modelos}
+
+CHIMERE cumplió el criterio de efecto relevante con cada uno de los umbrales fijos de polvo de 2, 3 y \SI{5}{\ugm} ($\Delta = -5{,}85$, $-6{,}36$ y $-9{,}29$, respectivamente). EMEP cumplió el criterio de equivalencia en los tres casos, con $\Delta$ entre $+0{,}31$ para el umbral más bajo y $-1{,}12$ para el más alto. SILAM presentó un efecto pequeño con \SI{2}{\ugm} y resultados no concluyentes con 3 y \SI{5}{\ugm}. LOTOS-EUROS presentó un efecto pequeño con 2 y \SI{3}{\ugm} y equivalencia con \SI{5}{\ugm} (tabla~\ref{tab:fixed-thresholds}).
+
+En otro análisis de sensibilidad, retiramos la marca de polvo de aproximadamente el 10\,\% de los días con polvo de cada modelo y estación, y marcamos el mismo número de días que antes carecían de marca. Para SILAM, la estimación puntual alcanzó $\Delta \leq -5$~\ugm{} por día con polvo en 30 de 50 repeticiones (tabla~\ref{tab:perturbation}). Este recuento describe las repeticiones de la perturbación y se presenta sin intervalo de confianza ni categoría de decisión del protocolo.
+
+Examinamos los días en que el polvo modelizado superaba el PM$_{10}$ modelizado en más de \SI{0.01}{\ugm} (tabla~\ref{tab:dust-exclusion}). En SILAM, la exclusión retiró del contraste principal el 14,4\,\% de las observaciones con $f$ alta y el 8,3\,\% de las de $f$ baja. Su $\Delta$ pasó de $-3{,}92$ a $-1{,}18$ (IC del 90\,\% de $-3{,}30$ a $1{,}44$) y la clasificación pasó de no concluyente a equivalencia. En CHIMERE, las exclusiones correspondientes fueron del 3,3 y el 0,8\,\%, y el contraste siguió siendo no concluyente ($\Delta = -4{,}11$, IC del 90\,\% de $-6{,}11$ a $-2{,}21$). LOTOS-EUROS mantuvo un efecto pequeño ($\Delta = -0{,}79$) tras excluir el 3,1 y el 1,3\,\%. EMEP no tuvo observaciones marcadas para exclusión en ninguno de los estratos y conservó su estimación original ($\Delta = -0{,}80$, equivalencia). La tabla~\ref{tab:cams-contrasts} recoge los contrastes tras la exclusión.
+
+En la descomposición algebraica de las estimaciones principales de CAMS, el término de selección explicó la mayor parte de $\Delta$ en CHIMERE y SILAM (figura~\ref{fig:decomposition} y tabla~\ref{tab:decomposition}).
+
+\input{figures/F5}
+
+\subsection{Escenarios regulatorios condicionales (C4)}
+
+El contraste principal con química cumplió el criterio de equivalencia, por lo que prescindimos de la corrección. En el escenario A, el cambio hipotético de la contribución media anual asociado al diferencial de $f$ alta se mantuvo dentro de $\pm 0{,}6$~\ugm{} en cada una de las cinco estaciones. En el escenario B, con ambos cambios se mantuvo el número de días elegibles en los que el PM$_{10}$ ajustado superaba \SI{45}{\ugm}.
+
+El escenario B excluyó 2004--2006 en Víznar, Níjar y Zarra porque, para esos periodos, la carga neta publicada no coincidía con la reconstrucción a partir de PM$_{10}$ y PERC 40. En Níjar solo fueron elegibles 883 días (18,6\,\% del periodo considerado).
+
+\subsection{Viabilidad de la validación externa}
+
+Excluimos Elche de la validación externa con química. El Al estaba por debajo del límite de detección y el filtro de cuarzo afectaba al Si. La alternativa basada en Ti no superó la prueba regional preespecificada de Montseny a Montsec. Con ocho episodios de $f$ alta y siete de $f$ baja, el intervalo del 90\,\% (de $-2{,}903$ a $0{,}657$) rebasó el límite inferior de equivalencia de $-2{,}5$~\ugm{} por día con polvo.

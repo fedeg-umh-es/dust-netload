@@ -1,0 +1,107 @@
+% =====================================================================
+% DUST-NETLOAD -- borrador de manuscrito v0.8 (23-11-2026)
+% Plantilla elsarticle (la del borrador antiguo de Overleaf). La revista
+% no esta elegida; la plantilla se cambia sin coste si hace falta.
+%
+% MARCAS DEL BORRADOR
+%   \refpend{...}   referencia pendiente (rojo). Las de Metodos ya estan
+%                    sustituidas por \citet/\citep con claves de refs.bib.
+%   \chk{...}        punto abierto que hay que comprobar (naranja).
+%   \todo{...}       texto pendiente (azul).
+% =====================================================================
+\documentclass[preprint,12pt,authoryear]{elsarticle}
+
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs,longtable,graphicx,array,pdflscape}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{lineno}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{1em}
+% Enable \linenumbers if required by the target journal.
+
+\newlength{\dusttablewidth}
+\sisetup{per-mode=symbol}
+\newcommand{\ugm}{\si{\micro\gram\per\cubic\metre}}
+\newcommand{\refpend}[1]{\textcolor{red}{[#1]}}
+\newcommand{\chk}[1]{\textcolor{orange}{[CHECK: #1]}}
+\newcommand{\todo}[1]{\textcolor{blue}{[TODO: #1]}}
+
+\myfooter[L]{Reading draft --- 25 November 2026}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Dependence of the moving-percentile African dust subtraction on
+dust-day frequency}
+% Titulo provisional; se revisa con los resultados finales.
+
+\author[umh]{Federico Garc\'{\i}a Crespi\corref{cor1}}
+\ead{fedeg@umh.es}
+\cortext[cor1]{Corresponding author}
+\author[umhphysics]{Marina Alfosea Sim\'{o}n}
+% \chk: nombre oficial en ingles del Departamento de Tecnologia Informatica
+% y Computacion de la UMH.
+\affiliation[umh]{organization={Department of Computer Engineering,
+  Universidad Miguel Hern\'andez},
+  city={Elche}, country={Spain}}
+\affiliation[umhphysics]{organization={Department of Applied Physics,
+  Universidad Miguel Hern\'andez},
+  city={Elche}, country={Spain}}
+
+\begin{abstract}
+The moving-percentile method estimates the daily contribution of African dust
+to PM$_{10}$ by subtracting a background estimated from days without dust.
+When dust days occupy a larger fraction of the background window, fewer
+observations are available to estimate that background. We tested whether the
+mean error of a p50 estimator with a centred 31-day window differed between
+dust days in windows with high ($f \geq 0.4$) and low ($f \leq 0.2$) dust-day
+fractions. We used mineral matter derived from PM$_{10}$ chemical composition at
+Montseny and Montsec as the observational reference. In a separate comparison
+at seven Spanish stations, we used the daily dust concentration from each of
+four Copernicus Atmosphere Monitoring Service (CAMS) reanalysis models as the
+reference for that model.
+
+In the chemistry comparison, the station-adjusted high-minus-low difference in
+mean error was $-0.15$~\ugm{} per dust day (90\% confidence interval $-2.63$ to
+$+2.27$), within the prespecified equivalence margin of $\pm 5$~\ugm{} per dust
+day. All four seven-station CAMS estimates were negative, with different
+magnitudes and decision categories. The CAMS comparison did not meet the
+prespecified criterion for robustness across models. In two conditional
+scenarios that transferred the chemistry-based shifts to five Spanish
+stations, the hypothetical change in annual mean contribution stayed
+within $\pm 0.6$~\ugm{} at each station, and the number of eligible days above
+\SI{45}{\ugm} did not change.
+
+The chemistry evidence supports equivalence of the mean errors between the two
+strata for the evaluated p50 estimator at Montseny and Montsec, over the range
+of dust-day fractions for which errors could be estimated. The conclusion
+concerns the difference in mean error between strata. Absolute bias and the
+performance of the 30-day p40 procedure remain open questions.
+\end{abstract}
+
+\begin{keyword}
+African dust \sep PM$_{10}$ \sep natural contributions \sep regional
+background \sep air-quality regulation
+\end{keyword}
+
+\end{frontmatter}
+
+\input{sections/01_introduction}
+\input{sections/02_methods}
+\input{sections/03_results}
+\input{sections/04_discussion}
+\input{sections/05_conclusions}
+\input{sections/06_declarations}
+\input{sections/07_supplement}
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{../refs}
+
+\end{document}
