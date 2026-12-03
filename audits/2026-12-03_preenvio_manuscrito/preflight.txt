@@ -1,0 +1,42 @@
+# Preflight (fase 0), solo lectura, 2026-12-03
+# comandos: git rev-parse HEAD; git branch -vv; git status -sb; git rev-list --left-right --count origin/main...HEAD; git tag -l; sha256sum ...
+
+HEAD: e0870c5435d3e17373688f29a2009d42d76c4614
+* main   e0870c5 [origin/main: ahead 2] Attribute episode-anchored background to F. Barnaba (personal communication) in Methods EN/ES
+  master 4c9d4c3 [origin/main: behind 7] Revise §3.5: short-window analysis described as not yet computed; restore Cyprus pending items
+
+## main...origin/main [ahead 2]
+ M manuscript/drafts/2026-11-26/source/en/sections/04_discussion.tex
+ M manuscript/drafts/2026-11-26/source/es/sections/04_discussion.tex
+?? PENDIENTE.md
+?? PENDIENTE_2026-11-25.bak.md
+?? PENDIENTE_2026-12-03.bak.md
+?? audits/2026-12-03_preenvio_manuscrito/
+?? notas/PLAN_PREPARAR_ENVIO_2026-12-03.md
+
+origin/main...HEAD (behind ahead): 0	2
+e0870c5 Attribute episode-anchored background to F. Barnaba (personal communication) in Methods EN/ES
+d918e13 Integrate short-window (+-3 days) analysis into manuscript Methods, Results and Table S5 (EN/ES)
+
+## etiquetas
+analysis-modeled-v1.0 95a3a5b
+analysis-real-v1.0 956b7ad
+protocol-v1.0 8901d70
+
+## SHA-256 de evidencia congelada
+128e860c4278562f67c89b2431ccf35fda288860620be0dfcb066c10dd42aec2  results/stage2/results.json
+d8a3d0b1dd5d1cac1dccd685d2700f25e51515e34d234c6b4ce0718587eb573c  results/stage2/samples.csv
+fae908c057fa1186d45b39cb3d0ef7930423af729cae0b6548b4ec65c9645abf  results/stage3/results.json
+d10856c182e766f98b84a01ee989c2c7e9aebe74b8058c6df09e60d1f6576c67  results/short_window/provenance.json
+dd8521ba236eb4db74d1775ba4baa1c8a000bf96dfd0ec24cdadbdb192f6beb7  results/short_window/results.json
+1870f6ff1843dacdcaeab93ff82ccc921d26b72af39e6c16702d88981a8983d8  results/short_window/resumen.md
+e995dd3f97045e77acad080c181030023dbf9a9ec53c1504182ea1b4e2d7f4c2  analysis_real.py
+analysis-real-v1.0:analysis_real.py e995dd3f97045e77acad080c181030023dbf9a9ec53c1504182ea1b4e2d7f4c2
+
+## congelados: cambios respecto a la etiqueta analysis-real-v1.0 (solo ficheros nuevos, ninguno modificado)
+A	results/stage2/results.json
+A	results/stage2/samples.csv
+A	results/stage3/results.json
+A	results/stage3/run.log
+(solo altas 'A': resultados copiados al repositorio despues de la etiqueta; ninguna modificacion ni borrado; analysis_real.py sin cambios)
+short_window y analysis/ intactos desde b854999

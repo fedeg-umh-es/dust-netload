@@ -1,0 +1,41 @@
+# Inventario de huecos (fase 1), solo lectura. Ejecutado desde manuscript/drafts/2026-11-26/source
+# patron: TODO|pendiente|pending|FIXME|XXX|\chk|\todo|\refpend|no computed|TBD
+# Nota: en ES 'pendiente' tambien significa pendiente de una recta (falsos positivos).
+
+en/tables/T1.tex:22:Agia Marina Xyliatou (CY0002R) & Cyprus & PM$_{10}$ 2007--2024 / Al 2009--2024 & MERRA-2 calibration pending & --- & --- & --- & --- & --- & --- \\
+en/sections/02_methods.tex:318:pending.
+en/sections/06_declarations.tex:18:The modelled PM$_{10}$ and dust concentrations for 2018--2024 were obtained from the CAMS European air quality reanalyses through the Atmosphere Data Store \citep{ecmwf2021camsreanalysis}. EBAS station met
+en/sections/06_declarations.tex:19:% Pending confirmation of redistribution conditions and required source attribution for CAMS and EBAS.
+en/main.tex:31:\newcommand{\refpend}[1]{\textcolor{red}{[#1]}}
+en/main.tex:33:\newcommand{\todo}[1]{\textcolor{blue}{[TODO: #1]}}
+es/tables/T3.tex:24:$\Delta$ en \ugm{} por día con polvo. Pendiente de $e$ respecto a $f$ (análisis secundario, con efectos fijos de estación): $-0{,}35$~\ugm{} por unidad de $f$ ($f$ varía entre 0 y 1).
+es/tables/S1.tex:28:Un día se clasifica como día con polvo cuando la concentración modelizada supera estrictamente el umbral indicado. $\Delta$ es la diferencia en el error medio ajustada por estación entre los estratos alto ($f \geq 0{
+es/tables/T1.tex:22:Agia Marina Xyliatou (CY0002R) & Chipre & PM$_{10}$ 2007--2024 / Al 2009--2024 & Calibración de MERRA-2 pendiente & --- & --- & --- & --- & --- & --- \\
+es/tables/T1.tex:25:Un día válido tiene una observación de PM$_{10}$. Si la entrada SIN NAF está vacía, ese día se clasifica como día con polvo. El porcentaje utiliza todos los días válidos de 2001--2016. La última columna recoge 
+es/tables/T1.tex:26:Los recuentos descriptivos se obtuvieron directamente de las series regionales diarias del archivo de Querol (SHA-256 \nolinkurl{45ec917871e1ba046cce141c123d1d325c2474a154ac8afbcc0a0bdf22fe74eb}), sin utilizar una tabla 
+es/sections/04_discussion.tex:18:El resultado con química se aplica al rango observado en el que pudimos estimar el error en las dos estaciones. Queda pendiente comprobar si se puede trasladar a condiciones de polvo más persistente en el 
+es/sections/02_methods.tex:1:\section{Datos y métodos}
+es/sections/02_methods.tex:6:Evaluamos si el error del método del percentil móvil al estimar la carga neta diaria de polvo africano en PM$_{10}$ depende de la fracción $f$ de días con polvo en la ventana con la que calculamos el fondo r
+es/sections/02_methods.tex:19:Utilizamos los reanálisis regionales europeos de calidad del aire de CAMS \citep{ecmwf2021camsreanalysis}, que proporcionan PM$_{10}$ y polvo en superficie con resolución horaria y espacial de \ang{0.1}. Anal
+es/sections/02_methods.tex:23:En CHIMERE, SILAM y LOTOS-EUROS hay días y estaciones en los que el polvo del modelo supera el PM$_{10}$ total, aunque la documentación de CAMS define el polvo como una fracción del PM$_{10}$ \citep{ecmwf202
+es/sections/02_methods.tex:25:\subsection{Método del percentil móvil}
+es/sections/02_methods.tex:40:Como $\mathrm{MM}_d$ incluye material mineral local además de polvo africano, el error definido más abajo contiene una contribución mineral local. Una contribución común a los dos estratos se cancela en $\
+es/sections/02_methods.tex:46:Para cada día con polvo, el error es $e_d = \widehat{L}_d - L^{\mathrm{ref}}_d$, donde $\widehat{L}_d$ es la carga neta estimada por el método y $L^{\mathrm{ref}}_d$ es la carga de referencia ($\mathrm{MM}_d$
+es/sections/02_methods.tex:51:Un sesgo del método independiente de $f$ se cancela en $\Delta$. El contraste es bilateral.
+es/sections/02_methods.tex:74:En las observaciones, obtenemos los intervalos de confianza por bootstrap de conglomerados. Cada conglomerado es un episodio de días consecutivos con polvo, y el remuestreo se hace dentro de cada estación \ci
+es/sections/02_methods.tex:85:Los análisis secundarios no intervienen en la decisión. Incluyen la pendiente del error $e$ en función de $f$ continua (en \ugm{} por unidad de $f$, con efectos fijos de estación), los percentiles 40 y 30, 
+es/sections/02_methods.tex:89:\citet{barnaba2017dustguidelines} motivaron el uso de una ventana más corta para el fondo al mostrar que las condiciones meteorológicas pueden variar a lo largo de 30 días. Añadimos un análisis de sensibil
+es/sections/02_methods.tex:91:Informamos dos variantes. En la variante principal se conservan las cargas netas negativas, sin truncarlas ni redondearlas. En una variante de sensibilidad, que llamamos «DIAPASON fiel», se excluyen los días
+es/sections/02_methods.tex:93:El anclaje del fondo al episodio sigue la comunicación personal de F.~Barnaba (30 de noviembre de 2026). Según esta comunicación, DIAPASON asigna a todos los días de un episodio un único fondo, calculado c
+es/sections/02_methods.tex:98:La validación externa prevista en Agia Marina Xyliatou (Chipre, CY0002R) buscaba evaluar el método en condiciones de polvo más frecuente. El diseño habría utilizado una clasificación de días con polvo de
+es/sections/03_results.tex:21:En un análisis de sensibilidad secundario, todos los días de un episodio de polvo compartieron un mismo
+es/sections/03_results.tex:36:no se interpreta como estimador alternativo, como efecto ni como corrección del método.
+es/sections/01_introduction.tex:6:El método del percentil móvil estima la carga neta diaria de polvo restando un fondo regional del PM$_{10}$ medido en un día identificado como día con polvo \citep{escudero2007netdust}. El fondo es un p
+es/sections/06_declarations.tex:3:\textbf{Federico García Crespi} --- Conceptualización, metodología, software, análisis formal, validación, redacción del borrador original, revisión y edición del texto, administración del proyecto
+es/sections/06_declarations.tex:11:Federico García Crespi cotejó los resultados de la auditoría, las comprobaciones de reproducibilidad y los pies de figura con la evidencia registrada. Corrigió referencias numéricas, descripciones del
+es/sections/06_declarations.tex:17:Las concentraciones modelizadas de PM$_{10}$ y de polvo de 2018--2024 proceden de los reanálisis europeos de calidad del aire de CAMS y se obtuvieron a través de Atmosphere Data Store \citep{ecmwf2021cam
+es/main.tex:32:\newcommand{\refpend}[1]{\textcolor{red}{[#1]}}
+es/main.tex:34:\newcommand{\todo}[1]{\textcolor{blue}{[PENDIENTE: #1]}}
+es/main.tex:61:El método del percentil móvil estima la contribución diaria del polvo africano al PM$_{10}$ restando un fondo calculado con días sin polvo. Cuando los días con polvo ocupan una fracción mayor de la ventana, quedan menos
+es/figures/F4.tex:4:\caption[Diferencia en el error medio entre fracciones altas y bajas de días con polvo]{Diferencia en el error medio de la carga neta entre fracciones altas y bajas de días con polvo. El error es la carga neta estimada
+es/figures/F3.tex:4:\caption[Error del estimador en función de la fracción de días con polvo]{Error del estimador p50 con ventana centrada de 31 días en función de la fracción $f$ de días con polvo en esa ventana, para Montseny y Mon

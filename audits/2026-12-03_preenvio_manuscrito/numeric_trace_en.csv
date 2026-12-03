@@ -1,0 +1,986 @@
+file,line,token,decimals,n_matches,first_source,context
+sections/03_results.tex,6,33,0,19,results/stage2/results.json.primary.n.high,The primary chemistry contrast included 33 dust-day samples with a high
+sections/03_results.tex,7,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,fraction of dust days ($f 0.4$) and 38 with a low fraction
+sections/03_results.tex,7,38,0,17,results/stage2/results.json.primary.n.low,fraction of dust days ($f 0.4$) and 38 with a low fraction
+sections/03_results.tex,8,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],($f 0.2$). Table~ shows the sample and episode
+sections/03_results.tex,14,31,0,5,results/stage2/results.json.secondary.window7.n.low,"For the p50 estimator with a centred 31-day window, the station-adjusted"
+sections/03_results.tex,16,-0.15,2,5,results/stage2/results.json.primary.delta,"$ = -0.15$~ {} per dust day (90\% CI $-2.63$ to $2.27$, 95\% CI"
+sections/03_results.tex,16,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"$ = -0.15$~ {} per dust day (90\% CI $-2.63$ to $2.27$, 95\% CI"
+sections/03_results.tex,16,-2.63,2,9,results/stage2/results.json.primary.ci90[0],"$ = -0.15$~ {} per dust day (90\% CI $-2.63$ to $2.27$, 95\% CI"
+sections/03_results.tex,16,2.27,2,9,results/stage2/results.json.primary.ci90[1],"$ = -0.15$~ {} per dust day (90\% CI $-2.63$ to $2.27$, 95\% CI"
+sections/03_results.tex,16,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),"$ = -0.15$~ {} per dust day (90\% CI $-2.63$ to $2.27$, 95\% CI"
+sections/03_results.tex,17,-3.11,2,3,results/stage2/results.json.primary.ci95[0],$-3.11$ to $2.74$). The 90\% interval lay within the prespecified
+sections/03_results.tex,17,2.74,2,3,results/stage2/results.json.primary.ci95[1],$-3.11$ to $2.74$). The 90\% interval lay within the prespecified
+sections/03_results.tex,17,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),$-3.11$ to $2.74$). The 90\% interval lay within the prespecified
+sections/03_results.tex,18,5,0,23,results/stage2/results.json.warm_season.ci95[1],equivalence margin of $ 5$~ {} per dust day
+sections/03_results.tex,25,+1.81,2,5,results/stage2/results.json.warm_season.delta,"($ = +1.81$, 90\% CI $-0.36$ to $4.09$, 30 high-$f$ and 26 low-$f$"
+sections/03_results.tex,25,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"($ = +1.81$, 90\% CI $-0.36$ to $4.09$, 30 high-$f$ and 26 low-$f$"
+sections/03_results.tex,25,-0.36,2,8,results/stage2/results.json.warm_season.ci90[0],"($ = +1.81$, 90\% CI $-0.36$ to $4.09$, 30 high-$f$ and 26 low-$f$"
+sections/03_results.tex,25,4.09,2,3,results/stage2/results.json.warm_season.ci90[1],"($ = +1.81$, 90\% CI $-0.36$ to $4.09$, 30 high-$f$ and 26 low-$f$"
+sections/03_results.tex,25,30,0,11,results/stage2/results.json.warm_season.n.high,"($ = +1.81$, 90\% CI $-0.36$ to $4.09$, 30 high-$f$ and 26 low-$f$"
+sections/03_results.tex,25,26,0,14,results/stage2/results.json.warm_season.n.low,"($ = +1.81$, 90\% CI $-0.36$ to $4.09$, 30 high-$f$ and 26 low-$f$"
+sections/03_results.tex,26,+1.71,2,3,results/stage2/results.json.month_adjusted.delta,"samples). With adjustment for month, $ $ was $+1.71$ (90\% CI $-0.65$"
+sections/03_results.tex,26,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"samples). With adjustment for month, $ $ was $+1.71$ (90\% CI $-0.65$"
+sections/03_results.tex,26,-0.65,2,4,results/stage2/results.json.month_adjusted.ci90[0],"samples). With adjustment for month, $ $ was $+1.71$ (90\% CI $-0.65$"
+sections/03_results.tex,27,4.84,2,2,results/stage2/results.json.month_adjusted.ci90[1],"to $4.84$), with 9,999 valid bootstrap replicates out of 10,000. The"
+sections/03_results.tex,27,"9,999",0,2,results/stage2/results.json.month_adjusted.valid_boot,"to $4.84$), with 9,999 valid bootstrap replicates out of 10,000. The"
+sections/03_results.tex,27,"10,000",0,119,results/stage2/results.json.primary.valid_boot,"to $4.84$), with 9,999 valid bootstrap replicates out of 10,000. The"
+sections/03_results.tex,32,0.613,3,2,samples.csv:max f in primary-contrast samples MSY,The largest $f$ among samples entering the primary contrast was 0.613 at
+sections/03_results.tex,33,0.621,3,1,samples.csv:max f in primary-contrast samples MSC,"Montseny and 0.621 at Montsec. At Montsec, $f$ reached 0.893 in a sample"
+sections/03_results.tex,33,0.893,3,2,samples.csv:max f any sample MSC,"Montseny and 0.621 at Montsec. At Montsec, $f$ reached 0.893 in a sample"
+sections/03_results.tex,34,7,0,18,results/short_window/results.json.strata_counts[1].episodes,for which the background could not be estimated. With a 7-day window
+sections/03_results.tex,35,13,0,10,results/stage2/results.json.secondary.window7.n.high,"centred on each dust day, only 13 high-$f$ and 31 low-$f$ samples had an"
+sections/03_results.tex,35,31,0,5,results/stage2/results.json.secondary.window7.n.low,"centred on each dust day, only 13 high-$f$ and 31 low-$f$ samples had an"
+sections/03_results.tex,36,+4.35,2,2,results/stage2/results.json.secondary.window7.delta,"available error. That contrast was inconclusive ($ = +4.35$, 90\% CI"
+sections/03_results.tex,36,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"available error. That contrast was inconclusive ($ = +4.35$, 90\% CI"
+sections/03_results.tex,37,0.67,2,3,results/stage2/results.json.secondary.window7.ci90[0],$0.67$ to $8.22$).
+sections/03_results.tex,37,8.22,2,2,results/stage2/results.json.secondary.window7.ci90[1],$0.67$ to $8.22$).
+sections/03_results.tex,42,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,"background, the median of the valid non-dust PM$_{10}$ observations in the"
+sections/03_results.tex,44,75,0,3,results/ti_viability/results.json.backgrounds.MSY.Ti.months[0].valid_samples,"(Section~ ). Of the 75 dust-day samples in the two strata, 72 had a"
+sections/03_results.tex,44,72,0,7,results/stage2/results.json.secondary.alt_reference.delta (x100),"(Section~ ). Of the 75 dust-day samples in the two strata, 72 had a"
+sections/03_results.tex,48,31,0,5,results/stage2/results.json.secondary.window7.n.low,samples excluded from the primary contrast because the 31-day window did not
+sections/03_results.tex,51,36,0,9,results/stage2/results.json.secondary.montseny_only.delta (x100),"The primary variant, which keeps negative net loads, used 36 high-$f$ and 36 low-$f$ samples. The station-adjusted difference was"
+sections/03_results.tex,51,36,0,9,results/stage2/results.json.secondary.montseny_only.delta (x100),"The primary variant, which keeps negative net loads, used 36 high-$f$ and 36 low-$f$ samples. The station-adjusted difference was"
+sections/03_results.tex,52,+0.60,2,1,results/short_window/results.json.variants.principal.delta,"$ = +0.60$~ {} per dust day (90\% CI $-1.85$ to $3.12$, 95\% CI"
+sections/03_results.tex,52,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"$ = +0.60$~ {} per dust day (90\% CI $-1.85$ to $3.12$, 95\% CI"
+sections/03_results.tex,52,-1.85,2,5,results/stage3/results.json.models.chimere.month_adjusted.delta,"$ = +0.60$~ {} per dust day (90\% CI $-1.85$ to $3.12$, 95\% CI"
+sections/03_results.tex,52,3.12,2,4,results/stage3/results.json.models.emep.window7.ci95[0],"$ = +0.60$~ {} per dust day (90\% CI $-1.85$ to $3.12$, 95\% CI"
+sections/03_results.tex,52,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),"$ = +0.60$~ {} per dust day (90\% CI $-1.85$ to $3.12$, 95\% CI"
+sections/03_results.tex,53,-2.30,2,4,results/stage3/results.json.sensitivity_27.models.emep.warm_season.ci90[0],"$-2.30$ to $3.67$), within the equivalence margin of $ 5$~ {} per dust day, with 10,000 valid bootstrap replicates"
+sections/03_results.tex,53,3.67,2,4,results/stage3/results.json.models.chimere.month_adjusted.ci90[0],"$-2.30$ to $3.67$), within the equivalence margin of $ 5$~ {} per dust day, with 10,000 valid bootstrap replicates"
+sections/03_results.tex,53,5,0,23,results/stage2/results.json.warm_season.ci95[1],"$-2.30$ to $3.67$), within the equivalence margin of $ 5$~ {} per dust day, with 10,000 valid bootstrap replicates"
+sections/03_results.tex,53,"10,000",0,119,results/stage2/results.json.primary.valid_boot,"$-2.30$ to $3.67$), within the equivalence margin of $ 5$~ {} per dust day, with 10,000 valid bootstrap replicates"
+sections/03_results.tex,54,"10,000",0,119,results/stage2/results.json.primary.valid_boot,"out of 10,000. A second variant, which we call ``DIAPASON-faithful'', excluded the dust days on which PM$_{10}$ was below the episode"
+sections/03_results.tex,54,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,"out of 10,000. A second variant, which we call ``DIAPASON-faithful'', excluded the dust days on which PM$_{10}$ was below the episode"
+sections/03_results.tex,55,3,0,39,results/stage2/results.json.primary.ci95[1],"background (3 high-$f$ and 12 low-$f$ samples, and more of them at Montseny with low $f$). It used 33 high-$f$ and 24 low-$f$ samples and gave"
+sections/03_results.tex,55,12,0,9,results/stage3/results.json.sensitivities.decomposition.lotos.high.t_perc (x100),"background (3 high-$f$ and 12 low-$f$ samples, and more of them at Montseny with low $f$). It used 33 high-$f$ and 24 low-$f$ samples and gave"
+sections/03_results.tex,55,33,0,19,results/stage2/results.json.primary.n.high,"background (3 high-$f$ and 12 low-$f$ samples, and more of them at Montseny with low $f$). It used 33 high-$f$ and 24 low-$f$ samples and gave"
+sections/03_results.tex,55,24,0,7,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.silam.ci95[1] (x100),"background (3 high-$f$ and 12 low-$f$ samples, and more of them at Montseny with low $f$). It used 33 high-$f$ and 24 low-$f$ samples and gave"
+sections/03_results.tex,56,-1.69,2,9,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[0],"$ = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin."
+sections/03_results.tex,56,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"$ = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin."
+sections/03_results.tex,56,-4.27,2,1,results/short_window/results.json.variants.diapason_fiel.ci90[0],"$ = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin."
+sections/03_results.tex,56,0.96,2,14,results/short_window/results.json.variants.diapason_fiel.ci90[1],"$ = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin."
+sections/03_results.tex,56,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),"$ = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin."
+sections/03_results.tex,56,-4.72,2,1,results/short_window/results.json.variants.diapason_fiel.ci95[0],"$ = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin."
+sections/03_results.tex,56,1.49,2,6,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[4],"$ = -1.69$ (90\% CI $-4.27$ to $0.96$, 95\% CI $-4.72$ to $1.49$), also within the margin."
+sections/03_results.tex,59,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),Reproducing the frozen $ $ and 90\% interval of the primary contrast with this code gave identical values.
+sections/03_results.tex,66,-0.80,2,11,results/stage3/results.json.models.emep.primary.delta,"equivalence criterion ($ = -0.80$, 90\% CI $-1.99$ to $0.35$), and"
+sections/03_results.tex,66,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"equivalence criterion ($ = -0.80$, 90\% CI $-1.99$ to $0.35$), and"
+sections/03_results.tex,66,-1.99,2,9,results/stage3/results.json.models.emep.primary.ci90[0],"equivalence criterion ($ = -0.80$, 90\% CI $-1.99$ to $0.35$), and"
+sections/03_results.tex,66,0.35,2,9,results/stage2/results.json.secondary.slope_e_vs_f,"equivalence criterion ($ = -0.80$, 90\% CI $-1.99$ to $0.35$), and"
+sections/03_results.tex,67,-1.11,2,13,results/stage3/results.json.models.emep.month_adjusted.ci95[1],"LOTOS-EUROS met the small-effect criterion ($-1.11$, 90\% CI $-1.85$ to"
+sections/03_results.tex,67,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"LOTOS-EUROS met the small-effect criterion ($-1.11$, 90\% CI $-1.85$ to"
+sections/03_results.tex,67,-1.85,2,5,results/stage3/results.json.models.chimere.month_adjusted.delta,"LOTOS-EUROS met the small-effect criterion ($-1.11$, 90\% CI $-1.85$ to"
+sections/03_results.tex,68,-0.46,2,7,results/stage3/results.json.models.lotos.primary.ci90[1],"$-0.46$). The contrasts for CHIMERE ($-4.81$, 90\% CI $-6.91$ to $-2.83$)"
+sections/03_results.tex,68,-4.81,2,8,results/stage3/results.json.models.chimere.primary.delta,"$-0.46$). The contrasts for CHIMERE ($-4.81$, 90\% CI $-6.91$ to $-2.83$)"
+sections/03_results.tex,68,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"$-0.46$). The contrasts for CHIMERE ($-4.81$, 90\% CI $-6.91$ to $-2.83$)"
+sections/03_results.tex,68,-6.91,2,2,results/stage3/results.json.models.chimere.primary.ci90[0],"$-0.46$). The contrasts for CHIMERE ($-4.81$, 90\% CI $-6.91$ to $-2.83$)"
+sections/03_results.tex,68,-2.83,2,2,results/stage3/results.json.models.chimere.primary.ci90[1],"$-0.46$). The contrasts for CHIMERE ($-4.81$, 90\% CI $-6.91$ to $-2.83$)"
+sections/03_results.tex,69,-3.92,2,8,results/stage3/results.json.models.silam.primary.delta,"and SILAM ($-3.92$, 90\% CI $-7.12$ to $-0.81$) were inconclusive. The"
+sections/03_results.tex,69,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"and SILAM ($-3.92$, 90\% CI $-7.12$ to $-0.81$) were inconclusive. The"
+sections/03_results.tex,69,-7.12,2,2,results/stage3/results.json.models.silam.primary.ci90[0],"and SILAM ($-3.92$, 90\% CI $-7.12$ to $-0.81$) were inconclusive. The"
+sections/03_results.tex,69,-0.81,2,8,results/stage3/results.json.models.silam.primary.ci90[1],"and SILAM ($-3.92$, 90\% CI $-7.12$ to $-0.81$) were inconclusive. The"
+sections/03_results.tex,71,5,0,23,results/stage2/results.json.warm_season.ci95[1],$| | 5$~ {} per dust day. All four estimates fell below that
+sections/03_results.tex,76,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,"At 27 stations, the sensitivity analysis gave $ = +0.01$ for EMEP"
+sections/03_results.tex,76,+0.01,2,5,results/stage3/results.json.sensitivity_27.models.emep.primary.delta,"At 27 stations, the sensitivity analysis gave $ = +0.01$ for EMEP"
+sections/03_results.tex,77,-3.59,2,3,results/stage3/results.json.sensitivity_27.models.chimere.primary.delta,"(equivalence), $-3.59$ for CHIMERE (inconclusive), $-1.23$ for SILAM"
+sections/03_results.tex,77,-1.23,2,8,results/stage3/results.json.models.silam.q30.ci90[1],"(equivalence), $-3.59$ for CHIMERE (inconclusive), $-1.23$ for SILAM"
+sections/03_results.tex,78,-0.75,2,3,results/stage3/results.json.sensitivity_27.models.lotos.primary.delta,(equivalence) and $-0.75$ for LOTOS-EUROS (small effect).
+sections/03_results.tex,83,2,0,80,results/stage2/results.json.primary.ci90[1],"threshold of 2, 3 and {5}{ } ($ = -5.85$, $-6.36$ and"
+sections/03_results.tex,83,3,0,39,results/stage2/results.json.primary.ci95[1],"threshold of 2, 3 and {5}{ } ($ = -5.85$, $-6.36$ and"
+sections/03_results.tex,83,5,0,23,results/stage2/results.json.warm_season.ci95[1],"threshold of 2, 3 and {5}{ } ($ = -5.85$, $-6.36$ and"
+sections/03_results.tex,83,-5.85,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.chimere.delta,"threshold of 2, 3 and {5}{ } ($ = -5.85$, $-6.36$ and"
+sections/03_results.tex,83,-6.36,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.chimere.delta,"threshold of 2, 3 and {5}{ } ($ = -5.85$, $-6.36$ and"
+sections/03_results.tex,84,-9.29,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.delta,"$-9.29$, respectively). EMEP met the equivalence criterion throughout,"
+sections/03_results.tex,85,+0.31,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.delta,with $ $ ranging from $+0.31$ at the lowest threshold to $-1.12$ at
+sections/03_results.tex,85,-1.12,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.emep.delta,with $ $ ranging from $+0.31$ at the lowest threshold to $-1.12$ at
+sections/03_results.tex,86,2,0,80,results/stage2/results.json.primary.ci90[1],the highest. SILAM showed a small effect at {2}{ } and was
+sections/03_results.tex,87,3,0,39,results/stage2/results.json.primary.ci95[1],inconclusive at 3 and {5}{ }. LOTOS-EUROS showed a small effect at
+sections/03_results.tex,87,5,0,23,results/stage2/results.json.warm_season.ci95[1],inconclusive at 3 and {5}{ }. LOTOS-EUROS showed a small effect at
+sections/03_results.tex,88,2,0,80,results/stage2/results.json.primary.ci90[1],2 and {3}{ } and equivalence at {5}{ }
+sections/03_results.tex,88,3,0,39,results/stage2/results.json.primary.ci95[1],2 and {3}{ } and equivalence at {5}{ }
+sections/03_results.tex,88,5,0,23,results/stage2/results.json.warm_season.ci95[1],2 and {3}{ } and equivalence at {5}{ }
+sections/03_results.tex,91,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,"In a separate sensitivity analysis, we unmarked approximately 10\% of"
+sections/03_results.tex,94,-5,0,86,results/stage3/results.json.models.chimere.primary.delta,$ -5$~ {} per dust day in 30 of 50 runs
+sections/03_results.tex,94,30,0,11,results/stage2/results.json.warm_season.n.high,$ -5$~ {} per dust day in 30 of 50 runs
+sections/03_results.tex,94,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),$ -5$~ {} per dust day in 30 of 50 runs
+sections/03_results.tex,99,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,We examined days on which modelled dust exceeded modelled PM$_{10}$ by
+sections/03_results.tex,100,0.01,2,5,results/stage3/results.json.sensitivity_27.models.emep.primary.delta,"more than {0.01}{ } (Table~ ). For SILAM, this"
+sections/03_results.tex,101,14.4,1,1,results/tables/S3_dust_exceeds_pm10.csv[4].percent_of_n_primary_excluded,exclusion removed 14.4\% of the high-$f$ observations and 8.3\% of the
+sections/03_results.tex,101,8.3,1,2,results/ti_viability/results.json.backgrounds.MSC.Fe.months[8].median (x100),exclusion removed 14.4\% of the high-$f$ observations and 8.3\% of the
+sections/03_results.tex,103,-3.92,2,8,results/stage3/results.json.models.silam.primary.delta,"$-3.92$ to $-1.18$ (90\% CI $-3.30$ to $1.44$), and its classification"
+sections/03_results.tex,103,-1.18,2,2,results/stage3/results.json.models.silam.excl_dust_gt_pm10.delta,"$-3.92$ to $-1.18$ (90\% CI $-3.30$ to $1.44$), and its classification"
+sections/03_results.tex,103,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"$-3.92$ to $-1.18$ (90\% CI $-3.30$ to $1.44$), and its classification"
+sections/03_results.tex,103,-3.30,2,4,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci90[0],"$-3.92$ to $-1.18$ (90\% CI $-3.30$ to $1.44$), and its classification"
+sections/03_results.tex,103,1.44,2,5,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci90[1],"$-3.92$ to $-1.18$ (90\% CI $-3.30$ to $1.44$), and its classification"
+sections/03_results.tex,105,3.3,1,2,results/ti_viability/results.json.transfers.MSC_to_MSY.Ti_Fe_sensitivity.coefficients.intercept,"exclusions were 3.3\% and 0.8\%, and the contrast remained inconclusive"
+sections/03_results.tex,105,0.8,1,22,results/stage3/results.json.models.chimere.month_adjusted.ci95[1],"exclusions were 3.3\% and 0.8\%, and the contrast remained inconclusive"
+sections/03_results.tex,106,-4.11,2,3,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.delta,"($ = -4.11$, 90\% CI $-6.11$ to $-2.21$). LOTOS-EUROS retained a"
+sections/03_results.tex,106,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"($ = -4.11$, 90\% CI $-6.11$ to $-2.21$). LOTOS-EUROS retained a"
+sections/03_results.tex,106,-6.11,2,2,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.ci90[0],"($ = -4.11$, 90\% CI $-6.11$ to $-2.21$). LOTOS-EUROS retained a"
+sections/03_results.tex,106,-2.21,2,13,results/stage2/results.json.secondary.q40.ci95[1],"($ = -4.11$, 90\% CI $-6.11$ to $-2.21$). LOTOS-EUROS retained a"
+sections/03_results.tex,107,-0.79,2,12,results/stage2/results.json.warm_season.ci95[0],small effect ($ = -0.79$) after exclusions of 3.1\% and 1.3\%. EMEP
+sections/03_results.tex,107,3.1,1,4,results/short_window/results.json.variants.principal.ci90[1],small effect ($ = -0.79$) after exclusions of 3.1\% and 1.3\%. EMEP
+sections/03_results.tex,107,1.3,1,5,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.ci95[1],small effect ($ = -0.79$) after exclusions of 3.1\% and 1.3\%. EMEP
+sections/03_results.tex,109,-0.80,2,11,results/stage3/results.json.models.emep.primary.delta,"estimate ($ = -0.80$, equivalence). The contrasts after exclusion"
+sections/03_results.tex,123,0.6,1,24,results/stage3/results.json.models.emep.primary.ci95[1],"within $ 0.6$~ {} at each of the five stations. In scenario B,"
+sections/03_results.tex,125,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,PM$_{10}$ exceeded {45}{ }.
+sections/03_results.tex,125,45,0,3,results/stage3/results.json.sensitivities.decomposition.silam.low.t_perc (x100),PM$_{10}$ exceeded {45}{ }.
+sections/03_results.tex,129,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,"from PM$_{10}$ and PERC 40 for those periods. At N\'{ }jar, only 883 days"
+sections/03_results.tex,129,40,0,8,results/stage3/results.json.sensitivities.decomposition.chimere.low.t_perc (x100),"from PM$_{10}$ and PERC 40 for those periods. At N\'{ }jar, only 883 days"
+sections/03_results.tex,129,883,0,1,results/c4/escenarios_enmienda_fila69/scenarios.json.Níjar.B.eligible,"from PM$_{10}$ and PERC 40 for those periods. At N\'{ }jar, only 883 days"
+sections/03_results.tex,130,18.6,1,1,results/c4/escenarios_enmienda_fila69/scenarios.json.Níjar.B.coverage (x100),were eligible (18.6\% of the target period).
+sections/03_results.tex,137,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),"Montsec. With eight high-$f$ and seven low-$f$ episodes, the 90\% interval"
+sections/03_results.tex,138,-2.903,3,1,results/ti_viability/results.json.transfers.MSY_to_MSC.Ti.ci90.D_r[0],($-2.903$ to $0.657$) extended below the lower equivalence limit of
+sections/03_results.tex,138,0.657,3,1,results/ti_viability/results.json.transfers.MSY_to_MSC.Ti.ci90.D_r[1],($-2.903$ to $0.657$) extended below the lower equivalence limit of
+sections/03_results.tex,139,-2.5,1,2,results/stage3/results.json.models.chimere.primary.ci95[1],$-2.5$~ {} per dust day.
+sections/05_conclusions.tex,4,31,0,5,results/stage2/results.json.secondary.window7.n.low,"For the p50 estimator with a centred 31-day window, the difference in"
+sections/05_conclusions.tex,13,30,0,11,results/stage2/results.json.warm_season.n.high,performance of the Iberian p40 procedure with its 30-day window remain
+tables/S1.tex,6,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),{Threshold ( {})} & {Model} & {n (high low)} & { { }} & {90\% CI} & {95\% CI} & {Valid replicates} & {Category} \\
+tables/S1.tex,6,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),{Threshold ( {})} & {Model} & {n (high low)} & { { }} & {90\% CI} & {95\% CI} & {Valid replicates} & {Category} \\
+tables/S1.tex,10,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),{Threshold ( {})} & {Model} & {n (high low)} & { { }} & {90\% CI} & {95\% CI} & {Valid replicates} & {Category} \\
+tables/S1.tex,10,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),{Threshold ( {})} & {Model} & {n (high low)} & { { }} & {90\% CI} & {95\% CI} & {Valid replicates} & {Category} \\
+tables/S1.tex,15,2.0,1,21,results/stage3/results.json.sensitivities.decomposition.emep.low.t_sel,"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,1850,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.n.high,"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,737,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.n.low,"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,+0.31,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.delta,"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,0.84,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.ci90[0],"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,1.43,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.ci90[1],"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,1.06,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.ci95[0],"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,1.62,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.emep.ci95[1],"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,15,10000,0,119,results/stage2/results.json.primary.valid_boot,"2.0 & EMEP & 1850/737 & +0.31 & [ {-}0.84, 1.43] & [ {-}1.06, 1.62] & 10000 & equivalence \\"
+tables/S1.tex,16,2.0,1,21,results/stage3/results.json.sensitivities.decomposition.emep.low.t_sel,"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,1091,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.chimere.n.high,"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,692,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.chimere.n.low,"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,5.85,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.chimere.delta,"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,8.27,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.chimere.ci90[0],"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,3.54,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.chimere.ci90[1],"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,8.75,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.chimere.ci95[0],"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,3.09,2,9,results/stage2/results.json.secondary.q40.ci90[0],"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,16,10000,0,119,results/stage2/results.json.primary.valid_boot,"2.0 & CHIMERE & 1091/692 & {-}5.85 & [ {-}8.27, {-}3.54] & [ {-}8.75, {-}3.09] & 10000 & relevant effect \\"
+tables/S1.tex,17,2.0,1,21,results/stage3/results.json.sensitivities.decomposition.emep.low.t_sel,"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,2587,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.n.high,"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,551,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.n.low,"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,2.86,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.delta,"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,4.96,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.ci90[0],"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,0.68,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.ci90[1],"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,5.28,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.ci95[0],"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,0.24,2,5,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.ci95[1],"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,17,10000,0,119,results/stage2/results.json.primary.valid_boot,"2.0 & SILAM & 2587/551 & {-}2.86 & [ {-}4.96, {-}0.68] & [ {-}5.28, {-}0.24] & 10000 & small effect \\"
+tables/S1.tex,18,2.0,1,21,results/stage3/results.json.sensitivities.decomposition.emep.low.t_sel,"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,3504,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.lotos.n.high,"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,347,0,17,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.lotos.n.low,"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,0.82,2,7,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.lotos.delta,"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,1.51,2,7,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.lotos.ci90[0],"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,0.20,2,5,results/stage3/results.json.models.emep.warm_season.ci90[1],"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,1.65,2,9,results/stage3/results.json.models.lotos.warm_season.ci95[0],"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,0.09,2,6,results/stage3/results.json.models.lotos.window7.ci90[1],"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,18,10000,0,119,results/stage2/results.json.primary.valid_boot,"2.0 & LOTOS-EUROS & 3504/347 & {-}0.82 & [ {-}1.51, {-}0.20] & [ {-}1.65, {-}0.09] & 10000 & small effect \\"
+tables/S1.tex,19,3.0,1,19,results/stage2/results.json.secondary.montseny_only.ci90[1],"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,1340,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.n.high,"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,874,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.n.low,"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,0.11,2,8,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.delta,"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,1.29,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.ci90[0],"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,1.02,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.ci90[1],"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,1.50,2,6,results/stage3/results.json.models.emep.month_adjusted.ci90[0],"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,1.26,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.ci95[1],"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,19,10000,0,119,results/stage2/results.json.primary.valid_boot,"3.0 & EMEP & 1340/874 & {-}0.11 & [ {-}1.29, 1.02] & [ {-}1.50, 1.26] & 10000 & equivalence \\"
+tables/S1.tex,20,3.0,1,19,results/stage2/results.json.secondary.montseny_only.ci90[1],"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,762,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.chimere.n.high,"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,614,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.chimere.n.low,"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,6.36,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.chimere.delta,"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,9.72,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.chimere.ci90[0],"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,3.30,2,4,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci90[0],"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,10.47,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.chimere.ci95[0],"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,2.71,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.chimere.ci95[1],"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,20,10000,0,119,results/stage2/results.json.primary.valid_boot,"3.0 & CHIMERE & 762/614 & {-}6.36 & [ {-}9.72, {-}3.30] & [ {-}10.47, {-}2.71] & 10000 & relevant effect \\"
+tables/S1.tex,21,3.0,1,19,results/stage2/results.json.secondary.montseny_only.ci90[1],"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,2185,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.silam.n.high,"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,675,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.silam.n.low,"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,3.26,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.silam.delta,"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,5.96,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.silam.ci90[0],"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,0.66,2,9,results/stage3/results.json.models.lotos.q30.ci90[1],"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,6.47,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.silam.ci95[0],"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,0.11,2,8,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.delta,"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,21,10000,0,119,results/stage2/results.json.primary.valid_boot,"3.0 & SILAM & 2185/675 & {-}3.26 & [ {-}5.96, {-}0.66] & [ {-}6.47, {-}0.11] & 10000 & inconclusive \\"
+tables/S1.tex,22,3.0,1,19,results/stage2/results.json.secondary.montseny_only.ci90[1],"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,2479,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.lotos.n.high,"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,599,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.lotos.n.low,"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,1.09,2,4,results/stage3/results.json.models.chimere.warm_season.ci90[1],"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,1.78,2,5,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.lotos.ci90[0],"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,0.44,2,4,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.lotos.ci90[1],"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,1.90,2,5,results/stage3/results.json.models.silam.month_adjusted.delta,"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,0.32,2,4,results/stage3/results.json.models.silam.q40.ci95[1],"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,22,10000,0,119,results/stage2/results.json.primary.valid_boot,"3.0 & LOTOS-EUROS & 2479/599 & {-}1.09 & [ {-}1.78, {-}0.44] & [ {-}1.90, {-}0.32] & 10000 & small effect \\"
+tables/S1.tex,23,5.0,1,11,results/ti_viability/results.json.backgrounds.MSY.Ti.months[4].month,"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,1007,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.emep.n.high,"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,917,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.emep.n.low,"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,1.12,2,3,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.emep.delta,"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,2.72,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.emep.ci90[0],"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,0.29,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.emep.ci90[1],"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,3.04,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.emep.ci95[0],"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,0.57,2,6,results/stage3/results.json.models.emep.q40.ci95[1],"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,23,10000,0,119,results/stage2/results.json.primary.valid_boot,"5.0 & EMEP & 1007/917 & {-}1.12 & [ {-}2.72, 0.29] & [ {-}3.04, 0.57] & 10000 & equivalence \\"
+tables/S1.tex,24,5.0,1,11,results/ti_viability/results.json.backgrounds.MSY.Ti.months[4].month,"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,433,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.n.high,"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,585,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.n.low,"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,9.29,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.delta,"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,14.21,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.ci90[0],"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,4.68,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.ci90[1],"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,15.22,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.ci95[0],"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,3.97,2,4,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.chimere.ci95[1],"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,24,10000,0,119,results/stage2/results.json.primary.valid_boot,"5.0 & CHIMERE & 433/585 & {-}9.29 & [ {-}14.21, {-}4.68] & [ {-}15.22, {-}3.97] & 10000 & relevant effect \\"
+tables/S1.tex,25,5.0,1,11,results/ti_viability/results.json.backgrounds.MSY.Ti.months[4].month,"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,1428,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.silam.n.high,"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,854,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.silam.n.low,"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,3.90,2,5,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.silam.delta,"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,7.40,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.silam.ci90[0],"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,0.46,2,7,results/stage3/results.json.models.lotos.primary.ci90[1],"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,8.14,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.silam.ci95[0],"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,0.24,2,5,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.silam.ci95[1],"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,25,10000,0,119,results/stage2/results.json.primary.valid_boot,"5.0 & SILAM & 1428/854 & {-}3.90 & [ {-}7.40, {-}0.46] & [ {-}8.14, 0.24] & 10000 & inconclusive \\"
+tables/S1.tex,26,5.0,1,11,results/ti_viability/results.json.backgrounds.MSY.Ti.months[4].month,"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,1433,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.n.high,"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,850,0,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.n.low,"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,0.63,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.delta,"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,1.60,2,6,results/stage2/results.json.secondary.alt_reference.ci90[0],"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,0.41,2,2,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci90[1],"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,1.76,2,4,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci95[0],"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,0.64,2,4,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci95[1],"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,26,10000,0,119,results/stage2/results.json.primary.valid_boot,"5.0 & LOTOS-EUROS & 1433/850 & {-}0.63 & [ {-}1.60, 0.41] & [ {-}1.76, 0.64] & 10000 & equivalence \\"
+tables/S1.tex,28,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,A day is classified as a dust day when the modelled dust concentration strictly exceeds the stated threshold. { } is the station-adjusted difference i
+tables/S1.tex,28,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],A day is classified as a dust day when the modelled dust concentration strictly exceeds the stated threshold. { } is the station-adjusted difference i
+tables/S1.tex,28,31,0,5,results/stage2/results.json.secondary.window7.n.low,A day is classified as a dust day when the modelled dust concentration strictly exceeds the stated threshold. { } is the station-adjusted difference i
+tables/S1.tex,28,84,0,2,results/stage3/results.json.provenance.n_blocks,A day is classified as a dust day when the modelled dust concentration strictly exceeds the stated threshold. { } is the station-adjusted difference i
+tables/S2.tex,6,+5,0,23,results/stage2/results.json.warm_season.ci95[1],{Model} & {Runs} & {Finite estimates} & {Original { }} & {Min. { }} & {Median { }} & {Max. { }} & { { } { } +5} & { { } { } {-}5} \\
+tables/S2.tex,6,5,0,23,results/stage2/results.json.warm_season.ci95[1],{Model} & {Runs} & {Finite estimates} & {Original { }} & {Min. { }} & {Median { }} & {Max. { }} & { { } { } +5} & { { } { } {-}5} \\
+tables/S2.tex,10,+5,0,23,results/stage2/results.json.warm_season.ci95[1],{Model} & {Runs} & {Finite estimates} & {Original { }} & {Min. { }} & {Median { }} & {Max. { }} & { { } { } +5} & { { } { } {-}5} \\
+tables/S2.tex,10,5,0,23,results/stage2/results.json.warm_season.ci95[1],{Model} & {Runs} & {Finite estimates} & {Original { }} & {Min. { }} & {Median { }} & {Max. { }} & { { } { } +5} & { { } { } {-}5} \\
+tables/S2.tex,15,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,15,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,15,0.80,2,11,results/stage3/results.json.models.emep.primary.delta,EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,15,2.21,2,13,results/stage2/results.json.secondary.q40.ci95[1],EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,15,1.61,2,4,results/stage3/results.json.sensitivities.oracle_10pct.emep.delta_median,EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,15,1.17,2,3,results/stage3/results.json.sensitivities.oracle_10pct.emep.delta_max,EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,15,0,0,789,results/stage2/results.json.primary.delta,EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,15,0,0,789,results/stage2/results.json.primary.delta,EMEP & 50 & 50 & {-}0.80 & {-}2.21 & {-}1.61 & {-}1.17 & 0 & 0 \\
+tables/S2.tex,16,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,16,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,16,4.81,2,8,results/stage3/results.json.models.chimere.primary.delta,CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,16,4.63,2,3,results/stage3/results.json.sensitivities.oracle_10pct.chimere.delta_min,CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,16,3.86,2,4,results/stage3/results.json.sensitivities.oracle_10pct.chimere.delta_median,CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,16,3.41,2,3,results/stage3/results.json.sensitivities.oracle_10pct.chimere.delta_max,CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,16,0,0,789,results/stage2/results.json.primary.delta,CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,16,0,0,789,results/stage2/results.json.primary.delta,CHIMERE & 50 & 50 & {-}4.81 & {-}4.63 & {-}3.86 & {-}3.41 & 0 & 0 \\
+tables/S2.tex,17,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,17,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,17,3.92,2,8,results/stage3/results.json.models.silam.primary.delta,SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,17,6.00,2,10,results/stage3/results.json.sensitivities.oracle_10pct.silam.delta_min,SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,17,5.09,2,5,results/stage3/results.json.models.silam.month_adjusted.ci90[0],SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,17,4.49,2,3,results/stage3/results.json.sensitivities.oracle_10pct.silam.delta_max,SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,17,0,0,789,results/stage2/results.json.primary.delta,SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,17,30,0,11,results/stage2/results.json.warm_season.n.high,SILAM & 50 & 50 & {-}3.92 & {-}6.00 & {-}5.09 & {-}4.49 & 0 & 30 \\
+tables/S2.tex,18,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,18,50,0,23,results/stage3/results.json.models.silam.warm_season.ci95[1] (x100),LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,18,1.11,2,13,results/stage3/results.json.models.emep.month_adjusted.ci95[1],LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,18,2.05,2,4,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[6],LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,18,1.58,2,4,results/stage3/results.json.sensitivities.oracle_10pct.lotos.delta_median,LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,18,1.28,2,3,results/stage3/results.json.sensitivities.oracle_10pct.lotos.delta_max,LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,18,0,0,789,results/stage2/results.json.primary.delta,LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,18,0,0,789,results/stage2/results.json.primary.delta,LOTOS-EUROS & 50 & 50 & {-}1.11 & {-}2.05 & {-}1.58 & {-}1.28 & 0 & 0 \\
+tables/S2.tex,20,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,"In each run, approximately 10\% of the originally marked dust days were randomly unmarked within each model and station, and the same number of origin"
+tables/S2.tex,20,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,"In each run, approximately 10\% of the originally marked dust days were randomly unmarked within each model and station, and the same number of origin"
+tables/S2.tex,20,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],"In each run, approximately 10\% of the originally marked dust days were randomly unmarked within each model and station, and the same number of origin"
+tables/S2.tex,20,31,0,5,results/stage2/results.json.secondary.window7.n.low,"In each run, approximately 10\% of the originally marked dust days were randomly unmarked within each model and station, and the same number of origin"
+tables/S2.tex,20,+5,0,23,results/stage2/results.json.warm_season.ci95[1],"In each run, approximately 10\% of the originally marked dust days were randomly unmarked within each model and station, and the same number of origin"
+tables/S2.tex,20,5,0,23,results/stage2/results.json.warm_season.ci95[1],"In each run, approximately 10\% of the originally marked dust days were randomly unmarked within each model and station, and the same number of origin"
+tables/S3.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,{Modelled dust greater than PM$_{10}$ at seven CAMS stations.} \\
+tables/S3.tex,15,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,EMEP & High & 1429 & 0 & 0 & 1429 & 0.0 \\
+tables/S3.tex,15,0,0,789,results/stage2/results.json.primary.delta,EMEP & High & 1429 & 0 & 0 & 1429 & 0.0 \\
+tables/S3.tex,15,0,0,789,results/stage2/results.json.primary.delta,EMEP & High & 1429 & 0 & 0 & 1429 & 0.0 \\
+tables/S3.tex,15,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,EMEP & High & 1429 & 0 & 0 & 1429 & 0.0 \\
+tables/S3.tex,15,0.0,1,616,results/stage3/results.json.models.lotos.window7.ci95[1],EMEP & High & 1429 & 0 & 0 & 1429 & 0.0 \\
+tables/S3.tex,16,860,0,14,results/stage3/results.json.models.emep.primary.n.low,EMEP & Low & 860 & 0 & 0 & 860 & 0.0 \\
+tables/S3.tex,16,0,0,789,results/stage2/results.json.primary.delta,EMEP & Low & 860 & 0 & 0 & 860 & 0.0 \\
+tables/S3.tex,16,0,0,789,results/stage2/results.json.primary.delta,EMEP & Low & 860 & 0 & 0 & 860 & 0.0 \\
+tables/S3.tex,16,860,0,14,results/stage3/results.json.models.emep.primary.n.low,EMEP & Low & 860 & 0 & 0 & 860 & 0.0 \\
+tables/S3.tex,16,0.0,1,616,results/stage3/results.json.models.lotos.window7.ci95[1],EMEP & Low & 860 & 0 & 0 & 860 & 0.0 \\
+tables/S3.tex,17,1733,0,12,results/stage3/results.json.models.chimere.primary.n.high,CHIMERE & High & 1733 & 100 & 58 & 1675 & 3.3 \\
+tables/S3.tex,17,100,0,26,results/short_window/results.json.variants.principal.valid_boot_frac (x100),CHIMERE & High & 1733 & 100 & 58 & 1675 & 3.3 \\
+tables/S3.tex,17,58,0,4,results/c4/escenarios_enmienda_fila69/scenarios.json.Níjar.A.years[6].coverage (x100),CHIMERE & High & 1733 & 100 & 58 & 1675 & 3.3 \\
+tables/S3.tex,17,1675,0,3,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.n.high,CHIMERE & High & 1733 & 100 & 58 & 1675 & 3.3 \\
+tables/S3.tex,17,3.3,1,2,results/ti_viability/results.json.transfers.MSC_to_MSY.Ti_Fe_sensitivity.coefficients.intercept,CHIMERE & High & 1733 & 100 & 58 & 1675 & 3.3 \\
+tables/S3.tex,18,648,0,11,results/stage3/results.json.models.chimere.primary.n.low,CHIMERE & Low & 648 & 5 & 5 & 643 & 0.8 \\
+tables/S3.tex,18,5,0,23,results/stage2/results.json.warm_season.ci95[1],CHIMERE & Low & 648 & 5 & 5 & 643 & 0.8 \\
+tables/S3.tex,18,5,0,23,results/stage2/results.json.warm_season.ci95[1],CHIMERE & Low & 648 & 5 & 5 & 643 & 0.8 \\
+tables/S3.tex,18,643,0,3,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.n.low,CHIMERE & Low & 648 & 5 & 5 & 643 & 0.8 \\
+tables/S3.tex,18,0.8,1,22,results/stage3/results.json.models.chimere.month_adjusted.ci95[1],CHIMERE & Low & 648 & 5 & 5 & 643 & 0.8 \\
+tables/S3.tex,19,1793,0,11,results/stage3/results.json.models.silam.primary.n.high,SILAM & High & 1793 & 335 & 258 & 1535 & 14.4 \\
+tables/S3.tex,19,335,0,10,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[8].pm_valid,SILAM & High & 1793 & 335 & 258 & 1535 & 14.4 \\
+tables/S3.tex,19,258,0,2,results/tables/S3_dust_exceeds_pm10.csv[4].flagged_in_primary_excluded,SILAM & High & 1793 & 335 & 258 & 1535 & 14.4 \\
+tables/S3.tex,19,1535,0,3,results/stage3/results.json.models.silam.excl_dust_gt_pm10.n.high,SILAM & High & 1793 & 335 & 258 & 1535 & 14.4 \\
+tables/S3.tex,19,14.4,1,1,results/tables/S3_dust_exceeds_pm10.csv[4].percent_of_n_primary_excluded,SILAM & High & 1793 & 335 & 258 & 1535 & 14.4 \\
+tables/S3.tex,20,769,0,11,results/stage3/results.json.models.silam.primary.n.low,SILAM & Low & 769 & 64 & 64 & 705 & 8.3 \\
+tables/S3.tex,20,64,0,10,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci95[1] (x100),SILAM & Low & 769 & 64 & 64 & 705 & 8.3 \\
+tables/S3.tex,20,64,0,10,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci95[1] (x100),SILAM & Low & 769 & 64 & 64 & 705 & 8.3 \\
+tables/S3.tex,20,705,0,3,results/stage3/results.json.models.silam.excl_dust_gt_pm10.n.low,SILAM & Low & 769 & 64 & 64 & 705 & 8.3 \\
+tables/S3.tex,20,8.3,1,2,results/ti_viability/results.json.backgrounds.MSC.Fe.months[8].median (x100),SILAM & Low & 769 & 64 & 64 & 705 & 8.3 \\
+tables/S3.tex,21,1760,0,11,results/stage3/results.json.models.lotos.primary.n.high,LOTOS-EUROS & High & 1760 & 64 & 55 & 1705 & 3.1 \\
+tables/S3.tex,21,64,0,10,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci95[1] (x100),LOTOS-EUROS & High & 1760 & 64 & 55 & 1705 & 3.1 \\
+tables/S3.tex,21,55,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.Zarra.A.years[6].high,LOTOS-EUROS & High & 1760 & 64 & 55 & 1705 & 3.1 \\
+tables/S3.tex,21,1705,0,3,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.n.high,LOTOS-EUROS & High & 1760 & 64 & 55 & 1705 & 3.1 \\
+tables/S3.tex,21,3.1,1,4,results/short_window/results.json.variants.principal.ci90[1],LOTOS-EUROS & High & 1760 & 64 & 55 & 1705 & 3.1 \\
+tables/S3.tex,22,751,0,11,results/stage3/results.json.models.lotos.primary.n.low,LOTOS-EUROS & Low & 751 & 10 & 10 & 741 & 1.3 \\
+tables/S3.tex,22,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,LOTOS-EUROS & Low & 751 & 10 & 10 & 741 & 1.3 \\
+tables/S3.tex,22,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,LOTOS-EUROS & Low & 751 & 10 & 10 & 741 & 1.3 \\
+tables/S3.tex,22,741,0,3,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.n.low,LOTOS-EUROS & Low & 751 & 10 & 10 & 741 & 1.3 \\
+tables/S3.tex,22,1.3,1,5,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.ci95[1],LOTOS-EUROS & Low & 751 & 10 & 10 & 741 & 1.3 \\
+tables/S3.tex,24,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,Days are flagged when modelled dust {>} modelled PM$_{10}$ + 0.01 {}. Counts are pooled across seven stations and restricted to classified dust days i
+tables/S3.tex,24,0.01,2,5,results/stage3/results.json.sensitivity_27.models.emep.primary.delta,Days are flagged when modelled dust {>} modelled PM$_{10}$ + 0.01 {}. Counts are pooled across seven stations and restricted to classified dust days i
+tables/S3.tex,24,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,Days are flagged when modelled dust {>} modelled PM$_{10}$ + 0.01 {}. Counts are pooled across seven stations and restricted to classified dust days i
+tables/S3.tex,24,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],Days are flagged when modelled dust {>} modelled PM$_{10}$ + 0.01 {}. Counts are pooled across seven stations and restricted to classified dust days i
+tables/S3.tex,24,31,0,5,results/stage2/results.json.secondary.window7.n.low,Days are flagged when modelled dust {>} modelled PM$_{10}$ + 0.01 {}. Counts are pooled across seven stations and restricted to classified dust days i
+tables/S4.tex,15,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,EMEP & High & 1429 & 1.75 & 0.28 & {-}1.68 & 0.35 & 0.35 \\
+tables/S4.tex,15,1.75,2,3,results/stage3/results.json.sensitivities.decomposition.emep.high.t_sel,EMEP & High & 1429 & 1.75 & 0.28 & {-}1.68 & 0.35 & 0.35 \\
+tables/S4.tex,15,0.28,2,4,results/stage3/results.json.models.emep.month_adjusted.delta,EMEP & High & 1429 & 1.75 & 0.28 & {-}1.68 & 0.35 & 0.35 \\
+tables/S4.tex,15,1.68,2,6,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[24],EMEP & High & 1429 & 1.75 & 0.28 & {-}1.68 & 0.35 & 0.35 \\
+tables/S4.tex,15,0.35,2,9,results/stage2/results.json.secondary.slope_e_vs_f,EMEP & High & 1429 & 1.75 & 0.28 & {-}1.68 & 0.35 & 0.35 \\
+tables/S4.tex,15,0.35,2,9,results/stage2/results.json.secondary.slope_e_vs_f,EMEP & High & 1429 & 1.75 & 0.28 & {-}1.68 & 0.35 & 0.35 \\
+tables/S4.tex,16,860,0,14,results/stage3/results.json.models.emep.primary.n.low,EMEP & Low & 860 & 1.98 & 0.46 & {-}0.66 & 1.79 & 1.79 \\
+tables/S4.tex,16,1.98,2,4,results/stage3/results.json.models.emep.warm_season.ci90[0],EMEP & Low & 860 & 1.98 & 0.46 & {-}0.66 & 1.79 & 1.79 \\
+tables/S4.tex,16,0.46,2,7,results/stage3/results.json.models.lotos.primary.ci90[1],EMEP & Low & 860 & 1.98 & 0.46 & {-}0.66 & 1.79 & 1.79 \\
+tables/S4.tex,16,0.66,2,9,results/stage3/results.json.models.lotos.q30.ci90[1],EMEP & Low & 860 & 1.98 & 0.46 & {-}0.66 & 1.79 & 1.79 \\
+tables/S4.tex,16,1.79,2,4,results/stage3/results.json.sensitivities.decomposition.emep.low.e,EMEP & Low & 860 & 1.98 & 0.46 & {-}0.66 & 1.79 & 1.79 \\
+tables/S4.tex,16,1.79,2,4,results/stage3/results.json.sensitivities.decomposition.emep.low.e,EMEP & Low & 860 & 1.98 & 0.46 & {-}0.66 & 1.79 & 1.79 \\
+tables/S4.tex,17,0.26,2,6,results/stage3/results.json.sensitivities.decomposition.emep.delta_fe.t_sel,EMEP & Station-adjusted { } & --- & 0.26 & {-}0.23 & {-}0.83 & {-}0.80 & --- \\
+tables/S4.tex,17,0.23,2,3,results/stage3/results.json.sensitivities.decomposition.emep.delta_fe.t_perc,EMEP & Station-adjusted { } & --- & 0.26 & {-}0.23 & {-}0.83 & {-}0.80 & --- \\
+tables/S4.tex,17,0.83,2,4,results/stage3/results.json.models.emep.q40.delta,EMEP & Station-adjusted { } & --- & 0.26 & {-}0.23 & {-}0.83 & {-}0.80 & --- \\
+tables/S4.tex,17,0.80,2,11,results/stage3/results.json.models.emep.primary.delta,EMEP & Station-adjusted { } & --- & 0.26 & {-}0.23 & {-}0.83 & {-}0.80 & --- \\
+tables/S4.tex,18,1733,0,12,results/stage3/results.json.models.chimere.primary.n.high,CHIMERE & High & 1733 & 1.82 & 0.14 & {-}0.27 & 1.69 & 1.69 \\
+tables/S4.tex,18,1.82,2,2,results/stage3/results.json.sensitivities.decomposition.chimere.high.t_sel,CHIMERE & High & 1733 & 1.82 & 0.14 & {-}0.27 & 1.69 & 1.69 \\
+tables/S4.tex,18,0.14,2,6,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.ci95[1],CHIMERE & High & 1733 & 1.82 & 0.14 & {-}0.27 & 1.69 & 1.69 \\
+tables/S4.tex,18,0.27,2,3,results/stage3/results.json.sensitivities.decomposition.chimere.high.t_resid,CHIMERE & High & 1733 & 1.82 & 0.14 & {-}0.27 & 1.69 & 1.69 \\
+tables/S4.tex,18,1.69,2,9,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[0],CHIMERE & High & 1733 & 1.82 & 0.14 & {-}0.27 & 1.69 & 1.69 \\
+tables/S4.tex,18,1.69,2,9,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[0],CHIMERE & High & 1733 & 1.82 & 0.14 & {-}0.27 & 1.69 & 1.69 \\
+tables/S4.tex,19,648,0,11,results/stage3/results.json.models.chimere.primary.n.low,CHIMERE & Low & 648 & 6.16 & 0.40 & {-}0.11 & 6.44 & 6.44 \\
+tables/S4.tex,19,6.16,2,2,results/stage3/results.json.sensitivities.decomposition.chimere.low.t_sel,CHIMERE & Low & 648 & 6.16 & 0.40 & {-}0.11 & 6.44 & 6.44 \\
+tables/S4.tex,19,0.40,2,4,results/stage3/results.json.sensitivities.decomposition.chimere.low.t_perc,CHIMERE & Low & 648 & 6.16 & 0.40 & {-}0.11 & 6.44 & 6.44 \\
+tables/S4.tex,19,0.11,2,8,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.emep.delta,CHIMERE & Low & 648 & 6.16 & 0.40 & {-}0.11 & 6.44 & 6.44 \\
+tables/S4.tex,19,6.44,2,4,results/stage3/results.json.sensitivities.decomposition.chimere.low.e,CHIMERE & Low & 648 & 6.16 & 0.40 & {-}0.11 & 6.44 & 6.44 \\
+tables/S4.tex,19,6.44,2,4,results/stage3/results.json.sensitivities.decomposition.chimere.low.e,CHIMERE & Low & 648 & 6.16 & 0.40 & {-}0.11 & 6.44 & 6.44 \\
+tables/S4.tex,20,4.39,2,4,results/stage3/results.json.sensitivities.oracle_10pct.chimere.deltas[49],CHIMERE & Station-adjusted { } & --- & {-}4.39 & {-}0.26 & {-}0.17 & {-}4.81 & --- \\
+tables/S4.tex,20,0.26,2,6,results/stage3/results.json.sensitivities.decomposition.emep.delta_fe.t_sel,CHIMERE & Station-adjusted { } & --- & {-}4.39 & {-}0.26 & {-}0.17 & {-}4.81 & --- \\
+tables/S4.tex,20,0.17,2,5,results/stage3/results.json.sensitivities.decomposition.chimere.delta_fe.t_resid,CHIMERE & Station-adjusted { } & --- & {-}4.39 & {-}0.26 & {-}0.17 & {-}4.81 & --- \\
+tables/S4.tex,20,4.81,2,8,results/stage3/results.json.models.chimere.primary.delta,CHIMERE & Station-adjusted { } & --- & {-}4.39 & {-}0.26 & {-}0.17 & {-}4.81 & --- \\
+tables/S4.tex,21,1793,0,11,results/stage3/results.json.models.silam.primary.n.high,SILAM & High & 1793 & {-}3.53 & 0.30 & {-}1.33 & {-}4.57 & {-}4.57 \\
+tables/S4.tex,21,3.53,2,4,results/stage3/results.json.sensitivities.oracle_10pct.chimere.deltas[5],SILAM & High & 1793 & {-}3.53 & 0.30 & {-}1.33 & {-}4.57 & {-}4.57 \\
+tables/S4.tex,21,0.30,2,2,results/stage3/results.json.sensitivities.decomposition.silam.high.t_perc,SILAM & High & 1793 & {-}3.53 & 0.30 & {-}1.33 & {-}4.57 & {-}4.57 \\
+tables/S4.tex,21,1.33,2,4,results/stage3/results.json.sensitivities.decomposition.silam.high.t_resid,SILAM & High & 1793 & {-}3.53 & 0.30 & {-}1.33 & {-}4.57 & {-}4.57 \\
+tables/S4.tex,21,4.57,2,5,results/stage3/results.json.sensitivities.oracle_10pct.silam.deltas[24],SILAM & High & 1793 & {-}3.53 & 0.30 & {-}1.33 & {-}4.57 & {-}4.57 \\
+tables/S4.tex,21,4.57,2,5,results/stage3/results.json.sensitivities.oracle_10pct.silam.deltas[24],SILAM & High & 1793 & {-}3.53 & 0.30 & {-}1.33 & {-}4.57 & {-}4.57 \\
+tables/S4.tex,22,769,0,11,results/stage3/results.json.models.silam.primary.n.low,SILAM & Low & 769 & {-}0.50 & 0.45 & {-}0.82 & {-}0.88 & {-}0.88 \\
+tables/S4.tex,22,0.50,2,7,results/stage3/results.json.models.silam.warm_season.ci95[1],SILAM & Low & 769 & {-}0.50 & 0.45 & {-}0.82 & {-}0.88 & {-}0.88 \\
+tables/S4.tex,22,0.45,2,5,results/stage3/results.json.models.lotos.month_adjusted.ci90[1],SILAM & Low & 769 & {-}0.50 & 0.45 & {-}0.82 & {-}0.88 & {-}0.88 \\
+tables/S4.tex,22,0.82,2,7,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.lotos.delta,SILAM & Low & 769 & {-}0.50 & 0.45 & {-}0.82 & {-}0.88 & {-}0.88 \\
+tables/S4.tex,22,0.88,2,6,results/stage3/results.json.models.emep.month_adjusted.ci90[1],SILAM & Low & 769 & {-}0.50 & 0.45 & {-}0.82 & {-}0.88 & {-}0.88 \\
+tables/S4.tex,22,0.88,2,6,results/stage3/results.json.models.emep.month_adjusted.ci90[1],SILAM & Low & 769 & {-}0.50 & 0.45 & {-}0.82 & {-}0.88 & {-}0.88 \\
+tables/S4.tex,23,3.38,2,2,results/stage3/results.json.sensitivities.decomposition.silam.delta_fe.t_sel,SILAM & Station-adjusted { } & --- & {-}3.38 & {-}0.12 & {-}0.42 & {-}3.92 & --- \\
+tables/S4.tex,23,0.12,2,7,results/stage3/results.json.sensitivities.decomposition.silam.delta_fe.t_perc,SILAM & Station-adjusted { } & --- & {-}3.38 & {-}0.12 & {-}0.42 & {-}3.92 & --- \\
+tables/S4.tex,23,0.42,2,5,results/stage3/results.json.models.emep.warm_season.ci95[1],SILAM & Station-adjusted { } & --- & {-}3.38 & {-}0.12 & {-}0.42 & {-}3.92 & --- \\
+tables/S4.tex,23,3.92,2,8,results/stage3/results.json.models.silam.primary.delta,SILAM & Station-adjusted { } & --- & {-}3.38 & {-}0.12 & {-}0.42 & {-}3.92 & --- \\
+tables/S4.tex,24,1760,0,11,results/stage3/results.json.models.lotos.primary.n.high,LOTOS-EUROS & High & 1760 & {-}0.99 & 0.12 & {-}1.56 & {-}2.42 & {-}2.42 \\
+tables/S4.tex,24,0.99,2,12,results/stage3/results.json.sensitivities.decomposition.lotos.high.t_sel,LOTOS-EUROS & High & 1760 & {-}0.99 & 0.12 & {-}1.56 & {-}2.42 & {-}2.42 \\
+tables/S4.tex,24,0.12,2,7,results/stage3/results.json.sensitivities.decomposition.silam.delta_fe.t_perc,LOTOS-EUROS & High & 1760 & {-}0.99 & 0.12 & {-}1.56 & {-}2.42 & {-}2.42 \\
+tables/S4.tex,24,1.56,2,7,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[35],LOTOS-EUROS & High & 1760 & {-}0.99 & 0.12 & {-}1.56 & {-}2.42 & {-}2.42 \\
+tables/S4.tex,24,2.42,2,4,results/stage3/results.json.sensitivities.decomposition.lotos.high.e,LOTOS-EUROS & High & 1760 & {-}0.99 & 0.12 & {-}1.56 & {-}2.42 & {-}2.42 \\
+tables/S4.tex,24,2.42,2,4,results/stage3/results.json.sensitivities.decomposition.lotos.high.e,LOTOS-EUROS & High & 1760 & {-}0.99 & 0.12 & {-}1.56 & {-}2.42 & {-}2.42 \\
+tables/S4.tex,25,751,0,11,results/stage3/results.json.models.lotos.primary.n.low,LOTOS-EUROS & Low & 751 & {-}0.14 & 0.26 & {-}1.23 & {-}1.11 & {-}1.11 \\
+tables/S4.tex,25,0.14,2,6,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.ci95[1],LOTOS-EUROS & Low & 751 & {-}0.14 & 0.26 & {-}1.23 & {-}1.11 & {-}1.11 \\
+tables/S4.tex,25,0.26,2,6,results/stage3/results.json.sensitivities.decomposition.emep.delta_fe.t_sel,LOTOS-EUROS & Low & 751 & {-}0.14 & 0.26 & {-}1.23 & {-}1.11 & {-}1.11 \\
+tables/S4.tex,25,1.23,2,8,results/stage3/results.json.models.silam.q30.ci90[1],LOTOS-EUROS & Low & 751 & {-}0.14 & 0.26 & {-}1.23 & {-}1.11 & {-}1.11 \\
+tables/S4.tex,25,1.11,2,13,results/stage3/results.json.models.emep.month_adjusted.ci95[1],LOTOS-EUROS & Low & 751 & {-}0.14 & 0.26 & {-}1.23 & {-}1.11 & {-}1.11 \\
+tables/S4.tex,25,1.11,2,13,results/stage3/results.json.models.emep.month_adjusted.ci95[1],LOTOS-EUROS & Low & 751 & {-}0.14 & 0.26 & {-}1.23 & {-}1.11 & {-}1.11 \\
+tables/S4.tex,26,0.51,2,2,results/stage3/results.json.sensitivities.decomposition.lotos.delta_fe.t_sel,LOTOS-EUROS & Station-adjusted { } & --- & {-}0.51 & {-}0.16 & {-}0.44 & {-}1.11 & --- \\
+tables/S4.tex,26,0.16,2,2,results/stage3/results.json.sensitivities.decomposition.lotos.delta_fe.t_perc,LOTOS-EUROS & Station-adjusted { } & --- & {-}0.51 & {-}0.16 & {-}0.44 & {-}1.11 & --- \\
+tables/S4.tex,26,0.44,2,4,results/stage3/results.json.sensitivities.fixed_thresholds.3.0.lotos.ci90[1],LOTOS-EUROS & Station-adjusted { } & --- & {-}0.51 & {-}0.16 & {-}0.44 & {-}1.11 & --- \\
+tables/S4.tex,26,1.11,2,13,results/stage3/results.json.models.emep.month_adjusted.ci95[1],LOTOS-EUROS & Station-adjusted { } & --- & {-}0.51 & {-}0.16 & {-}0.44 & {-}1.11 & --- \\
+tables/S4.tex,28,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,"High and low rows give means over usable dust days with f { } 0.4 and f { } 0.2, respectively. The { } rows give the station-adjusted high-minus-low c"
+tables/S4.tex,28,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],"High and low rows give means over usable dust days with f { } 0.4 and f { } 0.2, respectively. The { } rows give the station-adjusted high-minus-low c"
+tables/S4.tex,33,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],EMEP & 1.42e-14 \\
+tables/S4.tex,33,14,0,14,results/stage3/results.json.sensitivities.decomposition.chimere.high.t_perc (x100),EMEP & 1.42e-14 \\
+tables/S4.tex,34,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],CHIMERE & 1.42e-14 \\
+tables/S4.tex,34,14,0,14,results/stage3/results.json.sensitivities.decomposition.chimere.high.t_perc (x100),CHIMERE & 1.42e-14 \\
+tables/S4.tex,35,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],SILAM & 1.14e-13 \\
+tables/S4.tex,35,13,0,10,results/stage2/results.json.secondary.window7.n.high,SILAM & 1.14e-13 \\
+tables/S4.tex,36,3,0,39,results/stage2/results.json.primary.ci95[1],LOTOS-EUROS & 3.55e-15 \\
+tables/S4.tex,36,15,0,11,results/short_window/results.json.strata_counts[2].episodes_diapason,LOTOS-EUROS & 3.55e-15 \\
+tables/S5.tex,4,3,0,39,results/stage2/results.json.primary.ci95[1],{Samples and episodes in the $ $3-day short-window analysis at Montseny and Montsec.} \\
+tables/S5.tex,6,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,{Station} & {f stratum} & {Samples} & {Episodes} & {Samples without background} & {Episodes lost} & {Samples with PM$_{10}$ < background} & {Samples a
+tables/S5.tex,10,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,{Station} & {f stratum} & {Samples} & {Episodes} & {Samples without background} & {Episodes lost} & {Samples with PM$_{10}$ < background} & {Samples a
+tables/S5.tex,15,14,0,14,results/stage3/results.json.sensitivities.decomposition.chimere.high.t_perc (x100),Montsec & High & 14 & 11 & 1 & 1 & 2 & 11 & 9 \\
+tables/S5.tex,15,11,0,14,results/short_window/results.json.strata_counts[0].episodes,Montsec & High & 14 & 11 & 1 & 1 & 2 & 11 & 9 \\
+tables/S5.tex,15,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],Montsec & High & 14 & 11 & 1 & 1 & 2 & 11 & 9 \\
+tables/S5.tex,15,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],Montsec & High & 14 & 11 & 1 & 1 & 2 & 11 & 9 \\
+tables/S5.tex,15,2,0,80,results/stage2/results.json.primary.ci90[1],Montsec & High & 14 & 11 & 1 & 1 & 2 & 11 & 9 \\
+tables/S5.tex,15,11,0,14,results/short_window/results.json.strata_counts[0].episodes,Montsec & High & 14 & 11 & 1 & 1 & 2 & 11 & 9 \\
+tables/S5.tex,15,9,0,28,results/stage2/results.json.secondary.window7.ci95[1],Montsec & High & 14 & 11 & 1 & 1 & 2 & 11 & 9 \\
+tables/S5.tex,16,9,0,28,results/stage2/results.json.secondary.window7.ci95[1],Montsec & Low & 9 & 7 & 0 & 0 & 1 & 8 & 7 \\
+tables/S5.tex,16,7,0,18,results/short_window/results.json.strata_counts[1].episodes,Montsec & Low & 9 & 7 & 0 & 0 & 1 & 8 & 7 \\
+tables/S5.tex,16,0,0,789,results/stage2/results.json.primary.delta,Montsec & Low & 9 & 7 & 0 & 0 & 1 & 8 & 7 \\
+tables/S5.tex,16,0,0,789,results/stage2/results.json.primary.delta,Montsec & Low & 9 & 7 & 0 & 0 & 1 & 8 & 7 \\
+tables/S5.tex,16,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],Montsec & Low & 9 & 7 & 0 & 0 & 1 & 8 & 7 \\
+tables/S5.tex,16,8,0,17,results/stage2/results.json.secondary.window7.ci90[1],Montsec & Low & 9 & 7 & 0 & 0 & 1 & 8 & 7 \\
+tables/S5.tex,16,7,0,18,results/short_window/results.json.strata_counts[1].episodes,Montsec & Low & 9 & 7 & 0 & 0 & 1 & 8 & 7 \\
+tables/S5.tex,17,23,0,21,results/stage2/results.json.secondary.montseny_only.n.high,Montseny & High & 23 & 16 & 0 & 0 & 1 & 22 & 15 \\
+tables/S5.tex,17,16,0,9,results/short_window/results.json.strata_counts[2].episodes,Montseny & High & 23 & 16 & 0 & 0 & 1 & 22 & 15 \\
+tables/S5.tex,17,0,0,789,results/stage2/results.json.primary.delta,Montseny & High & 23 & 16 & 0 & 0 & 1 & 22 & 15 \\
+tables/S5.tex,17,0,0,789,results/stage2/results.json.primary.delta,Montseny & High & 23 & 16 & 0 & 0 & 1 & 22 & 15 \\
+tables/S5.tex,17,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],Montseny & High & 23 & 16 & 0 & 0 & 1 & 22 & 15 \\
+tables/S5.tex,17,22,0,7,results/short_window/results.json.strata_counts[2].samples_diapason,Montseny & High & 23 & 16 & 0 & 0 & 1 & 22 & 15 \\
+tables/S5.tex,17,15,0,11,results/short_window/results.json.strata_counts[2].episodes_diapason,Montseny & High & 23 & 16 & 0 & 0 & 1 & 22 & 15 \\
+tables/S5.tex,18,29,0,20,results/stage2/results.json.secondary.montseny_only.n.low,Montseny & Low & 29 & 26 & 2 & 2 & 11 & 16 & 15 \\
+tables/S5.tex,18,26,0,14,results/stage2/results.json.warm_season.n.low,Montseny & Low & 29 & 26 & 2 & 2 & 11 & 16 & 15 \\
+tables/S5.tex,18,2,0,80,results/stage2/results.json.primary.ci90[1],Montseny & Low & 29 & 26 & 2 & 2 & 11 & 16 & 15 \\
+tables/S5.tex,18,2,0,80,results/stage2/results.json.primary.ci90[1],Montseny & Low & 29 & 26 & 2 & 2 & 11 & 16 & 15 \\
+tables/S5.tex,18,11,0,14,results/short_window/results.json.strata_counts[0].episodes,Montseny & Low & 29 & 26 & 2 & 2 & 11 & 16 & 15 \\
+tables/S5.tex,18,16,0,9,results/short_window/results.json.strata_counts[2].episodes,Montseny & Low & 29 & 26 & 2 & 2 & 11 & 16 & 15 \\
+tables/S5.tex,18,15,0,11,results/short_window/results.json.strata_counts[2].episodes_diapason,Montseny & Low & 29 & 26 & 2 & 2 & 11 & 16 & 15 \\
+tables/S5.tex,20,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,An episode is lost when fewer than two valid non-dust days remain among the six days of its window; the window is not widened. An episode can have sam
+tables/S5.tex,20,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,An episode is lost when fewer than two valid non-dust days remain among the six days of its window; the window is not widened. An episode can have sam
+tables/S5.tex,20,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],An episode is lost when fewer than two valid non-dust days remain among the six days of its window; the window is not widened. An episode can have sam
+tables/S5.tex,20,31,0,5,results/stage2/results.json.secondary.window7.n.low,An episode is lost when fewer than two valid non-dust days remain among the six days of its window; the window is not widened. An episode can have sam
+tables/S5.tex,20,31,0,5,results/stage2/results.json.secondary.window7.n.low,An episode is lost when fewer than two valid non-dust days remain among the six days of its window; the window is not widened. An episode can have sam
+tables/T1.tex,6,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,{Station} & {Country} & {Period} & {Dust-day classification} & {Lat. ( {}N)} & {Lon. ( {}E)} & {Valid days} & {Dust days} & {Dust days (\% of valid)} 
+tables/T1.tex,10,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,{Station} & {Country} & {Period} & {Dust-day classification} & {Lat. ( {}N)} & {Lon. ( {}E)} & {Valid days} & {Dust days} & {Dust days (\% of valid)} 
+tables/T1.tex,15,37.2372,4,1,results/tables/T1_stations.csv[0].latitude_deg,Víznar & Spain & 2001--2016 & Official Spanish classification & 37.2372 & -3.5342 & 5455 & 1733 & 31.8 & 1107 \\
+tables/T1.tex,15,-3.5342,4,1,results/tables/T1_stations.csv[0].longitude_deg,Víznar & Spain & 2001--2016 & Official Spanish classification & 37.2372 & -3.5342 & 5455 & 1733 & 31.8 & 1107 \\
+tables/T1.tex,15,5455,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.pm_valid,Víznar & Spain & 2001--2016 & Official Spanish classification & 37.2372 & -3.5342 & 5455 & 1733 & 31.8 & 1107 \\
+tables/T1.tex,15,1733,0,12,results/stage3/results.json.models.chimere.primary.n.high,Víznar & Spain & 2001--2016 & Official Spanish classification & 37.2372 & -3.5342 & 5455 & 1733 & 31.8 & 1107 \\
+tables/T1.tex,15,31.8,1,1,results/tables/T1_stations.csv[0].dust_percent_of_valid,Víznar & Spain & 2001--2016 & Official Spanish classification & 37.2372 & -3.5342 & 5455 & 1733 & 31.8 & 1107 \\
+tables/T1.tex,15,1107,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.high,Víznar & Spain & 2001--2016 & Official Spanish classification & 37.2372 & -3.5342 & 5455 & 1733 & 31.8 & 1107 \\
+tables/T1.tex,16,36.2339,4,1,results/tables/T1_stations.csv[1].latitude_deg,Alcornocales & Spain & 2001--2016 & Official Spanish classification & 36.2339 & -5.6636 & 2469 & 797 & 32.3 & 517 \\
+tables/T1.tex,16,-5.6636,4,1,results/tables/T1_stations.csv[1].longitude_deg,Alcornocales & Spain & 2001--2016 & Official Spanish classification & 36.2339 & -5.6636 & 2469 & 797 & 32.3 & 517 \\
+tables/T1.tex,16,2469,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.Alcornocales.A.pm_valid,Alcornocales & Spain & 2001--2016 & Official Spanish classification & 36.2339 & -5.6636 & 2469 & 797 & 32.3 & 517 \\
+tables/T1.tex,16,797,0,1,results/tables/T1_stations.csv[1].dust_days,Alcornocales & Spain & 2001--2016 & Official Spanish classification & 36.2339 & -5.6636 & 2469 & 797 & 32.3 & 517 \\
+tables/T1.tex,16,32.3,1,1,results/tables/T1_stations.csv[1].dust_percent_of_valid,Alcornocales & Spain & 2001--2016 & Official Spanish classification & 36.2339 & -5.6636 & 2469 & 797 & 32.3 & 517 \\
+tables/T1.tex,16,517,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.Alcornocales.A.high,Alcornocales & Spain & 2001--2016 & Official Spanish classification & 36.2339 & -5.6636 & 2469 & 797 & 32.3 & 517 \\
+tables/T1.tex,17,36.9869,4,1,results/tables/T1_stations.csv[2].latitude_deg,Níjar & Spain & 2001--2016 & Official Spanish classification & 36.9869 & -2.1942 & 1935 & 574 & 29.7 & 338 \\
+tables/T1.tex,17,-2.1942,4,1,results/tables/T1_stations.csv[2].longitude_deg,Níjar & Spain & 2001--2016 & Official Spanish classification & 36.9869 & -2.1942 & 1935 & 574 & 29.7 & 338 \\
+tables/T1.tex,17,574,0,1,results/tables/T1_stations.csv[2].dust_days,Níjar & Spain & 2001--2016 & Official Spanish classification & 36.9869 & -2.1942 & 1935 & 574 & 29.7 & 338 \\
+tables/T1.tex,17,29.7,1,2,results/ti_viability/results.json.transfers.MSC_to_MSY.Ti_Fe_sensitivity.coefficients.Fe,Níjar & Spain & 2001--2016 & Official Spanish classification & 36.9869 & -2.1942 & 1935 & 574 & 29.7 & 338 \\
+tables/T1.tex,17,338,0,18,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[9].pm_valid,Níjar & Spain & 2001--2016 & Official Spanish classification & 36.9869 & -2.1942 & 1935 & 574 & 29.7 & 338 \\
+tables/T1.tex,18,39.0828,4,1,results/tables/T1_stations.csv[3].latitude_deg,Zarra & Spain & 2001--2016 & Official Spanish classification & 39.0828 & -1.1011 & 5584 & 1268 & 22.7 & 511 \\
+tables/T1.tex,18,-1.1011,4,1,results/tables/T1_stations.csv[3].longitude_deg,Zarra & Spain & 2001--2016 & Official Spanish classification & 39.0828 & -1.1011 & 5584 & 1268 & 22.7 & 511 \\
+tables/T1.tex,18,5584,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.Zarra.A.pm_valid,Zarra & Spain & 2001--2016 & Official Spanish classification & 39.0828 & -1.1011 & 5584 & 1268 & 22.7 & 511 \\
+tables/T1.tex,18,1268,0,1,results/tables/T1_stations.csv[3].dust_days,Zarra & Spain & 2001--2016 & Official Spanish classification & 39.0828 & -1.1011 & 5584 & 1268 & 22.7 & 511 \\
+tables/T1.tex,18,22.7,1,2,results/c4/escenarios_enmienda_fila69/scenarios.json.El Pinós.A.scenarios[0].annual_change (x100),Zarra & Spain & 2001--2016 & Official Spanish classification & 39.0828 & -1.1011 & 5584 & 1268 & 22.7 & 511 \\
+tables/T1.tex,18,511,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.Zarra.A.high,Zarra & Spain & 2001--2016 & Official Spanish classification & 39.0828 & -1.1011 & 5584 & 1268 & 22.7 & 511 \\
+tables/T1.tex,19,38.4517,4,1,results/tables/T1_stations.csv[4].latitude_deg,El Pinós & Spain & 2001--2016 & Official Spanish classification & 38.4517 & -1.0647 & 2317 & 509 & 22.0 & 195 \\
+tables/T1.tex,19,-1.0647,4,1,results/tables/T1_stations.csv[4].longitude_deg,El Pinós & Spain & 2001--2016 & Official Spanish classification & 38.4517 & -1.0647 & 2317 & 509 & 22.0 & 195 \\
+tables/T1.tex,19,2317,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.El Pinós.A.pm_valid,El Pinós & Spain & 2001--2016 & Official Spanish classification & 38.4517 & -1.0647 & 2317 & 509 & 22.0 & 195 \\
+tables/T1.tex,19,509,0,1,results/tables/T1_stations.csv[4].dust_days,El Pinós & Spain & 2001--2016 & Official Spanish classification & 38.4517 & -1.0647 & 2317 & 509 & 22.0 & 195 \\
+tables/T1.tex,19,22.0,1,7,results/short_window/results.json.strata_counts[2].samples_diapason,El Pinós & Spain & 2001--2016 & Official Spanish classification & 38.4517 & -1.0647 & 2317 & 509 & 22.0 & 195 \\
+tables/T1.tex,19,195,0,2,results/c4/escenarios_enmienda_fila69/scenarios.json.El Pinós.A.high,El Pinós & Spain & 2001--2016 & Official Spanish classification & 38.4517 & -1.0647 & 2317 & 509 & 22.0 & 195 \\
+tables/T1.tex,20,41.7600,4,1,results/tables/T1_stations.csv[5].latitude_deg,Montseny & Spain & 2001--2016 & Official Spanish classification & 41.7600 & 2.5833 & 4780 & 775 & 16.2 & 212 \\
+tables/T1.tex,20,2.5833,4,1,results/tables/T1_stations.csv[5].longitude_deg,Montseny & Spain & 2001--2016 & Official Spanish classification & 41.7600 & 2.5833 & 4780 & 775 & 16.2 & 212 \\
+tables/T1.tex,20,4780,0,1,results/tables/T1_stations.csv[5].valid_days,Montseny & Spain & 2001--2016 & Official Spanish classification & 41.7600 & 2.5833 & 4780 & 775 & 16.2 & 212 \\
+tables/T1.tex,20,775,0,1,results/tables/T1_stations.csv[5].dust_days,Montseny & Spain & 2001--2016 & Official Spanish classification & 41.7600 & 2.5833 & 4780 & 775 & 16.2 & 212 \\
+tables/T1.tex,20,16.2,1,1,results/tables/T1_stations.csv[5].dust_percent_of_valid,Montseny & Spain & 2001--2016 & Official Spanish classification & 41.7600 & 2.5833 & 4780 & 775 & 16.2 & 212 \\
+tables/T1.tex,20,212,0,1,results/tables/T1_stations.csv[5].high_f_dust_days,Montseny & Spain & 2001--2016 & Official Spanish classification & 41.7600 & 2.5833 & 4780 & 775 & 16.2 & 212 \\
+tables/T1.tex,21,42.0513,4,1,results/tables/T1_stations.csv[6].latitude_deg,Montsec & Spain & 2001--2016 & Official Spanish classification & 42.0513 & 0.7294 & 1531 & 236 & 15.4 & 49 \\
+tables/T1.tex,21,0.7294,4,1,results/tables/T1_stations.csv[6].longitude_deg,Montsec & Spain & 2001--2016 & Official Spanish classification & 42.0513 & 0.7294 & 1531 & 236 & 15.4 & 49 \\
+tables/T1.tex,21,1531,0,1,results/tables/T1_stations.csv[6].valid_days,Montsec & Spain & 2001--2016 & Official Spanish classification & 42.0513 & 0.7294 & 1531 & 236 & 15.4 & 49 \\
+tables/T1.tex,21,236,0,1,results/tables/T1_stations.csv[6].dust_days,Montsec & Spain & 2001--2016 & Official Spanish classification & 42.0513 & 0.7294 & 1531 & 236 & 15.4 & 49 \\
+tables/T1.tex,21,15.4,1,1,results/tables/T1_stations.csv[6].dust_percent_of_valid,Montsec & Spain & 2001--2016 & Official Spanish classification & 42.0513 & 0.7294 & 1531 & 236 & 15.4 & 49 \\
+tables/T1.tex,21,49,0,3,results/tables/T1_stations.csv[6].high_f_dust_days,Montsec & Spain & 2001--2016 & Official Spanish classification & 42.0513 & 0.7294 & 1531 & 236 & 15.4 & 49 \\
+tables/T1.tex,22,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,Agia Marina Xyliatou (CY0002R) & Cyprus & PM$_{10}$ 2007--2024 / Al 2009--2024 & MERRA-2 calibration pending & --- & --- & --- & --- & --- & --- \\
+tables/T1.tex,22,2,0,80,results/stage2/results.json.primary.ci90[1],Agia Marina Xyliatou (CY0002R) & Cyprus & PM$_{10}$ 2007--2024 / Al 2009--2024 & MERRA-2 calibration pending & --- & --- & --- & --- & --- & --- \\
+tables/T1.tex,24,00,0,789,results/stage2/results.json.primary.delta,"Spanish coordinates are those from the Legend sheet of the Querol workbook used for CAMS extraction. For Montseny, Legend gives 02º35'00''E (2.5833 {}"
+tables/T1.tex,24,2.5833,4,1,results/tables/T1_stations.csv[5].longitude_deg,"Spanish coordinates are those from the Legend sheet of the Querol workbook used for CAMS extraction. For Montseny, Legend gives 02º35'00''E (2.5833 {}"
+tables/T1.tex,24,2.35,2,1,results/ti_viability/results.json.transfers.MSY_to_MSC.Ti.coefficients.intercept,"Spanish coordinates are those from the Legend sheet of the Querol workbook used for CAMS extraction. For Montseny, Legend gives 02º35'00''E (2.5833 {}"
+tables/T1.tex,24,0.23,2,3,results/stage3/results.json.sensitivities.decomposition.emep.delta_fe.t_perc,"Spanish coordinates are those from the Legend sheet of the Querol workbook used for CAMS extraction. For Montseny, Legend gives 02º35'00''E (2.5833 {}"
+tables/T1.tex,25,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,A valid day has a PM$_{10}$ observation. A valid day with a blank SIN NAF entry is classified as a dust day. The percentage uses all valid days in 200
+tables/T1.tex,25,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,A valid day has a PM$_{10}$ observation. A valid day with a blank SIN NAF entry is classified as a dust day. The percentage uses all valid days in 200
+tables/T1.tex,25,31,0,5,results/stage2/results.json.secondary.window7.n.low,A valid day has a PM$_{10}$ observation. A valid day with a blank SIN NAF entry is classified as a dust day. The percentage uses all valid days in 200
+tables/T1.tex,25,20,0,7,results/stage3/results.json.models.emep.warm_season.ci90[1] (x100),A valid day has a PM$_{10}$ observation. A valid day with a blank SIN NAF entry is classified as a dust day. The percentage uses all valid days in 200
+tables/T1.tex,26,256,0,5,results/c4/escenarios_enmienda_fila69/scenarios.json.Alcornocales.A.years[12].f_calculable,The counts are descriptive tallies derived directly from the regional daily records of the Querol workbook (SHA-256 ). No independent Stage 0 table wa
+tables/T1.tex,26,0,0,789,results/stage2/results.json.primary.delta,The counts are descriptive tallies derived directly from the regional daily records of the Querol workbook (SHA-256 ). No independent Stage 0 table wa
+tables/T1.tex,27,2,0,80,results/stage2/results.json.primary.ci90[1],Cyprus is a prospective external validation site. The periods shown refer to the EBAS measurement series. Reporting dust-day counts requires a MERRA-2
+tables/T1.tex,27,0.6,1,24,results/stage3/results.json.models.emep.primary.ci95[1],Cyprus is a prospective external validation site. The periods shown refer to the EBAS measurement series. Reporting dust-day counts requires a MERRA-2
+tables/T2.tex,15,23,0,21,results/stage2/results.json.secondary.montseny_only.n.high,Montseny & High & 23 & 23 & 16 & 16 & Yes \\
+tables/T2.tex,15,23,0,21,results/stage2/results.json.secondary.montseny_only.n.high,Montseny & High & 23 & 23 & 16 & 16 & Yes \\
+tables/T2.tex,15,16,0,9,results/short_window/results.json.strata_counts[2].episodes,Montseny & High & 23 & 23 & 16 & 16 & Yes \\
+tables/T2.tex,15,16,0,9,results/short_window/results.json.strata_counts[2].episodes,Montseny & High & 23 & 23 & 16 & 16 & Yes \\
+tables/T2.tex,16,29,0,20,results/stage2/results.json.secondary.montseny_only.n.low,Montseny & Low & 29 & 29 & 26 & 26 & Yes \\
+tables/T2.tex,16,29,0,20,results/stage2/results.json.secondary.montseny_only.n.low,Montseny & Low & 29 & 29 & 26 & 26 & Yes \\
+tables/T2.tex,16,26,0,14,results/stage2/results.json.warm_season.n.low,Montseny & Low & 29 & 29 & 26 & 26 & Yes \\
+tables/T2.tex,16,26,0,14,results/stage2/results.json.warm_season.n.low,Montseny & Low & 29 & 29 & 26 & 26 & Yes \\
+tables/T2.tex,17,53,0,19,results/ti_viability/results.json.backgrounds.MSY.Ti.months[3].valid_samples,Montseny & Intermediate & 53 & 53 & 27 & 27 & No \\
+tables/T2.tex,17,53,0,19,results/ti_viability/results.json.backgrounds.MSY.Ti.months[3].valid_samples,Montseny & Intermediate & 53 & 53 & 27 & 27 & No \\
+tables/T2.tex,17,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,Montseny & Intermediate & 53 & 53 & 27 & 27 & No \\
+tables/T2.tex,17,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,Montseny & Intermediate & 53 & 53 & 27 & 27 & No \\
+tables/T2.tex,18,14,0,14,results/stage3/results.json.sensitivities.decomposition.chimere.high.t_perc (x100),Montsec & High & 14 & 10 & 11 & 8 & Yes \\
+tables/T2.tex,18,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,Montsec & High & 14 & 10 & 11 & 8 & Yes \\
+tables/T2.tex,18,11,0,14,results/short_window/results.json.strata_counts[0].episodes,Montsec & High & 14 & 10 & 11 & 8 & Yes \\
+tables/T2.tex,18,8,0,17,results/stage2/results.json.secondary.window7.ci90[1],Montsec & High & 14 & 10 & 11 & 8 & Yes \\
+tables/T2.tex,19,9,0,28,results/stage2/results.json.secondary.window7.ci95[1],Montsec & Low & 9 & 9 & 7 & 7 & Yes \\
+tables/T2.tex,19,9,0,28,results/stage2/results.json.secondary.window7.ci95[1],Montsec & Low & 9 & 9 & 7 & 7 & Yes \\
+tables/T2.tex,19,7,0,18,results/short_window/results.json.strata_counts[1].episodes,Montsec & Low & 9 & 9 & 7 & 7 & Yes \\
+tables/T2.tex,19,7,0,18,results/short_window/results.json.strata_counts[1].episodes,Montsec & Low & 9 & 9 & 7 & 7 & Yes \\
+tables/T2.tex,20,41,0,17,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci90[1] (x100),Montsec & Intermediate & 41 & 41 & 22 & 22 & No \\
+tables/T2.tex,20,41,0,17,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci90[1] (x100),Montsec & Intermediate & 41 & 41 & 22 & 22 & No \\
+tables/T2.tex,20,22,0,7,results/short_window/results.json.strata_counts[2].samples_diapason,Montsec & Intermediate & 41 & 41 & 22 & 22 & No \\
+tables/T2.tex,20,22,0,7,results/short_window/results.json.strata_counts[2].samples_diapason,Montsec & Intermediate & 41 & 41 & 22 & 22 & No \\
+tables/T2.tex,21,37,0,4,results/tables/T1_stations.csv[0].latitude_deg,Both & High & 37 & 33 & 27 & 24 & Yes \\
+tables/T2.tex,21,33,0,19,results/stage2/results.json.primary.n.high,Both & High & 37 & 33 & 27 & 24 & Yes \\
+tables/T2.tex,21,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,Both & High & 37 & 33 & 27 & 24 & Yes \\
+tables/T2.tex,21,24,0,7,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.silam.ci95[1] (x100),Both & High & 37 & 33 & 27 & 24 & Yes \\
+tables/T2.tex,22,38,0,17,results/stage2/results.json.primary.n.low,Both & Low & 38 & 38 & 33 & 33 & Yes \\
+tables/T2.tex,22,38,0,17,results/stage2/results.json.primary.n.low,Both & Low & 38 & 38 & 33 & 33 & Yes \\
+tables/T2.tex,22,33,0,19,results/stage2/results.json.primary.n.high,Both & Low & 38 & 38 & 33 & 33 & Yes \\
+tables/T2.tex,22,33,0,19,results/stage2/results.json.primary.n.high,Both & Low & 38 & 38 & 33 & 33 & Yes \\
+tables/T2.tex,23,94,0,11,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[1].coverage (x100),Both & Intermediate & 94 & 94 & 49 & 49 & No \\
+tables/T2.tex,23,94,0,11,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[1].coverage (x100),Both & Intermediate & 94 & 94 & 49 & 49 & No \\
+tables/T2.tex,23,49,0,3,results/tables/T1_stations.csv[6].high_f_dust_days,Both & Intermediate & 94 & 94 & 49 & 49 & No \\
+tables/T2.tex,23,49,0,3,results/tables/T1_stations.csv[6].high_f_dust_days,Both & Intermediate & 94 & 94 & 49 & 49 & No \\
+tables/T2.tex,25,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,31,0,5,results/stage2/results.json.secondary.window7.n.low,"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,33,0,19,results/stage2/results.json.primary.n.high,"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,38,0,17,results/stage2/results.json.primary.n.low,"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,31,0,5,results/stage2/results.json.secondary.window7.n.low,"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,8,0,17,results/stage2/results.json.secondary.window7.ci90[1],"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T2.tex,25,11,0,14,results/short_window/results.json.strata_counts[0].episodes,"Counts of dust-day samples from the chemistry sample table, by station and f stratum (high f { } 0.4, low f { } 0.2). A sample enters the contrast whe"
+tables/T3.tex,6,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T3.tex,6,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T3.tex,10,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T3.tex,10,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T3.tex,15,31,0,5,results/stage2/results.json.secondary.window7.n.low,"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,15,33,0,19,results/stage2/results.json.primary.n.high,"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,15,38,0,17,results/stage2/results.json.primary.n.low,"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,15,-0.15,2,5,results/stage2/results.json.primary.delta,"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,15,-2.63,2,9,results/stage2/results.json.primary.ci90[0],"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,15,2.27,2,9,results/stage2/results.json.primary.ci90[1],"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,15,-3.11,2,3,results/stage2/results.json.primary.ci95[0],"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,15,2.74,2,3,results/stage2/results.json.primary.ci95[1],"Chemistry & Primary (p50, 31 d) & 33 / 38 & -0.15 & -2.63; 2.27 & -3.11; 2.74 & equivalence \\"
+tables/T3.tex,16,30,0,11,results/stage2/results.json.warm_season.n.high,Chemistry & April--September & 30 / 26 & 1.81 & -0.36; 4.09 & -0.79; 4.53 & equivalence \\
+tables/T3.tex,16,26,0,14,results/stage2/results.json.warm_season.n.low,Chemistry & April--September & 30 / 26 & 1.81 & -0.36; 4.09 & -0.79; 4.53 & equivalence \\
+tables/T3.tex,16,1.81,2,5,results/stage2/results.json.warm_season.delta,Chemistry & April--September & 30 / 26 & 1.81 & -0.36; 4.09 & -0.79; 4.53 & equivalence \\
+tables/T3.tex,16,-0.36,2,8,results/stage2/results.json.warm_season.ci90[0],Chemistry & April--September & 30 / 26 & 1.81 & -0.36; 4.09 & -0.79; 4.53 & equivalence \\
+tables/T3.tex,16,4.09,2,3,results/stage2/results.json.warm_season.ci90[1],Chemistry & April--September & 30 / 26 & 1.81 & -0.36; 4.09 & -0.79; 4.53 & equivalence \\
+tables/T3.tex,16,-0.79,2,12,results/stage2/results.json.warm_season.ci95[0],Chemistry & April--September & 30 / 26 & 1.81 & -0.36; 4.09 & -0.79; 4.53 & equivalence \\
+tables/T3.tex,16,4.53,2,2,results/stage2/results.json.warm_season.ci95[1],Chemistry & April--September & 30 / 26 & 1.81 & -0.36; 4.09 & -0.79; 4.53 & equivalence \\
+tables/T3.tex,17,33,0,19,results/stage2/results.json.primary.n.high,Chemistry & Month-adjusted & 33 / 38 & 1.71 & -0.65; 4.84 & -1.07; 5.50 & equivalence \\
+tables/T3.tex,17,38,0,17,results/stage2/results.json.primary.n.low,Chemistry & Month-adjusted & 33 / 38 & 1.71 & -0.65; 4.84 & -1.07; 5.50 & equivalence \\
+tables/T3.tex,17,1.71,2,3,results/stage2/results.json.month_adjusted.delta,Chemistry & Month-adjusted & 33 / 38 & 1.71 & -0.65; 4.84 & -1.07; 5.50 & equivalence \\
+tables/T3.tex,17,-0.65,2,4,results/stage2/results.json.month_adjusted.ci90[0],Chemistry & Month-adjusted & 33 / 38 & 1.71 & -0.65; 4.84 & -1.07; 5.50 & equivalence \\
+tables/T3.tex,17,4.84,2,2,results/stage2/results.json.month_adjusted.ci90[1],Chemistry & Month-adjusted & 33 / 38 & 1.71 & -0.65; 4.84 & -1.07; 5.50 & equivalence \\
+tables/T3.tex,17,-1.07,2,2,results/stage2/results.json.month_adjusted.ci95[0],Chemistry & Month-adjusted & 33 / 38 & 1.71 & -0.65; 4.84 & -1.07; 5.50 & equivalence \\
+tables/T3.tex,17,5.50,2,2,results/stage2/results.json.month_adjusted.ci95[1],Chemistry & Month-adjusted & 33 / 38 & 1.71 & -0.65; 4.84 & -1.07; 5.50 & equivalence \\
+tables/T3.tex,18,23,0,21,results/stage2/results.json.secondary.montseny_only.n.high,Chemistry & Montseny only & 23 / 29 & 0.36 & -2.38; 2.97 & -2.95; 3.48 & equivalence \\
+tables/T3.tex,18,29,0,20,results/stage2/results.json.secondary.montseny_only.n.low,Chemistry & Montseny only & 23 / 29 & 0.36 & -2.38; 2.97 & -2.95; 3.48 & equivalence \\
+tables/T3.tex,18,0.36,2,8,results/stage2/results.json.warm_season.ci90[0],Chemistry & Montseny only & 23 / 29 & 0.36 & -2.38; 2.97 & -2.95; 3.48 & equivalence \\
+tables/T3.tex,18,-2.38,2,6,results/stage2/results.json.secondary.montseny_only.ci90[0],Chemistry & Montseny only & 23 / 29 & 0.36 & -2.38; 2.97 & -2.95; 3.48 & equivalence \\
+tables/T3.tex,18,2.97,2,4,results/stage2/results.json.secondary.montseny_only.ci90[1],Chemistry & Montseny only & 23 / 29 & 0.36 & -2.38; 2.97 & -2.95; 3.48 & equivalence \\
+tables/T3.tex,18,-2.95,2,2,results/stage2/results.json.secondary.montseny_only.ci95[0],Chemistry & Montseny only & 23 / 29 & 0.36 & -2.38; 2.97 & -2.95; 3.48 & equivalence \\
+tables/T3.tex,18,3.48,2,4,results/stage2/results.json.secondary.montseny_only.ci95[1],Chemistry & Montseny only & 23 / 29 & 0.36 & -2.38; 2.97 & -2.95; 3.48 & equivalence \\
+tables/T3.tex,19,33,0,19,results/stage2/results.json.primary.n.high,Chemistry & p40 & 33 / 38 & -0.65 & -3.09; 1.73 & -3.55; 2.21 & equivalence \\
+tables/T3.tex,19,38,0,17,results/stage2/results.json.primary.n.low,Chemistry & p40 & 33 / 38 & -0.65 & -3.09; 1.73 & -3.55; 2.21 & equivalence \\
+tables/T3.tex,19,-0.65,2,4,results/stage2/results.json.month_adjusted.ci90[0],Chemistry & p40 & 33 / 38 & -0.65 & -3.09; 1.73 & -3.55; 2.21 & equivalence \\
+tables/T3.tex,19,-3.09,2,9,results/stage2/results.json.secondary.q40.ci90[0],Chemistry & p40 & 33 / 38 & -0.65 & -3.09; 1.73 & -3.55; 2.21 & equivalence \\
+tables/T3.tex,19,1.73,2,9,results/stage2/results.json.secondary.q40.ci90[1],Chemistry & p40 & 33 / 38 & -0.65 & -3.09; 1.73 & -3.55; 2.21 & equivalence \\
+tables/T3.tex,19,-3.55,2,2,results/stage2/results.json.secondary.q40.ci95[0],Chemistry & p40 & 33 / 38 & -0.65 & -3.09; 1.73 & -3.55; 2.21 & equivalence \\
+tables/T3.tex,19,2.21,2,13,results/stage2/results.json.secondary.q40.ci95[1],Chemistry & p40 & 33 / 38 & -0.65 & -3.09; 1.73 & -3.55; 2.21 & equivalence \\
+tables/T3.tex,20,33,0,19,results/stage2/results.json.primary.n.high,Chemistry & p30 & 33 / 38 & -0.89 & -3.22; 1.40 & -3.71; 1.87 & equivalence \\
+tables/T3.tex,20,38,0,17,results/stage2/results.json.primary.n.low,Chemistry & p30 & 33 / 38 & -0.89 & -3.22; 1.40 & -3.71; 1.87 & equivalence \\
+tables/T3.tex,20,-0.89,2,6,results/stage2/results.json.secondary.q30.delta,Chemistry & p30 & 33 / 38 & -0.89 & -3.22; 1.40 & -3.71; 1.87 & equivalence \\
+tables/T3.tex,20,-3.22,2,2,results/stage2/results.json.secondary.q30.ci90[0],Chemistry & p30 & 33 / 38 & -0.89 & -3.22; 1.40 & -3.71; 1.87 & equivalence \\
+tables/T3.tex,20,1.40,2,6,results/stage2/results.json.secondary.q30.ci90[1],Chemistry & p30 & 33 / 38 & -0.89 & -3.22; 1.40 & -3.71; 1.87 & equivalence \\
+tables/T3.tex,20,-3.71,2,2,results/stage2/results.json.secondary.q30.ci95[0],Chemistry & p30 & 33 / 38 & -0.89 & -3.22; 1.40 & -3.71; 1.87 & equivalence \\
+tables/T3.tex,20,1.87,2,5,results/stage2/results.json.secondary.q30.ci95[1],Chemistry & p30 & 33 / 38 & -0.89 & -3.22; 1.40 & -3.71; 1.87 & equivalence \\
+tables/T3.tex,21,7,0,18,results/short_window/results.json.strata_counts[1].episodes,Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,21,13,0,10,results/stage2/results.json.secondary.window7.n.high,Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,21,31,0,5,results/stage2/results.json.secondary.window7.n.low,Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,21,4.35,2,2,results/stage2/results.json.secondary.window7.delta,Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,21,0.67,2,3,results/stage2/results.json.secondary.window7.ci90[0],Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,21,8.22,2,2,results/stage2/results.json.secondary.window7.ci90[1],Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,21,-0.06,2,3,results/stage2/results.json.secondary.window7.ci95[0],Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,21,9.05,2,4,results/stage2/results.json.secondary.window7.ci95[1],Chemistry & 7-day window & 13 / 31 & 4.35 & 0.67; 8.22 & -0.06; 9.05 & inconclusive \\
+tables/T3.tex,22,33,0,19,results/stage2/results.json.primary.n.high,Chemistry & Alternative chemical reference & 33 / 38 & 0.72 & -1.60; 3.00 & -2.04; 3.48 & equivalence \\
+tables/T3.tex,22,38,0,17,results/stage2/results.json.primary.n.low,Chemistry & Alternative chemical reference & 33 / 38 & 0.72 & -1.60; 3.00 & -2.04; 3.48 & equivalence \\
+tables/T3.tex,22,0.72,2,6,results/stage2/results.json.secondary.alt_reference.delta,Chemistry & Alternative chemical reference & 33 / 38 & 0.72 & -1.60; 3.00 & -2.04; 3.48 & equivalence \\
+tables/T3.tex,22,-1.60,2,6,results/stage2/results.json.secondary.alt_reference.ci90[0],Chemistry & Alternative chemical reference & 33 / 38 & 0.72 & -1.60; 3.00 & -2.04; 3.48 & equivalence \\
+tables/T3.tex,22,3.00,2,13,results/stage2/results.json.secondary.alt_reference.ci90[1],Chemistry & Alternative chemical reference & 33 / 38 & 0.72 & -1.60; 3.00 & -2.04; 3.48 & equivalence \\
+tables/T3.tex,22,-2.04,2,4,results/stage2/results.json.secondary.alt_reference.ci95[0],Chemistry & Alternative chemical reference & 33 / 38 & 0.72 & -1.60; 3.00 & -2.04; 3.48 & equivalence \\
+tables/T3.tex,22,3.48,2,4,results/stage2/results.json.secondary.montseny_only.ci95[1],Chemistry & Alternative chemical reference & 33 / 38 & 0.72 & -1.60; 3.00 & -2.04; 3.48 & equivalence \\
+tables/T3.tex,24,-0.35,2,9,results/stage2/results.json.secondary.slope_e_vs_f,{ } in {} per dust day. Slope of e on f (secondary; station fixed effects): -0.35~ {} per unit of f (f ranges from 0 to 1).
+tables/T3.tex,24,0,0,789,results/stage2/results.json.primary.delta,{ } in {} per dust day. Slope of e on f (secondary; station fixed effects): -0.35~ {} per unit of f (f ranges from 0 to 1).
+tables/T3.tex,24,1,0,234,results/stage2/results.json.secondary.q30.ci90[1],{ } in {} per dust day. Slope of e on f (secondary; station fixed effects): -0.35~ {} per unit of f (f ranges from 0 to 1).
+tables/T3.tex,25,9999,0,2,results/stage2/results.json.month_adjusted.valid_boot,Month-adjusted: 9999 valid bootstrap replicates (10 000 elsewhere).
+tables/T3.tex,25,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,Month-adjusted: 9999 valid bootstrap replicates (10 000 elsewhere).
+tables/T3.tex,25,000,0,789,results/stage2/results.json.primary.delta,Month-adjusted: 9999 valid bootstrap replicates (10 000 elsewhere).
+tables/T4.tex,4,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,{CAMS contrasts at seven and 27 stations.} \\
+tables/T4.tex,6,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T4.tex,6,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T4.tex,10,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T4.tex,10,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),{Group} & {Contrast} & {n high / low} & { { }} & {90\% CI} & {95\% CI} & {Category} \\
+tables/T4.tex,15,7,0,18,results/short_window/results.json.strata_counts[1].episodes,"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,860,0,14,results/stage3/results.json.models.emep.primary.n.low,"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,-0.80,2,11,results/stage3/results.json.models.emep.primary.delta,"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,-1.99,2,9,results/stage3/results.json.models.emep.primary.ci90[0],"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,0.35,2,9,results/stage2/results.json.secondary.slope_e_vs_f,"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,-2.21,2,13,results/stage2/results.json.secondary.q40.ci95[1],"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,15,0.59,2,4,results/stage3/results.json.models.emep.primary.ci95[1],"CAMS 7 stations --- EMEP & Primary (p50, 31 d) & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\"
+tables/T4.tex,16,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,16,835,0,2,results/stage3/results.json.models.emep.warm_season.n.high,CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,16,408,0,2,results/stage3/results.json.models.emep.warm_season.n.low,CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,16,-0.86,2,5,results/stage3/results.json.models.emep.warm_season.delta,CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,16,-1.98,2,4,results/stage3/results.json.models.emep.warm_season.ci90[0],CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,16,0.20,2,5,results/stage3/results.json.models.emep.warm_season.ci90[1],CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,16,-2.21,2,13,results/stage2/results.json.secondary.q40.ci95[1],CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,16,0.42,2,5,results/stage3/results.json.models.emep.warm_season.ci95[1],CAMS 7 stations --- EMEP & April--September & 835 / 408 & -0.86 & -1.98; 0.20 & -2.21; 0.42 & equivalence \\
+tables/T4.tex,17,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,17,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,17,860,0,14,results/stage3/results.json.models.emep.primary.n.low,CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,17,-0.28,2,4,results/stage3/results.json.models.emep.month_adjusted.delta,CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,17,-1.50,2,6,results/stage3/results.json.models.emep.month_adjusted.ci90[0],CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,17,0.88,2,6,results/stage3/results.json.models.emep.month_adjusted.ci90[1],CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,17,-1.73,2,9,results/stage2/results.json.secondary.q40.ci90[1],CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,17,1.11,2,13,results/stage3/results.json.models.emep.month_adjusted.ci95[1],CAMS 7 stations --- EMEP & Month-adjusted & 1429 / 860 & -0.28 & -1.50; 0.88 & -1.73; 1.11 & equivalence \\
+tables/T4.tex,18,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,860,0,14,results/stage3/results.json.models.emep.primary.n.low,CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,-0.80,2,11,results/stage3/results.json.models.emep.primary.delta,CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,-1.99,2,9,results/stage3/results.json.models.emep.primary.ci90[0],CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,0.35,2,9,results/stage2/results.json.secondary.slope_e_vs_f,CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,-2.21,2,13,results/stage2/results.json.secondary.q40.ci95[1],CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,18,0.59,2,4,results/stage3/results.json.models.emep.primary.ci95[1],CAMS 7 stations --- EMEP & Excluding modelled dust {>} PM$_{10}$ & 1429 / 860 & -0.80 & -1.99; 0.35 & -2.21; 0.59 & equivalence \\
+tables/T4.tex,19,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,19,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,19,860,0,14,results/stage3/results.json.models.emep.primary.n.low,CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,19,-0.83,2,4,results/stage3/results.json.models.emep.q40.delta,CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,19,-2.04,2,4,results/stage2/results.json.secondary.alt_reference.ci95[0],CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,19,0.34,2,3,results/stage3/results.json.models.emep.q40.ci90[1],CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,19,-2.26,2,2,results/stage3/results.json.models.emep.q40.ci95[0],CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,19,0.57,2,6,results/stage3/results.json.models.emep.q40.ci95[1],CAMS 7 stations --- EMEP & p40 & 1429 / 860 & -0.83 & -2.04; 0.34 & -2.26; 0.57 & equivalence \\
+tables/T4.tex,20,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,20,1429,0,14,results/stage3/results.json.models.emep.primary.n.high,CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,20,860,0,14,results/stage3/results.json.models.emep.primary.n.low,CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,20,-0.93,2,8,results/stage3/results.json.models.emep.q30.delta,CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,20,-2.15,2,2,results/stage3/results.json.models.emep.q30.ci90[0],CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,20,0.25,2,4,results/stage3/results.json.models.emep.q30.ci90[1],CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,20,-2.38,2,6,results/stage2/results.json.secondary.montseny_only.ci90[0],CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,20,0.48,2,4,results/stage3/results.json.models.emep.q30.ci95[1],CAMS 7 stations --- EMEP & p30 & 1429 / 860 & -0.93 & -2.15; 0.25 & -2.38; 0.48 & equivalence \\
+tables/T4.tex,21,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,584,0,2,results/stage3/results.json.models.emep.window7.n.high,CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,820,0,2,results/stage3/results.json.models.emep.window7.n.low,CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,-1.81,2,5,results/stage2/results.json.warm_season.delta,CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,-2.88,2,2,results/stage3/results.json.models.emep.window7.ci90[0],CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,-0.80,2,11,results/stage3/results.json.models.emep.primary.delta,CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,-3.12,2,4,results/stage3/results.json.models.emep.window7.ci95[0],CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,21,-0.62,2,6,results/stage3/results.json.models.emep.window7.ci95[1],CAMS 7 stations --- EMEP & 7-day window & 584 / 820 & -1.81 & -2.88; -0.80 & -3.12; -0.62 & small effect \\
+tables/T4.tex,22,7,0,18,results/short_window/results.json.strata_counts[1].episodes,"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,1733,0,12,results/stage3/results.json.models.chimere.primary.n.high,"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,648,0,11,results/stage3/results.json.models.chimere.primary.n.low,"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,-4.81,2,8,results/stage3/results.json.models.chimere.primary.delta,"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,-6.91,2,2,results/stage3/results.json.models.chimere.primary.ci90[0],"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,-2.83,2,2,results/stage3/results.json.models.chimere.primary.ci90[1],"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,-7.38,2,2,results/stage3/results.json.models.chimere.primary.ci95[0],"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,22,-2.46,2,2,results/stage3/results.json.models.chimere.primary.ci95[1],"CAMS 7 stations --- CHIMERE & Primary (p50, 31 d) & 1733 / 648 & -4.81 & -6.91; -2.83 & -7.38; -2.46 & inconclusive \\"
+tables/T4.tex,23,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,23,1344,0,2,results/stage3/results.json.models.chimere.warm_season.n.high,CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,23,289,0,7,results/stage3/results.json.models.chimere.warm_season.n.low,CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,23,-2.82,2,4,results/stage3/results.json.models.chimere.warm_season.delta,CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,23,-4.41,2,3,results/stage3/results.json.models.chimere.warm_season.ci90[0],CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,23,-1.09,2,4,results/stage3/results.json.models.chimere.warm_season.ci90[1],CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,23,-4.71,2,3,results/stage3/results.json.models.chimere.warm_season.ci95[0],CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,23,-0.71,2,4,results/stage3/results.json.models.chimere.warm_season.ci95[1],CAMS 7 stations --- CHIMERE & April--September & 1344 / 289 & -2.82 & -4.41; -1.09 & -4.71; -0.71 & small effect \\
+tables/T4.tex,24,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,24,1733,0,12,results/stage3/results.json.models.chimere.primary.n.high,CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,24,648,0,11,results/stage3/results.json.models.chimere.primary.n.low,CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,24,-1.85,2,5,results/stage3/results.json.models.chimere.month_adjusted.delta,CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,24,-3.67,2,4,results/stage3/results.json.models.chimere.month_adjusted.ci90[0],CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,24,0.39,2,4,results/stage3/results.json.models.chimere.month_adjusted.ci90[1],CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,24,-4.07,2,2,results/stage3/results.json.models.chimere.month_adjusted.ci95[0],CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,24,0.79,2,12,results/stage2/results.json.warm_season.ci95[0],CAMS 7 stations --- CHIMERE & Month-adjusted & 1733 / 648 & -1.85 & -3.67; 0.39 & -4.07; 0.79 & equivalence \\
+tables/T4.tex,25,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,1675,0,3,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.n.high,CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,643,0,3,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.n.low,CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,-4.11,2,3,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.delta,CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,-6.11,2,2,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.ci90[0],CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,-2.21,2,13,results/stage2/results.json.secondary.q40.ci95[1],CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,-6.54,2,3,results/stage3/results.json.models.chimere.excl_dust_gt_pm10.ci95[0],CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,25,-1.87,2,5,results/stage2/results.json.secondary.q30.ci95[1],CAMS 7 stations --- CHIMERE & Excluding modelled dust {>} PM$_{10}$ & 1675 / 643 & -4.11 & -6.11; -2.21 & -6.54; -1.87 & inconclusive \\
+tables/T4.tex,26,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,26,1733,0,12,results/stage3/results.json.models.chimere.primary.n.high,CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,26,648,0,11,results/stage3/results.json.models.chimere.primary.n.low,CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,26,-5.14,2,2,results/stage3/results.json.models.chimere.q40.delta,CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,26,-7.28,2,2,results/stage3/results.json.models.chimere.q40.ci90[0],CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,26,-3.08,2,2,results/stage3/results.json.models.chimere.q40.ci90[1],CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,26,-7.74,2,2,results/stage3/results.json.models.chimere.q40.ci95[0],CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,26,-2.70,2,2,results/stage3/results.json.models.chimere.q40.ci95[1],CAMS 7 stations --- CHIMERE & p40 & 1733 / 648 & -5.14 & -7.28; -3.08 & -7.74; -2.70 & relevant effect \\
+tables/T4.tex,27,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,27,1733,0,12,results/stage3/results.json.models.chimere.primary.n.high,CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,27,648,0,11,results/stage3/results.json.models.chimere.primary.n.low,CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,27,-5.41,2,2,results/stage3/results.json.models.chimere.q30.delta,CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,27,-7.62,2,2,results/stage3/results.json.models.chimere.q30.ci90[0],CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,27,-3.32,2,3,results/stage3/results.json.models.chimere.q30.ci90[1],CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,27,-8.08,2,2,results/stage3/results.json.models.chimere.q30.ci95[0],CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,27,-2.93,2,2,results/stage3/results.json.models.chimere.q30.ci95[1],CAMS 7 stations --- CHIMERE & p30 & 1733 / 648 & -5.41 & -7.62; -3.32 & -8.08; -2.93 & relevant effect \\
+tables/T4.tex,28,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,613,0,2,results/stage3/results.json.models.chimere.window7.n.high,CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,603,0,2,results/stage3/results.json.models.chimere.window7.n.low,CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,-5.16,2,3,results/stage3/results.json.models.chimere.window7.delta,CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,-7.33,2,2,results/stage3/results.json.models.chimere.window7.ci90[0],CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,-3.15,2,2,results/stage3/results.json.models.chimere.window7.ci90[1],CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,-7.80,2,3,results/stage3/results.json.models.chimere.window7.ci95[0],CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,28,-2.82,2,4,results/stage3/results.json.models.chimere.warm_season.delta,CAMS 7 stations --- CHIMERE & 7-day window & 613 / 603 & -5.16 & -7.33; -3.15 & -7.80; -2.82 & relevant effect \\
+tables/T4.tex,29,7,0,18,results/short_window/results.json.strata_counts[1].episodes,"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,1793,0,11,results/stage3/results.json.models.silam.primary.n.high,"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,769,0,11,results/stage3/results.json.models.silam.primary.n.low,"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,-3.92,2,8,results/stage3/results.json.models.silam.primary.delta,"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,-7.12,2,2,results/stage3/results.json.models.silam.primary.ci90[0],"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,-0.81,2,8,results/stage3/results.json.models.silam.primary.ci90[1],"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,-7.81,2,2,results/stage3/results.json.models.silam.primary.ci95[0],"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,29,-0.13,2,4,results/stage3/results.json.models.silam.primary.ci95[1],"CAMS 7 stations --- SILAM & Primary (p50, 31 d) & 1793 / 769 & -3.92 & -7.12; -0.81 & -7.81; -0.13 & inconclusive \\"
+tables/T4.tex,30,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,30,1323,0,2,results/stage3/results.json.models.silam.warm_season.n.high,CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,30,346,0,14,results/stage3/results.json.models.silam.warm_season.n.low,CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,30,-3.62,2,4,results/stage3/results.json.models.silam.warm_season.delta,CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,30,-7.70,2,2,results/stage3/results.json.models.silam.warm_season.ci90[0],CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,30,-0.10,2,4,results/stage3/results.json.models.silam.warm_season.ci90[1],CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,30,-8.67,2,3,results/stage3/results.json.models.silam.warm_season.ci95[0],CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,30,0.50,2,7,results/stage3/results.json.models.silam.warm_season.ci95[1],CAMS 7 stations --- SILAM & April--September & 1323 / 346 & -3.62 & -7.70; -0.10 & -8.67; 0.50 & inconclusive \\
+tables/T4.tex,31,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,31,1793,0,11,results/stage3/results.json.models.silam.primary.n.high,CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,31,769,0,11,results/stage3/results.json.models.silam.primary.n.low,CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,31,-1.90,2,5,results/stage3/results.json.models.silam.month_adjusted.delta,CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,31,-5.09,2,5,results/stage3/results.json.models.silam.month_adjusted.ci90[0],CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,31,2.08,2,3,results/stage3/results.json.models.silam.month_adjusted.ci90[1],CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,31,-5.67,2,2,results/stage3/results.json.models.silam.month_adjusted.ci95[0],CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,31,3.01,2,2,results/stage3/results.json.models.silam.month_adjusted.ci95[1],CAMS 7 stations --- SILAM & Month-adjusted & 1793 / 769 & -1.90 & -5.09; 2.08 & -5.67; 3.01 & inconclusive \\
+tables/T4.tex,32,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,1535,0,3,results/stage3/results.json.models.silam.excl_dust_gt_pm10.n.high,CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,705,0,3,results/stage3/results.json.models.silam.excl_dust_gt_pm10.n.low,CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,-1.18,2,2,results/stage3/results.json.models.silam.excl_dust_gt_pm10.delta,CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,-3.30,2,4,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci90[0],CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,1.44,2,5,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci90[1],CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,-3.68,2,4,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci95[0],CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,32,2.11,2,3,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci95[1],CAMS 7 stations --- SILAM & Excluding modelled dust {>} PM$_{10}$ & 1535 / 705 & -1.18 & -3.30; 1.44 & -3.68; 2.11 & equivalence \\
+tables/T4.tex,33,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,33,1793,0,11,results/stage3/results.json.models.silam.primary.n.high,CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,33,769,0,11,results/stage3/results.json.models.silam.primary.n.low,CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,33,-4.14,2,2,results/stage3/results.json.models.silam.q40.delta,CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,33,-7.35,2,2,results/stage3/results.json.models.silam.q40.ci90[0],CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,33,-1.01,2,2,results/stage3/results.json.models.silam.q40.ci90[1],CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,33,-8.05,2,2,results/stage3/results.json.models.silam.q40.ci95[0],CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,33,-0.32,2,4,results/stage3/results.json.models.silam.q40.ci95[1],CAMS 7 stations --- SILAM & p40 & 1793 / 769 & -4.14 & -7.35; -1.01 & -8.05; -0.32 & inconclusive \\
+tables/T4.tex,34,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,34,1793,0,11,results/stage3/results.json.models.silam.primary.n.high,CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,34,769,0,11,results/stage3/results.json.models.silam.primary.n.low,CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,34,-4.34,2,2,results/stage3/results.json.models.silam.q30.delta,CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,34,-7.55,2,2,results/stage3/results.json.models.silam.q30.ci90[0],CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,34,-1.23,2,8,results/stage3/results.json.models.silam.q30.ci90[1],CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,34,-8.23,2,2,results/stage3/results.json.models.silam.q30.ci95[0],CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,34,-0.52,2,2,results/stage3/results.json.models.silam.q30.ci95[1],CAMS 7 stations --- SILAM & p30 & 1793 / 769 & -4.34 & -7.55; -1.23 & -8.23; -0.52 & inconclusive \\
+tables/T4.tex,35,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,639,0,2,results/stage3/results.json.models.silam.window7.n.high,CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,707,0,2,results/stage3/results.json.models.silam.window7.n.low,CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,-2.19,2,3,results/stage3/results.json.models.silam.window7.delta,CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,-4.86,2,2,results/stage3/results.json.models.silam.window7.ci90[0],CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,1.13,2,2,results/stage3/results.json.models.silam.window7.ci90[1],CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,-5.35,2,3,results/stage3/results.json.models.silam.window7.ci95[0],CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,35,1.94,2,2,results/stage3/results.json.models.silam.window7.ci95[1],CAMS 7 stations --- SILAM & 7-day window & 639 / 707 & -2.19 & -4.86; 1.13 & -5.35; 1.94 & equivalence \\
+tables/T4.tex,36,7,0,18,results/short_window/results.json.strata_counts[1].episodes,"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,1760,0,11,results/stage3/results.json.models.lotos.primary.n.high,"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,751,0,11,results/stage3/results.json.models.lotos.primary.n.low,"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,-1.11,2,13,results/stage3/results.json.models.emep.month_adjusted.ci95[1],"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,-1.85,2,5,results/stage3/results.json.models.chimere.month_adjusted.delta,"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,-0.46,2,7,results/stage3/results.json.models.lotos.primary.ci90[1],"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,-1.99,2,9,results/stage3/results.json.models.emep.primary.ci90[0],"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,36,-0.33,2,6,results/stage3/results.json.models.lotos.primary.ci95[1],"CAMS 7 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 1760 / 751 & -1.11 & -1.85; -0.46 & -1.99; -0.33 & small effect \\"
+tables/T4.tex,37,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,37,1250,0,2,results/stage3/results.json.models.lotos.warm_season.n.high,CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,37,294,0,2,results/stage3/results.json.models.lotos.warm_season.n.low,CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,37,-0.49,2,4,results/stage3/results.json.models.lotos.warm_season.delta,CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,37,-1.44,2,5,results/stage3/results.json.models.silam.excl_dust_gt_pm10.ci90[1],CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,37,0.33,2,6,results/stage3/results.json.models.lotos.primary.ci95[1],CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,37,-1.65,2,9,results/stage3/results.json.models.lotos.warm_season.ci95[0],CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,37,0.47,2,3,results/stage3/results.json.models.lotos.warm_season.ci95[1],CAMS 7 stations --- LOTOS-EUROS & April--September & 1250 / 294 & -0.49 & -1.44; 0.33 & -1.65; 0.47 & equivalence \\
+tables/T4.tex,38,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,38,1760,0,11,results/stage3/results.json.models.lotos.primary.n.high,CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,38,751,0,11,results/stage3/results.json.models.lotos.primary.n.low,CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,38,-1.10,2,3,results/stage3/results.json.models.lotos.month_adjusted.delta,CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,38,-2.20,2,2,results/stage3/results.json.models.lotos.month_adjusted.ci90[0],CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,38,-0.45,2,5,results/stage3/results.json.models.lotos.month_adjusted.ci90[1],CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,38,-2.41,2,2,results/stage3/results.json.models.lotos.month_adjusted.ci95[0],CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,38,-0.33,2,6,results/stage3/results.json.models.lotos.primary.ci95[1],CAMS 7 stations --- LOTOS-EUROS & Month-adjusted & 1760 / 751 & -1.10 & -2.20; -0.45 & -2.41; -0.33 & small effect \\
+tables/T4.tex,39,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,1705,0,3,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.n.high,CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,741,0,3,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.n.low,CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,-0.79,2,12,results/stage2/results.json.warm_season.ci95[0],CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,-1.37,2,2,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.ci90[0],CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,-0.25,2,4,results/stage3/results.json.models.emep.q30.ci90[1],CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,-1.48,2,3,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.ci95[0],CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,39,-0.14,2,6,results/stage3/results.json.models.lotos.excl_dust_gt_pm10.ci95[1],CAMS 7 stations --- LOTOS-EUROS & Excluding modelled dust {>} PM$_{10}$ & 1705 / 741 & -0.79 & -1.37; -0.25 & -1.48; -0.14 & small effect \\
+tables/T4.tex,40,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,40,1760,0,11,results/stage3/results.json.models.lotos.primary.n.high,CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,40,751,0,11,results/stage3/results.json.models.lotos.primary.n.low,CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,40,-1.27,2,3,results/stage3/results.json.models.lotos.q40.delta,CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,40,-1.99,2,9,results/stage3/results.json.models.emep.primary.ci90[0],CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,40,-0.61,2,4,results/stage3/results.json.models.lotos.q40.ci90[1],CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,40,-2.13,2,2,results/stage3/results.json.models.lotos.q40.ci95[0],CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,40,-0.48,2,4,results/stage3/results.json.models.emep.q30.ci95[1],CAMS 7 stations --- LOTOS-EUROS & p40 & 1760 / 751 & -1.27 & -1.99; -0.61 & -2.13; -0.48 & small effect \\
+tables/T4.tex,41,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,41,1760,0,11,results/stage3/results.json.models.lotos.primary.n.high,CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,41,751,0,11,results/stage3/results.json.models.lotos.primary.n.low,CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,41,-1.32,2,3,results/stage3/results.json.models.lotos.q30.delta,CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,41,-2.03,2,3,results/stage3/results.json.models.lotos.q30.ci90[0],CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,41,-0.66,2,9,results/stage3/results.json.models.lotos.q30.ci90[1],CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,41,-2.17,2,3,results/stage3/results.json.models.lotos.q30.ci95[0],CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,41,-0.54,2,3,results/stage3/results.json.models.lotos.q30.ci95[1],CAMS 7 stations --- LOTOS-EUROS & p30 & 1760 / 751 & -1.32 & -2.03; -0.66 & -2.17; -0.54 & small effect \\
+tables/T4.tex,42,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,7,0,18,results/short_window/results.json.strata_counts[1].episodes,CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,581,0,2,results/stage3/results.json.models.lotos.window7.n.high,CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,689,0,2,results/stage3/results.json.models.lotos.window7.n.low,CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,-0.73,2,3,results/stage3/results.json.models.lotos.window7.delta,CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,-1.42,2,3,results/stage3/results.json.models.lotos.window7.ci90[0],CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,-0.09,2,6,results/stage3/results.json.models.lotos.window7.ci90[1],CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,-1.54,2,12,results/stage3/results.json.models.lotos.window7.ci95[0],CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,42,0.04,2,8,results/stage3/results.json.models.lotos.window7.ci95[1],CAMS 7 stations --- LOTOS-EUROS & 7-day window & 581 / 689 & -0.73 & -1.42; -0.09 & -1.54; 0.04 & equivalence \\
+tables/T4.tex,43,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,3461,0,2,results/stage3/results.json.sensitivity_27.models.emep.primary.n.high,"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,3579,0,2,results/stage3/results.json.sensitivity_27.models.emep.primary.n.low,"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,0.01,2,5,results/stage3/results.json.sensitivity_27.models.emep.primary.delta,"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,-1.34,2,7,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[10],"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,1.40,2,6,results/stage2/results.json.secondary.q30.ci90[1],"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,-1.56,2,7,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[35],"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,43,1.69,2,9,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[0],"CAMS 27 stations --- EMEP & Primary (p50, 31 d) & 3461 / 3579 & 0.01 & -1.34; 1.40 & -1.56; 1.69 & equivalence \\"
+tables/T4.tex,44,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,CAMS 27 stations --- EMEP & April--September & 1924 / 1729 & -1.53 & -2.30; -0.66 & -2.44; -0.49 & small effect \\
+tables/T4.tex,44,1729,0,2,results/stage3/results.json.sensitivity_27.models.emep.warm_season.n.low,CAMS 27 stations --- EMEP & April--September & 1924 / 1729 & -1.53 & -2.30; -0.66 & -2.44; -0.49 & small effect \\
+tables/T4.tex,44,-1.53,2,4,results/stage3/results.json.sensitivities.oracle_10pct.lotos.deltas[30],CAMS 27 stations --- EMEP & April--September & 1924 / 1729 & -1.53 & -2.30; -0.66 & -2.44; -0.49 & small effect \\
+tables/T4.tex,44,-2.30,2,4,results/stage3/results.json.sensitivity_27.models.emep.warm_season.ci90[0],CAMS 27 stations --- EMEP & April--September & 1924 / 1729 & -1.53 & -2.30; -0.66 & -2.44; -0.49 & small effect \\
+tables/T4.tex,44,-0.66,2,9,results/stage3/results.json.models.lotos.q30.ci90[1],CAMS 27 stations --- EMEP & April--September & 1924 / 1729 & -1.53 & -2.30; -0.66 & -2.44; -0.49 & small effect \\
+tables/T4.tex,44,-2.44,2,2,results/stage3/results.json.sensitivity_27.models.emep.warm_season.ci95[0],CAMS 27 stations --- EMEP & April--September & 1924 / 1729 & -1.53 & -2.30; -0.66 & -2.44; -0.49 & small effect \\
+tables/T4.tex,44,-0.49,2,4,results/stage3/results.json.models.lotos.warm_season.delta,CAMS 27 stations --- EMEP & April--September & 1924 / 1729 & -1.53 & -2.30; -0.66 & -2.44; -0.49 & small effect \\
+tables/T4.tex,45,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,4606,0,2,results/stage3/results.json.sensitivity_27.models.chimere.primary.n.high,"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,2879,0,2,results/stage3/results.json.sensitivity_27.models.chimere.primary.n.low,"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,-3.59,2,3,results/stage3/results.json.sensitivity_27.models.chimere.primary.delta,"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,-5.92,2,2,results/stage3/results.json.sensitivity_27.models.chimere.primary.ci90[0],"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,-1.34,2,7,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[10],"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,-6.35,2,2,results/stage3/results.json.sensitivity_27.models.chimere.primary.ci95[0],"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,45,-0.90,2,10,results/stage3/results.json.provenance.min_valid_share,"CAMS 27 stations --- CHIMERE & Primary (p50, 31 d) & 4606 / 2879 & -3.59 & -5.92; -1.34 & -6.35; -0.90 & inconclusive \\"
+tables/T4.tex,46,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,46,3320,0,2,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.n.high,CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,46,1386,0,2,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.n.low,CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,46,-2.90,2,3,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.delta,CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,46,-4.69,2,2,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.ci90[0],CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,46,-1.15,2,4,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.ci90[1],CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,46,-5.05,2,2,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.ci95[0],CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,46,-0.85,2,5,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.ci95[1],CAMS 27 stations --- CHIMERE & April--September & 3320 / 1386 & -2.90 & -4.69; -1.15 & -5.05; -0.85 & small effect \\
+tables/T4.tex,47,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,4183,0,2,results/stage3/results.json.sensitivity_27.models.silam.primary.n.high,"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,3348,0,2,results/stage3/results.json.sensitivity_27.models.silam.primary.n.low,"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,-1.23,2,8,results/stage3/results.json.models.silam.q30.ci90[1],"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,-4.02,2,2,results/stage3/results.json.sensitivity_27.models.silam.primary.ci90[0],"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,1.68,2,6,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[24],"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,-4.50,2,3,results/stage3/results.json.sensitivity_27.models.silam.primary.ci95[0],"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,47,2.40,2,3,results/stage3/results.json.models.emep.slope_e_vs_f,"CAMS 27 stations --- SILAM & Primary (p50, 31 d) & 4183 / 3348 & -1.23 & -4.02; 1.68 & -4.50; 2.40 & equivalence \\"
+tables/T4.tex,48,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,48,2700,0,11,results/stage3/results.json.sensitivity_27.n_stations (x100),CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,48,1721,0,2,results/stage3/results.json.sensitivity_27.models.silam.warm_season.n.low,CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,48,-1.74,2,4,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[38],CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,48,-5.27,2,2,results/stage3/results.json.sensitivity_27.models.silam.warm_season.ci90[0],CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,48,1.49,2,6,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[4],CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,48,-5.94,2,2,results/stage3/results.json.sensitivity_27.models.silam.warm_season.ci95[0],CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,48,2.14,2,2,results/stage3/results.json.sensitivity_27.models.silam.warm_season.ci95[1],CAMS 27 stations --- SILAM & April--September & 2700 / 1721 & -1.74 & -5.27; 1.49 & -5.94; 2.14 & inconclusive \\
+tables/T4.tex,49,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,31,0,5,results/stage2/results.json.secondary.window7.n.low,"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,3899,0,2,results/stage3/results.json.sensitivity_27.models.lotos.primary.n.high,"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,3300,0,19,results/stage2/results.json.primary.n.high (x100),"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,-0.75,2,3,results/stage3/results.json.sensitivity_27.models.lotos.primary.delta,"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,-1.38,2,3,results/stage3/results.json.sensitivities.oracle_10pct.emep.deltas[18],"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,-0.19,2,3,results/stage3/results.json.sensitivity_27.models.lotos.primary.ci90[1],"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,-1.51,2,7,results/stage3/results.json.sensitivities.fixed_thresholds.2.0.lotos.ci90[0],"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,49,-0.09,2,6,results/stage3/results.json.models.lotos.window7.ci90[1],"CAMS 27 stations --- LOTOS-EUROS & Primary (p50, 31 d) & 3899 / 3300 & -0.75 & -1.38; -0.19 & -1.51; -0.09 & small effect \\"
+tables/T4.tex,50,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,50,2428,0,2,results/stage3/results.json.sensitivity_27.models.lotos.warm_season.n.high,CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,50,1604,0,2,results/stage3/results.json.sensitivity_27.models.lotos.warm_season.n.low,CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,50,-0.21,2,4,results/stage3/results.json.sensitivity_27.models.lotos.warm_season.delta,CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,50,-1.00,2,27,results/stage3/results.json.sensitivity_27.models.lotos.warm_season.ci90[0],CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,50,0.50,2,7,results/stage3/results.json.models.silam.warm_season.ci95[1],CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,50,-1.15,2,4,results/stage3/results.json.sensitivity_27.models.chimere.warm_season.ci90[1],CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,50,0.64,2,4,results/stage3/results.json.sensitivities.fixed_thresholds.5.0.lotos.ci95[1],CAMS 27 stations --- LOTOS-EUROS & April--September & 2428 / 1604 & -0.21 & -1.00; 0.50 & -1.15; 0.64 & equivalence \\
+tables/T4.tex,52,5,0,23,results/stage2/results.json.warm_season.ci95[1],{ } in {} per dust day. Cross-model robustness required the same sign and {| | 5}~ {} per dust day in at least three of four models. The criterion was
+figures/F1.tex,4,2,0,80,results/stage2/results.json.primary.ci90[1],[Spanish monitoring stations and official dust-day frequency]{Spanish monitoring stations and official dust-day frequency. The seven stations are plot
+figures/F2.tex,4,30,0,11,results/stage2/results.json.warm_season.n.high,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,14,0,14,results/stage3/results.json.sensitivities.decomposition.chimere.high.t_perc (x100),[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,15,0,11,results/short_window/results.json.strata_counts[2].episodes_diapason,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,15,0,11,results/short_window/results.json.strata_counts[2].episodes_diapason,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,31,0,5,results/stage2/results.json.secondary.window7.n.low,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,15,0,11,results/short_window/results.json.strata_counts[2].episodes_diapason,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,15,0,11,results/short_window/results.json.strata_counts[2].episodes_diapason,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,20,0,7,results/stage3/results.json.models.emep.warm_season.ci90[1] (x100),[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,2,0,80,results/stage2/results.json.primary.ci90[1],[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F2.tex,4,3,0,39,results/stage2/results.json.primary.ci95[1],[Window definitions and daily error]{Window definitions and daily error for the evaluated net dust load estimator. The p40 procedure described for the
+figures/F3.tex,4,31,0,5,results/stage2/results.json.secondary.window7.n.low,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,30,0,11,results/stage2/results.json.warm_season.n.high,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,165,0,1,"samples.csv:samples with finite e_q50_w31, all strata",[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,33,0,19,results/stage2/results.json.primary.n.high,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,38,0,17,results/stage2/results.json.primary.n.low,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,94,0,11,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[1].coverage (x100),[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,0.613,3,2,samples.csv:max f in primary-contrast samples MSY,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,0.621,3,1,samples.csv:max f in primary-contrast samples MSC,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,31,0,5,results/stage2/results.json.secondary.window7.n.low,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F3.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Error of the evaluated estimator versus dust-day fraction]{Error of the p50 estimator with a centred 31-day window versus the dust-day fraction f in 
+figures/F4.tex,4,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,5,0,23,results/stage2/results.json.warm_season.ci95[1],[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,31,0,5,results/stage2/results.json.secondary.window7.n.low,[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,30,0,11,results/stage2/results.json.warm_season.n.high,[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,90,0,8,results/stage3/results.json.provenance.min_valid_share (x100),[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,5,0,23,results/stage2/results.json.warm_season.ci95[1],[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,95,0,20,results/c4/escenarios_enmienda_fila69/scenarios.json.Víznar.A.years[4].coverage (x100),[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,5,0,23,results/stage2/results.json.warm_season.ci95[1],[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,"9,999",0,2,results/stage2/results.json.month_adjusted.valid_boot,[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,"10,000",0,119,results/stage2/results.json.primary.valid_boot,[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F4.tex,4,27,0,10,results/stage3/results.json.sensitivity_27.n_stations,[Difference in mean error between high and low dust-day fractions]{Difference in mean net dust load error between high and low dust-day fractions. Err
+figures/F5.tex,4,0.4,1,23,results/stage2/results.json.secondary.montseny_only.delta,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,0.2,1,12,results/stage3/results.json.models.emep.warm_season.ci90[1],[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,31,0,5,results/stage2/results.json.secondary.window7.n.low,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,10,0,23,results/short_window/results.json.strata_counts[0].episodes_with_background,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,0.01,2,5,results/stage3/results.json.sensitivity_27.models.emep.primary.delta,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,14.4,1,1,results/tables/S3_dust_exceeds_pm10.csv[4].percent_of_n_primary_excluded,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,8.3,1,2,results/ti_viability/results.json.backgrounds.MSC.Fe.months[8].median (x100),[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,3.92,2,8,results/stage3/results.json.models.silam.primary.delta,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
+figures/F5.tex,4,1.18,2,2,results/stage3/results.json.models.silam.excl_dust_gt_pm10.delta,[Decomposition of the primary CAMS contrasts]{Decomposition of { } for the four CAMS models in the primary seven-station analysis. { } is the station-
