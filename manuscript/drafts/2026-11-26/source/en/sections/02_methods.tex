@@ -283,13 +283,22 @@ excluded and not set to zero. This is a selection on the net load itself and
 is not interpreted as an alternative estimator. Samples without a background,
 or excluded in this variant, leave the contrast but remain in the bootstrap as
 episodes that can be drawn without contributing a sample, as in every frozen
-contrast. \chk{validar con Fede el tratamiento de conglomerados vac\'{\i}os en el bootstrap (DECISIONES, fila 85).}
+contrast.
 
-The anchoring of the background to the episode was settled through personal
-communication from F.~Barnaba (30 November 2026).
-\chk{Fede: pegar la redacci\'on exacta de la fila 82 de DECISIONES para esta atribuci\'on. No afirmo nada sobre ISPRA m\'as all\'a de ``to my knowledge''.}
-The minimum of two observations and the handling of lost episodes are our
-operational definitions. This is our own implementation, and we have not
+The anchoring of the background to the episode follows personal communication
+from F.~Barnaba (30 November 2026). According to this communication, DIAPASON
+gives all days of an episode a single background computed from the three
+calendar days before its start and the three after its end, requires at least
+two valid non-dust observations, which may all lie on one side, and computes
+the percentile with the MATLAB function \texttt{prctile}. She also indicated
+that the same rule was applied to the 2006--2012 analysis published in 2022 and,
+to her knowledge, is the rule of the operational programme of ISPRA. When
+observed PM$_{10}$ falls below the estimated background, the procedure is
+considered to have failed and the day is not counted as affected by dust; this
+motivates the ``DIAPASON-faithful'' variant. The communication does not say
+whether DIAPASON widens the window when fewer than two non-dust days are
+available, so the treatment of lost episodes is our own operational definition.
+This is our own implementation, and we have not
 verified that it reproduces the code of \citet{barnaba2017dustguidelines} or
 that of ARPA Lazio. The code reproduced the frozen $\Delta$ and 90\% interval
 of the primary contrast exactly before the short-window variants were computed.
