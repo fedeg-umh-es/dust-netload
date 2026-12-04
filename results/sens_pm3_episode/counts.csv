@@ -1,0 +1,7 @@
+station,stratum,samples_total,samples_without_background,episodes_without_background,samples_excluded_diapason
+MSC,high,14,1,1,2
+MSC,low,9,0,0,1
+MSC,mid,41,0,0,6
+MSY,high,23,0,0,1
+MSY,low,29,2,2,11
+MSY,mid,53,0,0,6
