@@ -26,7 +26,7 @@ Estado del repositorio al auditar: HEAD `e0870c5` (main, 2 commits por delante d
   Los números que la capa B no empareja con su fuente propia son constantes del protocolo (0,4; 0,2; 20; 31; 90 %; 95 %), "SHA-256" leído como 256,
   los 2,35 y 0,23 de la nota de T1 (fuente real: `audits/2026-11-20_montseny_coordinate`, comprobada en la capa C) y el 14,4 % de Resultados
   (derivado de `stage3/results.json`, comprobado en la capa C).
-- **Métodos:** coherente con el código y DECISIONES; cuatro puntos de redacción por corregir (`coherencia_metodos.md`).
+- **Métodos:** coherente con el código y DECISIONES; cuatro puntos de redacción (`coherencia_metodos.md`): tres corregidos el 4-12 y uno solo anotado.
 - **Compilación LaTeX:** NO COMPROBADA. El entorno de esta auditoría no tiene `elsarticle.cls`; los PDF del 26-11 son anteriores a la integración de la ventana corta.
 
 ## Reproducir

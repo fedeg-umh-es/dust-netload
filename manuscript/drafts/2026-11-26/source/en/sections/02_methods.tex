@@ -93,6 +93,8 @@ reanalysis nor discard models.
 
 \subsection{Moving-percentile method}
 % Fuente: protocolo l.45-46; analysis_real.py l.39-40, 85-93; fila 64.
+% 99.65 % y 79 %: fila 63 (c) y validation_external/data_availability_dust_netload.md; sin salida versionada
+% en el repositorio (auditoria audits/2026-12-03_preenvio_manuscrito, coherencia_metodos.md, punto 4).
 On each day, the regional background is the $q$-th percentile of PM$_{10}$ on
 the non-dust days of a centred 31-day window (15 days before and 15 after). The
 net dust load is PM$_{10}$ minus this background and is computed on dust days
@@ -226,8 +228,10 @@ for all stations and models, which preserves the dependence between models
 that the robustness criterion compares. An episode that crosses a month
 boundary is split between blocks, which may underestimate the dependence
 slightly. All analyses use 10\,000 replicates, percentile intervals and seed
-20261015; a contrast is declared non-estimable when fewer than 90\,\% of the
-replicates are valid.
+20261015. In the modelled and short-window analyses a contrast is declared
+non-estimable when fewer than 90\,\% of the replicates are valid; this check
+was not coded in the observed-data analysis, where every contrast had at least
+9\,999 valid replicates.
 
 Each contrast is classified by the first of the following rules that holds,
 with a margin of \SI{5}{\ugm}:
@@ -242,8 +246,9 @@ with a margin of \SI{5}{\ugm}:
   \item \emph{inconclusive}: none of the above.
 \end{enumerate}
 In observed data, a dependence on $f$ is claimed only if the primary contrast
-and the April--September contrast are both classified as a relevant effect or
-both as a small effect. In the modelled setting, the effect is considered
+and the April--September contrast fall in the same category of the rules above
+and that category is a relevant effect or a small effect; equivalence in both
+supports robustness over the observed range of $f$, not a dependence. In the modelled setting, the effect is considered
 robust if $\Delta$ has the same sign and $|\Delta| \geq$ \SI{5}{\ugm} in at
 least three of the four models; otherwise it is reported as model-dependent,
 and the conclusion rests on the observed data.
@@ -358,11 +363,16 @@ The analysis protocol was committed and tagged (\texttt{protocol-v1.0},
 15~October~2026) before any error was computed, and the analysis code for the
 observed and modelled settings was tagged separately
 (\texttt{analysis-real-v1.0} and \texttt{analysis-modeled-v1.0}) before being
-run. Clarifications to the protocol, two amendments (the external validation
-and the short-window analysis) and one deviation (the implementation
-differences in the moving-percentile method) were recorded with their dates
-before the corresponding computations. One pre-specified descriptive analysis,
-the dispersion of $Q_q$ as a function of the number of non-dust days, was not
+run. Clarifications to the protocol and three amendments (the external
+validation, the short-window analysis and the temporal scope of one regulatory
+scenario, C4-B) were recorded with their dates before the corresponding
+computations. Four deviations were also recorded: the ensemble and MONARCH
+were not used (recorded before the modelled analysis was run); the scope of
+the regulatory scenarios was defined after the main results were known and
+before they were computed; the implementation differences in the
+moving-percentile method were identified and recorded after the observed-data
+analysis had been run; and one pre-specified descriptive analysis, the
+dispersion of $Q_q$ as a function of the number of non-dust days, was not
 performed. The observed-data results were
 reproduced from the frozen code. The reanalysis download records the SHA-256
 hash of every processed file. The protocol, code and frozen results are

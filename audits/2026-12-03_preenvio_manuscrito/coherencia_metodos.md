@@ -21,7 +21,10 @@ No es una decisión adoptada: mandan DECISIONES, el protocolo y los resultados c
 
 ## A corregir en la redacción (ninguno cambia un resultado)
 
-1. **Reproducibilidad dice "una desviación".** DECISIONES registra tres: ventana, redondeo y truncamiento (fila 64); ensemble y MONARCH no usados (desviación 4, fila 46); dispersión de Q_q no ejecutada (fila 65). Las tres aparecen en el texto, pero el párrafo de reproducibilidad solo cuenta una.
+Estado (4-12-2026): los puntos 1 a 3 están corregidos en `02_methods.tex` EN y ES (commit local posterior a `942ae02`); el punto 4 solo tiene anotada la fuente en un comentario LaTeX y sigue sin salida versionada.
+
+
+1. **Reproducibilidad dice "una desviación" y "dos enmiendas".** Tras leer las filas 61 a 69 de DECISIONES el recuento por título es de tres enmiendas (61 validación externa, 62 ventana corta, 69 alcance temporal de C4-B) y cuatro desviaciones (la 4 de la fila 46, ensemble y MONARCH; la 64, ventana, redondeo y truncamiento, registrada el 18-11 tras ejecutar la etapa 2; la 65, dispersión de Q_q no ejecutada; la 68, alcance de C4, definido con los resultados principales ya conocidos y antes de calcular C4). La primera versión de esta nota decía tres desviaciones por no haber leído las filas 67 a 69. El recuento depende de los títulos de la hoja.
 2. **Salvaguarda del 90 % de réplicas válidas.** Métodos la aplica a "todos los análisis". Está en el código de CAMS (fila 46, aclaración 2) y en `analysis/short_window.py`; `analysis_real.py` no la contiene. No afecta a los resultados: mínimo de réplicas válidas, 9 999 en los 8 contrastes de la etapa 2 y 10 000 en los 48 de la etapa 3.
 3. **Regla de dependencia de f.** El protocolo (línea 86) dice "misma categoría de decisión"; Métodos dice "ambos efecto relevante o ambos efecto pequeño". La tabla del protocolo (líneas 90 y 91) sostiene esa lectura, y la fila 42 registra que ambos contrastes cayeron en equivalencia sin afirmar dependencia. Conviene anclar la frase a esa tabla.
 4. **99,65 % y 79 % de reproducción del fondo oficial en Montseny.** Constan en la fila 63 (c) y en `validation_external/data_availability_dust_netload.md`, no en un script ni en una salida versionada del repositorio.
@@ -29,7 +32,7 @@ No es una decisión adoptada: mandan DECISIONES, el protocolo y los resultados c
 ## NO COMPROBADO
 
 - Fuentes primarias del procedimiento oficial (30 días, redondeo a entero, mínimo 0): se apoya en las filas 63 y 64, no en la Comisión Europea 2011 ni en Querol 2013.
-- Filas 67 a 85 de DECISIONES (incluido el recuento de "dos enmiendas" que da Métodos).
+- Filas 70 a 85 de DECISIONES (se leyeron los títulos de la 67 a la 90 y el contenido de las filas 68 y 69).
 - `analysis_modeled.py` (bootstrap por meses y "mismas extracciones").
 - Versión ES, Introducción, Discusión y declaraciones.
 - "Private Git repository" en Reproducibilidad: depende de la decisión sobre repositorio público (`PENDIENTE.md`, punto 6) y de que `b854999` conste en `origin/main`.
