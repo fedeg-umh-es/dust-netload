@@ -1,0 +1,25 @@
+OK  | sha256 pipeline.py: obtenido b3c3ed4ef1ca849b1363b547f9c7c7245f36e3c9a5397735fb36df8717aa0324 | esperado b3c3ed4ef1ca849b1363b547f9c7c7245f36e3c9a5397735fb36df8717aa0324
+OK  | sha256 parse_levante.py: obtenido d03e1a95fe538c0222b73edb144a534c39b94902d7357652537d51093c20d6e1 | esperado d03e1a95fe538c0222b73edb144a534c39b94902d7357652537d51093c20d6e1
+OK  | sha256 pm10_diario_el_pinos_2013_2025.csv: obtenido 9a82362058aa33bbc340d24656f1c7cc7aeafe2870e0da87acf1871ee194d4fb | esperado 9a82362058aa33bbc340d24656f1c7cc7aeafe2870e0da87acf1871ee194d4fb
+OK  | sha256 dias_africanos_levante_2015_2024.csv: obtenido d24edf2219e435c25c83ad3a734d8268a974c6055f468f89021b17cbbbf3c39e | esperado d24edf2219e435c25c83ad3a734d8268a974c6055f468f89021b17cbbbf3c39e
+OK  | días comunes EEA-Querol 2013-2016: obtenido 1333 | esperado 1333
+OK  | diferencia máxima EEA-Querol (µg/m3): obtenido 0.0 | esperado 0.0
+OK  | PERC40 El Pinós: días comparables: obtenido 2534 | esperado 2534
+OK  | PERC40 El Pinós: días idénticos: obtenido 2534 | esperado 2534
+OK  | días con polvo 2013-2016 (PM10 sin valor SIN NAF): obtenido 298 | esperado 298
+OK  | PERC40 idéntico en días con polvo: obtenido 298 | esperado 298
+OK  | polvo neto idéntico a Querol: obtenido 286 | esperado 286
+OK  | días con diferencia: obtenido ['2015-09-03', '2016-07-03', '2016-07-04', '2016-07-05', '2016-07-07', '2016-07-08', '2016-07-09', '2016-07-10', '2016-07-11', '2016-07-12', '2016-10-17', '2016-10-18'] | esperado ['2015-09-03', '2016-07-03', '2016-07-04', '2016-07-05', '2016-07-07', '2016-07-08', '2016-07-09', '2016-07-10', '2016-07-11', '2016-07-12', '2016-10-17', '2016-10-18']
+OK  | polvo neto de Querol > PM10 (imposible) en días con polvo: obtenido 2 | esperado 2
+OK  | días Levante 2015-2024: obtenido 976 | esperado 976
+OK  | días Levante por año: obtenido [87, 91, 111, 103, 93, 94, 93, 129, 65, 110] | esperado [87, 91, 111, 103, 93, 94, 93, 129, 65, 110]
+OK  | días con polvo y PM10 2015-2016: Querol: obtenido 168 | esperado 168
+OK  | días con polvo y PM10 2015-2016: Levante: obtenido 168 | esperado 168
+OK  | días en común: obtenido 168 | esperado 168
+OK  | polvo neto con calendario Levante idéntico al de Querol (días comunes): obtenido True | esperado True
+INFO | Montseny 30 d (-14/+15): idénticos 5336 de 5355 (99.65 %)
+OK  | Montseny 30 d (-14/+15): días idénticos: obtenido 5336 | esperado 5336
+OK  | Montseny: días comparables: obtenido 5355 | esperado 5355
+INFO | Montseny 31 d centrada: idénticos 4233 de 5355 (79.05 %)
+
+RESULTADO: TODO COINCIDE

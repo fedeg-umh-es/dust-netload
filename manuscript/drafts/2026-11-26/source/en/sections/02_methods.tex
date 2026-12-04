@@ -93,8 +93,7 @@ reanalysis nor discard models.
 
 \subsection{Moving-percentile method}
 % Fuente: protocolo l.45-46; analysis_real.py l.39-40, 85-93; fila 64.
-% 99.65 % y 79 %: fila 63 (c) y validation_external/data_availability_dust_netload.md; sin salida versionada
-% en el repositorio (auditoria audits/2026-12-03_preenvio_manuscrito, coherencia_metodos.md, punto 4).
+% Reproduction: audits/2026-12-03_preenvio_manuscrito/validacion_montseny.txt
 On each day, the regional background is the $q$-th percentile of PM$_{10}$ on
 the non-dust days of a centred 31-day window (15 days before and 15 after). The
 net dust load is PM$_{10}$ minus this background and is computed on dust days
@@ -114,9 +113,10 @@ which we report rather than correct because the code was frozen before
 execution: the official window has 30 days, with the target day in position 15
 (14 days before and 15 after)
 \citep{europeancommission2011naturalsources,querol2013procedimiento}, the official background is rounded to an integer, and negative net
-loads are set to zero. With the official 40th percentile at Montseny, a
-30-day window reproduces 99.65\,\% of the published background values and our
-centred 31-day window 79\,\%; the protocol had anticipated a mean error of
+loads are set to zero. At Montseny, after rounding the 40th percentile to an integer for both windows,
+the 30-day window matched 5,336 of the 5,355 published background values
+(99.65\,\%), and the centred 31-day window matched 4,233 (79.05\,\%).
+The protocol had anticipated a mean error of
 0.2--0.3~\ugm. We therefore evaluate the moving-percentile
 algorithm as implemented here and do not claim to reproduce the official
 procedure exactly.

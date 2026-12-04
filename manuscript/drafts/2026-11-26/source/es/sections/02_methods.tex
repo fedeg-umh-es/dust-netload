@@ -28,7 +28,7 @@ Para cada día, calculamos el fondo regional como el percentil $q$ del PM$_{10}$
 
 \input{figures/F2}
 
-Esta implementación difiere del procedimiento oficial en tres aspectos. Los documentamos porque el código estaba congelado antes de ejecutarlo. La ventana oficial tiene 30 días y sitúa el día evaluado en la posición 15 (14 días antes y 15 después) \citep{europeancommission2011naturalsources,querol2013procedimiento}. El fondo oficial se redondea a un entero y las cargas netas negativas se fijan en cero. En Montseny, con el percentil 40 oficial, la ventana de 30 días reproduce el 99,65\,\% de los valores publicados del fondo y nuestra ventana centrada de 31 días reproduce el 79\,\%. El protocolo había previsto un error medio de 0,2 a 0,3~\ugm. Por tanto, evaluamos el algoritmo del percentil móvil tal como se implementó en este estudio.
+Esta implementación difiere del procedimiento oficial en tres aspectos. Los documentamos porque el código estaba congelado antes de ejecutarlo. La ventana oficial tiene 30 días y sitúa el día evaluado en la posición 15 (14 días antes y 15 después) \citep{europeancommission2011naturalsources,querol2013procedimiento}. El fondo oficial se redondea a un entero y las cargas netas negativas se fijan en cero. En Montseny, tras redondear el percentil 40 a un entero en ambas ventanas, la de 30 días reprodujo 5\,336 de los 5\,355 valores de fondo publicados (99,65\,\%) y la centrada de 31 días reprodujo 4\,233 (79,05\,\%). El protocolo había previsto un error medio de 0,2 a 0,3~\ugm. Por tanto, evaluamos el algoritmo del percentil móvil tal como se implementó en este estudio.
 
 \subsection{Fracción de días con polvo}
 
