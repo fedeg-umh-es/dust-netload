@@ -22,6 +22,7 @@
 \usepackage{microtype}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Federico García Crespi and Marina Alfosea Simón}}
 \setlength{\emergencystretch}{1em}
 % Enable \linenumbers if required by the target journal.
 
@@ -32,7 +33,7 @@
 \newcommand{\chk}[1]{\textcolor{orange}{[CHECK: #1]}}
 \newcommand{\todo}[1]{\textcolor{blue}{[TODO: #1]}}
 
-\myfooter[L]{Reading draft --- 25 November 2026}
+\myfooter[L]{Pre-submission review draft --- 7 December 2026}
 
 \begin{document}
 
@@ -56,34 +57,30 @@ dust-day frequency}
   city={Elche}, country={Spain}}
 
 \begin{abstract}
-The moving-percentile method estimates the daily contribution of African dust
-to PM$_{10}$ by subtracting a background estimated from days without dust.
-When dust days occupy a larger fraction of the background window, fewer
-observations are available to estimate that background. We tested whether the
-mean error of a p50 estimator with a centred 31-day window differed between
-dust days in windows with high ($f \geq 0.4$) and low ($f \leq 0.2$) dust-day
-fractions. We used mineral matter derived from PM$_{10}$ chemical composition at
-Montseny and Montsec as the observational reference. In a separate comparison
-at seven Spanish stations, we used the daily dust concentration from each of
-four Copernicus Atmosphere Monitoring Service (CAMS) reanalysis models as the
-reference for that model.
+The moving-percentile method estimates the daily African dust contribution
+to PM$_{10}$ by subtracting a background derived from days without dust.
+We tested whether the mean signed error of a 50th-percentile estimator
+with a centred 31-day window differed between dust days in windows with
+high ($f \geq 0.4$) and low ($f \leq 0.2$) fractions of dust days. We used
+mineral matter derived from PM$_{10}$ chemistry at Montseny and Montsec
+as the observational reference. At seven Spanish stations, we separately
+used daily modelled dust as the reference within each of four Copernicus
+Atmosphere Monitoring Service (CAMS) reanalyses.
 
-In the chemistry comparison, the station-adjusted high-minus-low difference in
-mean error was $-0.15$~\ugm{} per dust day (90\% confidence interval $-2.63$ to
-$+2.27$), within the prespecified equivalence margin of $\pm 5$~\ugm{} per dust
-day. All four seven-station CAMS estimates were negative, with different
-magnitudes and decision categories. The CAMS comparison did not meet the
-prespecified criterion for robustness across models. In two conditional
-scenarios that transferred the chemistry-based shifts to five Spanish
-stations, the hypothetical change in annual mean contribution stayed
-within $\pm 0.6$~\ugm{} at each station, and the number of eligible days above
-\SI{45}{\ugm} did not change.
+In the chemistry comparison, the station-adjusted high-minus-low
+difference in mean error was $-0.15$~\ugm{} per dust day (90\% confidence
+interval $-2.63$ to $+2.27$), within the prespecified equivalence margin of
+$\pm 5$~\ugm{} per dust day. All four CAMS estimates were negative, with
+different magnitudes and decision categories. The CAMS comparison fell
+below the prespecified cross-model robustness criterion. In conditional
+scenarios at five stations, the tested shifts changed annual mean dust
+contributions by less than \SI{0.6}{\ugm} in magnitude and left the count
+of eligible days exceeding \SI{45}{\ugm} unchanged.
 
-The chemistry evidence supports equivalence of the mean errors between the two
-strata for the evaluated p50 estimator at Montseny and Montsec, over the range
-of dust-day fractions for which errors could be estimated. The conclusion
-concerns the difference in mean error between strata. Absolute bias and the
-performance of the 30-day p40 procedure remain open questions.
+The chemistry result supports equivalence between the two strata at
+Montseny and Montsec within the observed range with estimable errors
+($f$ up to 0.62). Absolute bias and the performance of the 30-day
+Iberian procedure remain open questions.
 \end{abstract}
 
 \begin{keyword}
@@ -99,9 +96,11 @@ background \sep air-quality regulation
 \input{sections/04_discussion}
 \input{sections/05_conclusions}
 \input{sections/06_declarations}
-\input{sections/07_supplement}
+\input{sections/08_ai_declaration}
 
 \bibliographystyle{elsarticle-harv}
 \bibliography{../refs}
+
+\input{sections/07_supplement}
 
 \end{document}

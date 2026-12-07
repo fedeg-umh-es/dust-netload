@@ -21,8 +21,8 @@ matter reconstructed from chemical speciation on dust days at two Spanish
 regional background sites, where dust days are relatively infrequent. In a
 modelled setting, the reference is the surface dust simulated by regional
 chemical transport models, where the dust contribution is known on every day
-and the error can be decomposed into its sources. The planned external validation in Cyprus was not conducted
-(Section~\ref{sec:cyprus}). The question, data, estimand and decision rules
+and the error can be decomposed into its sources. The prespecified Cyprus validation was subject to a dust-day
+classification criterion (Section~\ref{sec:cyprus}). The question, data, estimand and decision rules
 were fixed in an analysis protocol that was committed and tagged in the
 project repository before any error was computed
 (Section~\ref{sec:reproducibility}).
@@ -108,18 +108,16 @@ evaluated estimator and the window used in the Iberian p40 procedure.
 
 \input{figures/F2}
 
-This implementation differs from the official procedure in three respects,
-which we report rather than correct because the code was frozen before
-execution: the official window has 30 days, with the target day in position 15
-(14 days before and 15 after)
-\citep{europeancommission2011naturalsources,querol2013procedimiento}, the official background is rounded to an integer, and negative net
-loads are set to zero. At Montseny, after rounding the 40th percentile to an integer for both windows,
+The Iberian reference procedure uses a 30-day window with the target day
+in position 15 (14 days before and 15 after)
+\citep{europeancommission2011naturalsources,querol2013procedimiento}.
+The frozen implementation uses a centred 31-day window, retains the
+background precision and keeps negative net loads. In the reconstruction
+used for comparison with published values, the p40 background was rounded
+to an integer and negative net loads were set to zero. At Montseny,
 the 30-day window matched 5,336 of the 5,355 published background values
-(99.65\,\%), and the centred 31-day window matched 4,233 (79.05\,\%).
-The protocol had anticipated a mean error of
-0.2--0.3~\ugm. We therefore evaluate the moving-percentile
-algorithm as implemented here and do not claim to reproduce the official
-procedure exactly.
+(99.65\,\%), and the centred 31-day window matched 4,233 (79.05\,\%)
+after integer rounding in both cases.
 
 \subsection{Dust-day fraction}
 % Fuente: protocolo l.45 y codigo (comprobado 19-11-2026).
@@ -313,14 +311,18 @@ separately.
 \subsection{Planned external validation at high dust frequency}
 \label{sec:cyprus}
 External validation at Agia Marina Xyliatou, Cyprus (CY0002R), was planned to
-assess performance under more frequent dust conditions. The design would
-have used a MERRA-2 dust-day flag calibrated against the official flags at
-the seven Spanish stations, with a minimum mean Cohen's kappa of 0.6, and a
-chemical reference based on EBAS measurements
-\citep{torseth2012emep,gelaro2017merra2,cohen1960kappa}. The calibration and
-external validation were not run. Confirmation of the elemental calcium
-measurements needed for a comparable mineral-matter reference remained
-pending.
+assess performance under more frequent dust conditions. We bilinearly
+interpolated hourly MERRA-2 surface dust mass concentrations (DUSMASS in
+M2T1NXAER v5.12.4) to the seven Spanish station coordinates and averaged
+the 24 hourly values in each UTC day \citep{gelaro2017merra2,gmao2015merra2aerosoldata}.
+We classified a day as a dust day when this mean exceeded the threshold.
+Over 2001--2016, we compared these flags with the official flags on days
+with valid PM$_{10}$. We evaluated thresholds from 0.5 to \SI{50}{\ugm}
+in \SI{0.5}{\ugm} steps and selected the lowest threshold maximising the
+unweighted mean of the seven station-level Cohen's kappa values
+\citep{cohen1960kappa}. The protocol amendment required a mean kappa of
+at least 0.60 before applying the threshold and assessing the planned
+chemical comparison in Cyprus.
 
 \subsection{Pre-specified correction}
 % Fuente: protocolo (C3). No se activo: la etapa 2 dio equivalencia.
@@ -376,4 +378,13 @@ dispersion of $Q_q$ as a function of the number of non-dust days, was not
 performed. The observed-data results were
 reproduced from the frozen code. The reanalysis download records the SHA-256
 hash of every processed file. The protocol, code and frozen results are
-archived in the study's private Git repository.
+versioned in the study's Git repository. The Data and code availability
+statement describes access to the study materials.
+
+OpenAI ChatGPT and Codex assisted in writing and revising supporting
+scripts. Codex also ran the exploratory coordinate audit, with exact
+reproduction of the frozen primary contrasts as a prerequisite for
+testing the alternative coordinate. Table~\ref{tab:stations} and
+Figs.~\ref{fig:scheme} and~\ref{fig:stations} were generated with versioned
+scripts that Codex helped prepare and check. The scripts and provenance
+records document the inputs and computational steps.

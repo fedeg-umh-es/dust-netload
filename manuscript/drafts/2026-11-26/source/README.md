@@ -19,5 +19,5 @@ Se compiló cada idioma y se cotejó el texto completo extraído con los PDF arc
 
 ## Revisión de contenido
 
-- Chipre sigue pendiente de la respuesta de Bimenyimana sobre el calcio elemental. El borrador archivado usa el pasado para describir que la validación aún no se había ejecutado. Queda pendiente ajustar esa redacción en la próxima revisión de Métodos y Discusión para expresar el estado abierto.
+- La edición inglesa de preenvío del 7 de diciembre recoge el resultado de la calibración en España. La validación preespecificada de Chipre quedó sin ejecutar al no alcanzarse el mínimo de concordancia de la fila 61. La versión española se conserva como borrador anterior y aún no incorpora este desenlace.
 - Métodos ya recoge las diferencias entre la implementación evaluada y el procedimiento oficial: la longitud y posición de la ventana, el redondeo del fondo a entero y el recorte a cero de cargas netas negativas.
