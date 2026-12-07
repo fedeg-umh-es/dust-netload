@@ -1,0 +1,703 @@
+{
+  "decision_reference": "DECISIONES row 61, 2026-11-11",
+  "scope": "Spain dust-day classification only, with no PM10 subtraction or Cyprus data",
+  "merra2_product": "M2T1NXAER 5.12.4, DUSMASS",
+  "period_utc": [
+    "2001-01-01",
+    "2016-12-31"
+  ],
+  "querol_workbook_sha256": "45ec917871e1ba046cce141c123d1d325c2474a154ac8afbcc0a0bdf22fe74eb",
+  "code_sha256": {
+    "calibrate_merra2_spain.py": "2c8f95b8053d332b799b3c4a3b39d4e9ecab23263e516b43dceb05b1e18b6601",
+    "analysis_real.py": "e995dd3f97045e77acad080c181030023dbf9a9ec53c1504182ea1b4e2d7f4c2",
+    "modeled_loader.py": "60f127fb8ffb2784d40eda0c9662e544438c3738241c085a222814978cfd3366",
+    "modeled_tables.py": "2f022439a9f0358397e3ea74bee4fe0fbb5460870eced09897fac48696f55134"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "xarray": "2026.9.0"
+  },
+  "monthly_inputs_sha256": {
+    "dusmass_spain_200101.nc": "8eb241be3bd02f74f004a1529eeb20f05f2c591ffe82bf8ccf005d6c2b88d06b",
+    "dusmass_spain_200102.nc": "93e41e3e82d323ccf6db109e95ece0c4c35ef66cb0034fe8e732646ecd6d00cd",
+    "dusmass_spain_200103.nc": "8ad4b89483f69a82d3cc22d05480064f9954f9c9cad056e7e5395adaefa02f01",
+    "dusmass_spain_200104.nc": "fa5eaead68e760488fdfffb008cbccaa552dab6b776018564c8be57bf1788d4b",
+    "dusmass_spain_200105.nc": "77e1fd1fba2c9982fe651fe635c7d502ce2c209310f018516966ed9820c0625c",
+    "dusmass_spain_200106.nc": "6189e5c27d455d9ccc216fffce2aaca022dd05f9355d3a69e9415ae2ca1fda95",
+    "dusmass_spain_200107.nc": "e581e065f396071d249ff81f9597e7e05aa8dc617bb7685c1981e1fe3d372e52",
+    "dusmass_spain_200108.nc": "c100b5dce3fd389ce509d23b6b085d7dd901e0fefdaa1965b86c12b52561ab98",
+    "dusmass_spain_200109.nc": "9c7dbf268129d00cd34c783d0ddc7a3e61c49039acfee5e028ccc5ef7ddf0c5a",
+    "dusmass_spain_200110.nc": "542d37d31f76a8de4f73377b6ae2845f034059db6b08220a3f7ec5a483170437",
+    "dusmass_spain_200111.nc": "d51e45a921a78727bc8c1b48cf635598537fd9cb1d05ee933e3a6fd15fcb1383",
+    "dusmass_spain_200112.nc": "0743e1c78496bcc70d909b279b61dda1d837b16d18c6875d9507ea62030232f9",
+    "dusmass_spain_200201.nc": "75aff93215f5be8db1daf0d85ff14ae86827e73bc142dad45238d5f64de4d13d",
+    "dusmass_spain_200202.nc": "65346ae7c72d9bddce43e5b880bdf3d2b8157ea74adca0724612c0b5ce65b7ae",
+    "dusmass_spain_200203.nc": "e30c964735c7d8407a933f66db8b39b03da60c7edef546f0cb96d4bd3fc5e6a2",
+    "dusmass_spain_200204.nc": "36da4f7d91527c6ad0b353465bd34570b1cfffeb32504c90028c7b5bea9a3721",
+    "dusmass_spain_200205.nc": "20370cf795f281a5f40152ab794d0aaab96f684440045b0c404fe51b06a4dbd6",
+    "dusmass_spain_200206.nc": "de4abcbcea173c8d27ee39d437b6a9beefe3cea5ed328cafd04e807ad8d19d98",
+    "dusmass_spain_200207.nc": "208b413d0f6d99ebc837f5ea74ad0c239cc22c8ab14573d24054693371c77f56",
+    "dusmass_spain_200208.nc": "6882c7c62b8c637caa1fb549c41b1449da494770eeba74c6f75823f2da970b44",
+    "dusmass_spain_200209.nc": "b9fd1e89085f6c092772b78623ac716021a88f76914e29c7bbdbd23e4282e844",
+    "dusmass_spain_200210.nc": "105499abdcf845c9a05f42aafc66f3dfa3a5d554ac220fa9a49e0f7dcd171fbb",
+    "dusmass_spain_200211.nc": "245335eb8b9de217923e06879d88303b1d7a238c051ea6b6ebcc958daaf0e07e",
+    "dusmass_spain_200212.nc": "d99dc878ff3b61a33d79455f83fbe5ae3fd11c68c9b6a0b1b197a428b40e478a",
+    "dusmass_spain_200301.nc": "0f43588819c7d32472dab53a81fada8a0bdc6eb4cdbee7f07e48e61b1fc63557",
+    "dusmass_spain_200302.nc": "7f77d9bce977daf5d3d5d54405d2087f70861709ec18a67485f4918af47122ad",
+    "dusmass_spain_200303.nc": "498741bf0eed1032f6e4dc26b7366fe0308ade451395cf3917de46096a85bf4f",
+    "dusmass_spain_200304.nc": "298e10226724383f236c6b1ea01b9422cbf74b8e7f94f47e0a084016bb33560e",
+    "dusmass_spain_200305.nc": "76598b5c041e6fc52b1c657f6f6345d245d8c1c7d9b5fcc32d1d164848bc9bfa",
+    "dusmass_spain_200306.nc": "a478d08ba7c1c3a4502f61b878f050bf1807ea4f254351a803b64138bd2e212a",
+    "dusmass_spain_200307.nc": "eca9d742c969cff85a309cf2a846114ce80aa925166b6824aa13313eb6edb7e4",
+    "dusmass_spain_200308.nc": "d8609a7fbbe5ec94d0909676a772cd17e5bc0d2ddbeb23cb969f8b7c6eaff4f8",
+    "dusmass_spain_200309.nc": "85e4a31657e2144a2c43396a4b5b4bcd8d97c230ec781f908b8d327de1fb0fa9",
+    "dusmass_spain_200310.nc": "45df0b68f49714a0cbe2ff2d97f33d01a451f4ceb5f67c5e7d2cd02056ef7644",
+    "dusmass_spain_200311.nc": "b7585bd2edc1a445e1328acf3f5a45fde9f0104688d3179d1724d1bc7380bcdb",
+    "dusmass_spain_200312.nc": "2d34541baf4ea60b96b40633002b59a8e9c4ef68d519e2b1e8b92630dba90afd",
+    "dusmass_spain_200401.nc": "97c1d3b4cd565e905d7cac4cb296268916be02a706943e32e4c143b6b7677d0a",
+    "dusmass_spain_200402.nc": "88eeb009cf8be4437937ee1e5fd19a7aae04c43adc73cb94705df480dbc6a54e",
+    "dusmass_spain_200403.nc": "e19501189242137b9caa4dcdb0811bfb4df80289c262a5cd7ad113522934ed52",
+    "dusmass_spain_200404.nc": "37454400c7aaa9de38c0c3b60c95c4f2d6ca7f4baec879f133437c1165f772c2",
+    "dusmass_spain_200405.nc": "612c559b6950876d8d80d2d6cd3af4193bfb61f69c7c7d00d7d854eda3e91f44",
+    "dusmass_spain_200406.nc": "3de1f1e85bfa7bd3a02f2bd85aae0a589ac18b5f3df71411afb81c1dba3d8f94",
+    "dusmass_spain_200407.nc": "0a8ba47527cd744287cd2cf29793acb192bcbb85e058b24a99038685357d9413",
+    "dusmass_spain_200408.nc": "cd761c8a806297e503f2b4df427719b38d6aae858ca1e07dd34dd5217a6f9745",
+    "dusmass_spain_200409.nc": "f29a51365f8bf87eb07a073be62c4e5611d43f860f6d201ae8e7128b21547cc5",
+    "dusmass_spain_200410.nc": "f510b60315a5f2264ec191c40c0243363f607e3dce52d692d83c03f4c0d372b2",
+    "dusmass_spain_200411.nc": "68f7190a8ac086f335a45560ea3e1e54491c6691faa7a23f3fc106ea50d235aa",
+    "dusmass_spain_200412.nc": "75e5f4c9ed1dc565c7ba66ded49a0a44f954d576c32408b9070552c8a2268948",
+    "dusmass_spain_200501.nc": "7970bf741c2535fadc6e920c522a053d1c0b4a4511e89e8e3a9c48252169b969",
+    "dusmass_spain_200502.nc": "885e2831ea940c54fec81d3c1bcc32853c14e65a122bbe68439402476e041bce",
+    "dusmass_spain_200503.nc": "1d83fbb141258c3613e8dc070f244f519606aaba3600e733d7ff4746263d3ee0",
+    "dusmass_spain_200504.nc": "ea161090ccab6261a02ba9fcf0837579234137e672e9498d6d629953b80eb157",
+    "dusmass_spain_200505.nc": "451e856ffb0b2eb5a467b29ac3ba6d771cfa92038dfc5ceaab0cfb8a3297850e",
+    "dusmass_spain_200506.nc": "2e5b9b4b308fb42605a1883aebbc10506a5517b69777600c9b1bef2eaccaf772",
+    "dusmass_spain_200507.nc": "0f57e7460d5414e4e4ee44c31d2df9d5a4ffd04b8316f5ce195ba94cfca47faa",
+    "dusmass_spain_200508.nc": "996aef2dea7f0bdc4bdd19fd39d80c874b5f8b7d0cb0ed387df970e545a81470",
+    "dusmass_spain_200509.nc": "8dfbd7169f4c4fb34cd332e674ff7d34fd645a864469ac486b026996f07bf5f6",
+    "dusmass_spain_200510.nc": "62710b81011ad44c26ffcbc25914b461a1d19a9ccaf2428da2b9a24d06a9209f",
+    "dusmass_spain_200511.nc": "680bdaaed532390b0610dbe0c9e8c148e929096c24637ce5005f94813b3d19ef",
+    "dusmass_spain_200512.nc": "fa963c635f62ee77580286e705fabf142cdb1b3b3e4b55b97ce34caa32705a2e",
+    "dusmass_spain_200601.nc": "ea512f880d43fafa964af7a354da4201ea16a53c579ec07b744acf40991525b8",
+    "dusmass_spain_200602.nc": "672cb0d2a6e2a73f277953efa30e805537c45755ca6a67203f43b6316d3466b9",
+    "dusmass_spain_200603.nc": "485a5de3f1da4f708e3eea45a55ac8a13fa47ff7fab7f922766a13639d6a6bd3",
+    "dusmass_spain_200604.nc": "76e73f5f276bd89ab772bc1e57993ff3b032315c5317c452451fc04a0c8517c8",
+    "dusmass_spain_200605.nc": "0f36dcd693b9f1c537e5e40c42150c497f5bf9f7fcf51a2f606dbb5bc611bf22",
+    "dusmass_spain_200606.nc": "64e104e19e106e54fafb52159e58b73dc3e45fe67ea09d4068b8b66ba3972f2e",
+    "dusmass_spain_200607.nc": "79699d2b68c1116bd200bb4a6105f601753027a4e51a1c3b936b47b790087a7f",
+    "dusmass_spain_200608.nc": "01968b93589435667807f04e9737f82321694095237b3aeec5e09d8e3786d01e",
+    "dusmass_spain_200609.nc": "d0efce65a2b2f45734220e0af9cfd8e29d27adf51d0ddd9568a84434c7d4b382",
+    "dusmass_spain_200610.nc": "aa1b120b506b9164e98b18a37fddcd5335a84fecd97f64c923b10f73383eae09",
+    "dusmass_spain_200611.nc": "0774f0a9af43da3cad1e7721d2a8d8aabf02157526690336399c73ecd3605542",
+    "dusmass_spain_200612.nc": "a8922fa49ef04476646612c1c8dea22d22ce68d74ca34b809bf36ebf1e9a68c5",
+    "dusmass_spain_200701.nc": "d726b1251134ebe7908fdc992fd5dbe3f3bf9511dbe422292c89fa9c0634772a",
+    "dusmass_spain_200702.nc": "2e4d9fc564d9d3b96c0cfe8b5dfa1777ef94a136e3a9abd8fc6eb9b3513e04b7",
+    "dusmass_spain_200703.nc": "1d997125a4f53e235d126404e6a2745c7ed691d48669f67190917be7a8d2c635",
+    "dusmass_spain_200704.nc": "b11940cf551d54ab44473aa15ab3a5da4cb87d9cc2c9f9a884717b428ba56aca",
+    "dusmass_spain_200705.nc": "d707064cf810086600654bb90ae38749d19f190039fb0fca3c35762b22c6edb9",
+    "dusmass_spain_200706.nc": "ad7e91d77b9a88af6b31ea3e76978858ca8c51cc5a5488478c4c2867e3f080c8",
+    "dusmass_spain_200707.nc": "34df9d261616e9e9a5ae682830f7dd6e84314ce636354e6706ae6deb347c9c1f",
+    "dusmass_spain_200708.nc": "f6a66ca4600480fdcec63b9cca2a866816a02a2bb53d3d63cf891db56e66741a",
+    "dusmass_spain_200709.nc": "177dc40514f90353a9ca3485a42a9908c51608ede3a7efbe4d8867d7624e4ffc",
+    "dusmass_spain_200710.nc": "2c9cf9912abcbb6606af721434d2921afd3bb402807cd7c5dff0e646285da620",
+    "dusmass_spain_200711.nc": "99d47bda9a64f7ea73cd7ca4b53b258f55021ae13b5cc0a89f9f179a6efff839",
+    "dusmass_spain_200712.nc": "39aa38b7ce6da5fa7a0b179f4390e9229ced1bbaba07aa13b69b1d6290fb31a1",
+    "dusmass_spain_200801.nc": "a8deb4ba8c6918b94ef3a792b555399c8a2e0be9c4e9b9f90c073a57f843d1f6",
+    "dusmass_spain_200802.nc": "5ea225a3d15d2ba5389fb0f507fa56b8eedff33f8a8b616aedf3a4ccc6c0d472",
+    "dusmass_spain_200803.nc": "0551ba1d7c205805247337a42e8b2d71f4f73a4f09a10bd214b068c3f632cb93",
+    "dusmass_spain_200804.nc": "f4b72e626c50460230fbf7f2376d18eb2087004949ddafea448121ba3eaace40",
+    "dusmass_spain_200805.nc": "c005da0954be80112135e0ee48c77261d9dc86ed3d85e9d9d8f8a0d0e6ee6226",
+    "dusmass_spain_200806.nc": "0becbbc93f9364f49d978102ccc05ce27759c5850e6e70d562212aa5c6c29f4e",
+    "dusmass_spain_200807.nc": "d73803d86ddbb9e9ae8edbd9d3ff6f1c9a5809bc0fdca9d16f15f9121b0dc03a",
+    "dusmass_spain_200808.nc": "16ea5fc070d41cec5b11e2214f1baebec9c776ea334d39096e383ae7640ea367",
+    "dusmass_spain_200809.nc": "4185f2905483010b6fca7093c20ca44c6c78cb03652eeaa9ca91f1e8fbba0c72",
+    "dusmass_spain_200810.nc": "62cce97d17c9ce5d7312e52c3f37fcd36a287e7a01a3eff42a22861080d9ead0",
+    "dusmass_spain_200811.nc": "4ba3831b8e6776473f916f693ceb14f1b2d8f42a611594f5f3637f003b80b9c3",
+    "dusmass_spain_200812.nc": "e7328e644baea25e55e297b3157b84907f004dbf0fcafcc0bce0ace0501ba152",
+    "dusmass_spain_200901.nc": "f115da69e0c4c32288bb59f01bd6ad2c4523023cb33674db59151166017ded84",
+    "dusmass_spain_200902.nc": "36bfb9c18065ee017484c770bc19b8edf4bc082db7424e8bc27253fece0cdfb6",
+    "dusmass_spain_200903.nc": "995d9a9c4db9e780633312ed9a9bb2b3cb02b95e8f896f9629699d689a5092fc",
+    "dusmass_spain_200904.nc": "5d7afedc29b3d7cef92a0823892e19610c8136521fee832cb5dcbe3aa5b93859",
+    "dusmass_spain_200905.nc": "619464d5f163f3e199381118d475c724f8d801c36b8aa30c1bceae620f8b56a9",
+    "dusmass_spain_200906.nc": "c071f5f7d54b92f8a4cb241509c0a54bea809d1bc63e84e28ee8cddfa0e4a55a",
+    "dusmass_spain_200907.nc": "d1cfb949aebe8a74198ea3a76871276c0ef9c3c8febb7e54633a972f52f884da",
+    "dusmass_spain_200908.nc": "234975e3c9d1d45c9e7b82e9e1fb37211f86c23c39d9bd7c13dea48071310fc9",
+    "dusmass_spain_200909.nc": "6e9566e98ed4980a45afa896692b156073ea1b70e4cb05f0c6feda42ce103c08",
+    "dusmass_spain_200910.nc": "9ada50c0630c9bae7f3a1b12de4ef70c9f28b79169ab86a2040c356590306039",
+    "dusmass_spain_200911.nc": "26a6ee2820cf075a52464af959e99a5b49f45024c831178e3c66454137e47cc6",
+    "dusmass_spain_200912.nc": "92bb949c39b754ddacdb8effc572fcea4b0e6a92c66c034775ee9463fd1fdec3",
+    "dusmass_spain_201001.nc": "f86c24360f7e177f99c0b4ae880ee226d83c4fb9cfdb8df8553b77cc42a41d6b",
+    "dusmass_spain_201002.nc": "efb7766d6ec0baeaa537a9eab11b1dbb7ebc3635706097b88f9f343bdb8d748f",
+    "dusmass_spain_201003.nc": "7c8d8a8289c9f822e9b99f9a667bf7e849b2a583e17c0a236d6eddd608b795ed",
+    "dusmass_spain_201004.nc": "78098b636b20308ae41c08e7c0c67afc5dd462c7617dc8ac99f5b838e1ceb5dc",
+    "dusmass_spain_201005.nc": "6a8da2ef9a8a23c28262c4a649944dab38906bdc22c42c76bb4df66523f452b2",
+    "dusmass_spain_201006.nc": "a97f862fb33807fdac888c9501d410526597e419548f59fabd12449545d5f3b8",
+    "dusmass_spain_201007.nc": "9e8c833773d582b4c79052b28de93dfddb81bac60d80f778af1e53c6f2359c19",
+    "dusmass_spain_201008.nc": "ab6833f96b44f717a972f05953d7d10ad1e61b189e58ee4276d44a2f9e9e9867",
+    "dusmass_spain_201009.nc": "8c592aa8e092d73a25fb782d9c25bbc52b2c100e00fbaff49953f73179bcc9eb",
+    "dusmass_spain_201010.nc": "58bd3c2e8dc7272d0d343a00457bee272b8a19dadc4df91f837374ed26f08bbd",
+    "dusmass_spain_201011.nc": "160f59475f4b57a4315f9b17c758906e0369968a182fd8ee6ee63e0c36131e43",
+    "dusmass_spain_201012.nc": "ff0ba2870f9ec3af75ba7ca083f11426980632077ac26b1ed12a818d6f9a9096",
+    "dusmass_spain_201101.nc": "d3beebe624ec3a304896594c26d9c38d4db9f4e55f6a8d103d0d66c45a41e30e",
+    "dusmass_spain_201102.nc": "531c0c38f5bdb5f240759c3dc9a8ecc8658df89b46ff18d74d157de59485b2da",
+    "dusmass_spain_201103.nc": "d8917146c60e3bba8d91f8dcf6a8b4003bc231e8f689e955e3b3b4841c73aa8a",
+    "dusmass_spain_201104.nc": "f73da1849b70bed2e8a65dcd06d4a8c4e708125098137bb67ac490f13c100d86",
+    "dusmass_spain_201105.nc": "3d849c3d950556c8fd2c50f33b537b3efbe9990b4e7a9d6af457a2d7c4688e5e",
+    "dusmass_spain_201106.nc": "d3814793a1ccca463809797f63380d994df787f6e7ae375d05f6742ab50e67a8",
+    "dusmass_spain_201107.nc": "7e719f026f51632a13536f947f232a3692251ef79cae748d1d1970473ae71ab4",
+    "dusmass_spain_201108.nc": "c348b13b4b17b92223d5f3b975a25a482eb000a6acdb79ef56efe6c4850adaea",
+    "dusmass_spain_201109.nc": "b06ca15d8cf98feb13f02e53c4e8bde467ad45e15b21b6bff2d483dcb617c542",
+    "dusmass_spain_201110.nc": "d52a16d25eb2bf57c5f169dd1a86500a915f2c9b2574bcd5e075dbb5e57b07a0",
+    "dusmass_spain_201111.nc": "fa4f32de4125818c3fe8b25d33baa94745a869d59ffe1ceeba58ce431f72bf93",
+    "dusmass_spain_201112.nc": "5f6c6d3e535e11ae4385f876cb2e14cb088ef5b650c7f319f46cef68092a4fc7",
+    "dusmass_spain_201201.nc": "61690df7d475bf686a0f332d95b8a6e5a925f8271426d329b275ed97b017e6ce",
+    "dusmass_spain_201202.nc": "1ca655d05c80cffb2b87386018c681ed3f0c22346ba7903d70bc3d8f6610cf7e",
+    "dusmass_spain_201203.nc": "b5faaec34c6f76b33149787ee47a1941ae485f7f69bafba968523f1e534c1a3a",
+    "dusmass_spain_201204.nc": "b03c41f5a10bf65374054d07175cc30acf76aa22d3b2de51ca1302c64bbc3765",
+    "dusmass_spain_201205.nc": "38e0f2fc580c5b5e67b4ba07226052e065e4f6d0e5f9e30670150d9676c4f51b",
+    "dusmass_spain_201206.nc": "5cd0bbdac9852a567d91962115a55ba8a25a57e731bbb35cc1541d9d513936ff",
+    "dusmass_spain_201207.nc": "a3c924dc6c862214cf3f776cd707433d4fdc54da1f12d057d1f17795b65c5c27",
+    "dusmass_spain_201208.nc": "4817053ebb38fbf9ab19058b215952d1063a45dff0e32e3e0c9f5da11092b960",
+    "dusmass_spain_201209.nc": "971db7d2b2ae0b0ca594fd6d03f80de5b724c0e2ddc591c6c40ec315f8d66816",
+    "dusmass_spain_201210.nc": "69da817d16eee5d92a211b3e70671b938172ff0515d0030c3b0582c211888e6d",
+    "dusmass_spain_201211.nc": "b452e162b8ac94f7ba7bd9077542964a1ea2825f6c706bc380cc2c3a352e573e",
+    "dusmass_spain_201212.nc": "55c11aade01de489708f8e928b31a090f4b7ca27fc70c260533b34b8e30c981e",
+    "dusmass_spain_201301.nc": "bc342c8c7b8ea8cdb2a76810395e66ffcf52f4d7d9467c49acfd60c61e701c00",
+    "dusmass_spain_201302.nc": "d91b1df38b251561584b28b45f5909882a83a17c31f7afffef42f5fe11f7f482",
+    "dusmass_spain_201303.nc": "048a910039b1d850f37463ff658288f3d373d5c0be2392f9a6c1e4f7ad5c11d4",
+    "dusmass_spain_201304.nc": "9c695fa9c3d085c577f0d9b6d9bc375c4d957259fbe3855fc0a286d5832e1f3b",
+    "dusmass_spain_201305.nc": "5e810d0a7293d4ffcf19c73fb29618b2bd9efe69ce225444270240059f08e7cb",
+    "dusmass_spain_201306.nc": "384eb74f8167b62271f55801a1d9316351638017cd21d87fe72cc13dfaca0d80",
+    "dusmass_spain_201307.nc": "f734c5887e78e03ffec70f0459ab6b9936bda63064d846e8789248fb5d451357",
+    "dusmass_spain_201308.nc": "e385e8fb760913a3d8ddd74e3a01ba33a6ee75d59bdadd64d6881db7934e326b",
+    "dusmass_spain_201309.nc": "e79ae7d058f486926b85bb1c7e1ad8f9c3803bef48c43196e8910ab449ce69fc",
+    "dusmass_spain_201310.nc": "b35e0e21382089670a2dfdb5983938f810599d7f58ba13f9db9667f041186ec6",
+    "dusmass_spain_201311.nc": "efd3d4fcb7ba65f41193ee0cbd6ecfb47786217fcec80dc64a4c8efac52f5daa",
+    "dusmass_spain_201312.nc": "beabead5a6bfb9f89ba26ba95d25cc2a96b9d046e3aa808c348cfcde21162805",
+    "dusmass_spain_201401.nc": "9847a7699be968b3d279ffb6d46c174e9b584bda18d43741d42de2d2dd9b2ac0",
+    "dusmass_spain_201402.nc": "10b712bd2739d6f345ec92459d1086e83e32ae7c777a205f96e70fe88f887ba8",
+    "dusmass_spain_201403.nc": "02de0158fa596d028b5a683e37fe718a425a9489d9cf2997acec87df83947416",
+    "dusmass_spain_201404.nc": "f9918c1b9cb92427714dc4aeb604c594f2d48c391d9d779f9e80e55e8da8ffd2",
+    "dusmass_spain_201405.nc": "0daddad089f70534564c976a620e408fa3a08b1f45445d010b30effc82096424",
+    "dusmass_spain_201406.nc": "4489a5bf65c15d0f32a0c2da104bc8f56966b7b6fcbd76ee98de14cbdd33febd",
+    "dusmass_spain_201407.nc": "6ff2a93ba8826ef9205474e3f4a001b1159578d67a6122c23bf96ec3eb7792a7",
+    "dusmass_spain_201408.nc": "19db99b341bddff73ff79594f4359ac1335db76a4aa1faffdb78fa5bda4e940c",
+    "dusmass_spain_201409.nc": "dcd39cec454529d30081a76b46cfbeb04acb72b3f86bf6014542db1024332fcf",
+    "dusmass_spain_201410.nc": "0e5ca734a659179060d4a4bd80e6513a483e36ad4cf8b73f2a26806fbb532084",
+    "dusmass_spain_201411.nc": "bf3f10a2516742833cf86f47f7a0e8cdbb440bd8b9fd3ecb9681f99372793aae",
+    "dusmass_spain_201412.nc": "7bb757559620c591fc43d4a7428c82bfb4fde5848bb2d945eb94bdf7dca70b9c",
+    "dusmass_spain_201501.nc": "1af364d2092562ac252063bddcf84640bf08131208643201cd797963004d57a7",
+    "dusmass_spain_201502.nc": "3835b0b5f4b8f5ad2ee69b639eaccf41f8c930c7920cb26f6ccb2810dceadf98",
+    "dusmass_spain_201503.nc": "e87f8e9fdf81dee7b33ead0c41bea1742425262543baf45e7dbe725faca94a2e",
+    "dusmass_spain_201504.nc": "aa97fbe898bb25b55a5202d362bc9f0498dc86f2416ad58546c3667c63e1ef23",
+    "dusmass_spain_201505.nc": "53022e6ea920d26f63e05c03385e7a199cde86727b300ca7d9914aa9aa06ec7b",
+    "dusmass_spain_201506.nc": "4076d3d6e60d7a11ba02bd133ffc2a73fd884a71682a42c941b0bfc9b29a4296",
+    "dusmass_spain_201507.nc": "94bda9269b497dbda90f911a4ec181eafd58d3bfce714bb729586f572ed99e50",
+    "dusmass_spain_201508.nc": "8ba9f9a9608686fefc8a99d6aa47e4fe095bce3ecd361d1ba1f40349e47ff533",
+    "dusmass_spain_201509.nc": "1a63b44be086eeffd4277dc396dc155ee95869049b84a23699b1d3c650c6d7f8",
+    "dusmass_spain_201510.nc": "fef494a2c45ca78c08211bce57b7f5dc02c20294618689ce25b900b9d032794e",
+    "dusmass_spain_201511.nc": "f1c619b1a9ff9a92e93a174cefcd83d1d05f8c5cb24d176a4bd689f8549ea111",
+    "dusmass_spain_201512.nc": "5c0a594773d0f69ca32c2940d53508c8926dc6a352c90709e2be9bd3835f570d",
+    "dusmass_spain_201601.nc": "88f869b8b36662cc214acccde3c8830bef3f9c8109599733d4a51ff488499e71",
+    "dusmass_spain_201602.nc": "15cf151a898930a0840bca0e204eeaf82ce11f319c82a0c00591e7a15fa31c05",
+    "dusmass_spain_201603.nc": "b960283cfac7f7fb47400659c5cc781d2c7305fe35600e76569d9faf1e5f563e",
+    "dusmass_spain_201604.nc": "67b1b4b066bc8d139b02f027fd68c8796c6495479e6de6b500f91adbb71cffbc",
+    "dusmass_spain_201605.nc": "e00d448547e9f060073d58f9785de7da6a2e6c17c027cb09fcd8f90abdb5eb74",
+    "dusmass_spain_201606.nc": "be1eef3ebb445d29274ab4be2667c43f8d1488fe16cf6c919359737e7793fb66",
+    "dusmass_spain_201607.nc": "9076a35c25bd94eb3321e92c9333ec3aa00c1d991b2cb54c5bc46d860003e619",
+    "dusmass_spain_201608.nc": "e15523c0c6b7ee7c07075beb2a3014e4a27fb766249d90fe86650ca60d3c78a0",
+    "dusmass_spain_201609.nc": "3698df1d29139b882af1c876eae3922a9dcb44c471f625ede96edc47f4a3c18a",
+    "dusmass_spain_201610.nc": "a6b55d9657693f92e8a01fb2b65b274c3ee80f5a4ced3d620f095f27b9abb7aa",
+    "dusmass_spain_201611.nc": "fd58af974c56f27ae15ad065d284d2886e18b87c2669a857728d2c8278a8a116",
+    "dusmass_spain_201612.nc": "95b53a05f979c52e73716c3b6f25040ca47f524cfcb69fac43465b176d81b02c"
+  },
+  "coordinates_lat_lon": {
+    "Viznar": [
+      37.23722222222222,
+      -3.5341666666666667
+    ],
+    "Alcornocales": [
+      36.23388888888889,
+      -5.663611111111112
+    ],
+    "Nijar": [
+      36.98694444444445,
+      -2.1941666666666664
+    ],
+    "Zarra": [
+      39.08277777777778,
+      -1.1011111111111112
+    ],
+    "El Pinos": [
+      38.45166666666667,
+      -1.0647222222222223
+    ],
+    "Montseny": [
+      41.76,
+      2.5833333333333335
+    ],
+    "Montsec": [
+      42.051339999999996,
+      0.7294444444444445
+    ]
+  },
+  "gate_minimum_mean_kappa": 0.6,
+  "gate_passed": false,
+  "best_threshold_ug_m3": 22.5,
+  "best_at_grid_endpoint": false,
+  "best_mean_kappa": 0.4496595771121148,
+  "best_threshold_stations": {
+    "Viznar": {
+      "tp": 1198,
+      "tn": 3084,
+      "fp": 638,
+      "fn": 535,
+      "kappa": 0.5117467190230165
+    },
+    "Alcornocales": {
+      "tp": 437,
+      "tn": 1425,
+      "fp": 247,
+      "fn": 360,
+      "kappa": 0.4160125129905276
+    },
+    "Nijar": {
+      "tp": 442,
+      "tn": 1026,
+      "fp": 335,
+      "fn": 132,
+      "kappa": 0.4752927814543003
+    },
+    "Zarra": {
+      "tp": 768,
+      "tn": 3789,
+      "fp": 527,
+      "fn": 500,
+      "kappa": 0.479965671811784
+    },
+    "El Pinos": {
+      "tp": 313,
+      "tn": 1590,
+      "fp": 218,
+      "fn": 196,
+      "kappa": 0.4867975445155533
+    },
+    "Montseny": {
+      "tp": 360,
+      "tn": 3649,
+      "fp": 356,
+      "fn": 415,
+      "kappa": 0.3875237237376977
+    },
+    "Montsec": {
+      "tp": 90,
+      "tn": 1233,
+      "fp": 62,
+      "fn": 146,
+      "kappa": 0.39027808625192423
+    }
+  },
+  "threshold_grid": [
+    {
+      "threshold_ug_m3": 0.5,
+      "mean_kappa": 0.00902429156793017
+    },
+    {
+      "threshold_ug_m3": 1.0,
+      "mean_kappa": 0.02901457550419186
+    },
+    {
+      "threshold_ug_m3": 1.5,
+      "mean_kappa": 0.049170597544501975
+    },
+    {
+      "threshold_ug_m3": 2.0,
+      "mean_kappa": 0.07065501238849035
+    },
+    {
+      "threshold_ug_m3": 2.5,
+      "mean_kappa": 0.0914536871748685
+    },
+    {
+      "threshold_ug_m3": 3.0,
+      "mean_kappa": 0.11149720655702688
+    },
+    {
+      "threshold_ug_m3": 3.5,
+      "mean_kappa": 0.1299451498335147
+    },
+    {
+      "threshold_ug_m3": 4.0,
+      "mean_kappa": 0.14836180109528777
+    },
+    {
+      "threshold_ug_m3": 4.5,
+      "mean_kappa": 0.16721177795904343
+    },
+    {
+      "threshold_ug_m3": 5.0,
+      "mean_kappa": 0.18540302681934842
+    },
+    {
+      "threshold_ug_m3": 5.5,
+      "mean_kappa": 0.20545990824943644
+    },
+    {
+      "threshold_ug_m3": 6.0,
+      "mean_kappa": 0.2227200623441848
+    },
+    {
+      "threshold_ug_m3": 6.5,
+      "mean_kappa": 0.23767690100676495
+    },
+    {
+      "threshold_ug_m3": 7.0,
+      "mean_kappa": 0.251446954673966
+    },
+    {
+      "threshold_ug_m3": 7.5,
+      "mean_kappa": 0.2669400203873197
+    },
+    {
+      "threshold_ug_m3": 8.0,
+      "mean_kappa": 0.27910244239243287
+    },
+    {
+      "threshold_ug_m3": 8.5,
+      "mean_kappa": 0.2946382081861819
+    },
+    {
+      "threshold_ug_m3": 9.0,
+      "mean_kappa": 0.3065306453847748
+    },
+    {
+      "threshold_ug_m3": 9.5,
+      "mean_kappa": 0.3184974073370101
+    },
+    {
+      "threshold_ug_m3": 10.0,
+      "mean_kappa": 0.3333504340560644
+    },
+    {
+      "threshold_ug_m3": 10.5,
+      "mean_kappa": 0.34434444414823157
+    },
+    {
+      "threshold_ug_m3": 11.0,
+      "mean_kappa": 0.3575049175856663
+    },
+    {
+      "threshold_ug_m3": 11.5,
+      "mean_kappa": 0.3661222570579984
+    },
+    {
+      "threshold_ug_m3": 12.0,
+      "mean_kappa": 0.3765199046894367
+    },
+    {
+      "threshold_ug_m3": 12.5,
+      "mean_kappa": 0.3847344424634535
+    },
+    {
+      "threshold_ug_m3": 13.0,
+      "mean_kappa": 0.39320042358886736
+    },
+    {
+      "threshold_ug_m3": 13.5,
+      "mean_kappa": 0.39989637367210024
+    },
+    {
+      "threshold_ug_m3": 14.0,
+      "mean_kappa": 0.4040878088015023
+    },
+    {
+      "threshold_ug_m3": 14.5,
+      "mean_kappa": 0.4116886280480932
+    },
+    {
+      "threshold_ug_m3": 15.0,
+      "mean_kappa": 0.4159758600404386
+    },
+    {
+      "threshold_ug_m3": 15.5,
+      "mean_kappa": 0.4226532239741191
+    },
+    {
+      "threshold_ug_m3": 16.0,
+      "mean_kappa": 0.4275777157204114
+    },
+    {
+      "threshold_ug_m3": 16.5,
+      "mean_kappa": 0.43232141492115217
+    },
+    {
+      "threshold_ug_m3": 17.0,
+      "mean_kappa": 0.43622000717653175
+    },
+    {
+      "threshold_ug_m3": 17.5,
+      "mean_kappa": 0.4382461196553314
+    },
+    {
+      "threshold_ug_m3": 18.0,
+      "mean_kappa": 0.43916946156912845
+    },
+    {
+      "threshold_ug_m3": 18.5,
+      "mean_kappa": 0.4422895693006621
+    },
+    {
+      "threshold_ug_m3": 19.0,
+      "mean_kappa": 0.44349673304678056
+    },
+    {
+      "threshold_ug_m3": 19.5,
+      "mean_kappa": 0.4460966124769875
+    },
+    {
+      "threshold_ug_m3": 20.0,
+      "mean_kappa": 0.44360395331215113
+    },
+    {
+      "threshold_ug_m3": 20.5,
+      "mean_kappa": 0.4461693155946959
+    },
+    {
+      "threshold_ug_m3": 21.0,
+      "mean_kappa": 0.4482813088317055
+    },
+    {
+      "threshold_ug_m3": 21.5,
+      "mean_kappa": 0.44523458302138347
+    },
+    {
+      "threshold_ug_m3": 22.0,
+      "mean_kappa": 0.4486450399620056
+    },
+    {
+      "threshold_ug_m3": 22.5,
+      "mean_kappa": 0.4496595771121148
+    },
+    {
+      "threshold_ug_m3": 23.0,
+      "mean_kappa": 0.44902958127076864
+    },
+    {
+      "threshold_ug_m3": 23.5,
+      "mean_kappa": 0.44741554286594193
+    },
+    {
+      "threshold_ug_m3": 24.0,
+      "mean_kappa": 0.44356908531523037
+    },
+    {
+      "threshold_ug_m3": 24.5,
+      "mean_kappa": 0.44271838113701745
+    },
+    {
+      "threshold_ug_m3": 25.0,
+      "mean_kappa": 0.4413719700280246
+    },
+    {
+      "threshold_ug_m3": 25.5,
+      "mean_kappa": 0.4390082511012988
+    },
+    {
+      "threshold_ug_m3": 26.0,
+      "mean_kappa": 0.436831130824007
+    },
+    {
+      "threshold_ug_m3": 26.5,
+      "mean_kappa": 0.43429421965427584
+    },
+    {
+      "threshold_ug_m3": 27.0,
+      "mean_kappa": 0.43233975045771633
+    },
+    {
+      "threshold_ug_m3": 27.5,
+      "mean_kappa": 0.42953138087896425
+    },
+    {
+      "threshold_ug_m3": 28.0,
+      "mean_kappa": 0.4290207623795013
+    },
+    {
+      "threshold_ug_m3": 28.5,
+      "mean_kappa": 0.42505620814811534
+    },
+    {
+      "threshold_ug_m3": 29.0,
+      "mean_kappa": 0.4209347097006469
+    },
+    {
+      "threshold_ug_m3": 29.5,
+      "mean_kappa": 0.4169732158101298
+    },
+    {
+      "threshold_ug_m3": 30.0,
+      "mean_kappa": 0.413198773820381
+    },
+    {
+      "threshold_ug_m3": 30.5,
+      "mean_kappa": 0.4112028274393749
+    },
+    {
+      "threshold_ug_m3": 31.0,
+      "mean_kappa": 0.408681416511452
+    },
+    {
+      "threshold_ug_m3": 31.5,
+      "mean_kappa": 0.4069819021497319
+    },
+    {
+      "threshold_ug_m3": 32.0,
+      "mean_kappa": 0.40311068138631345
+    },
+    {
+      "threshold_ug_m3": 32.5,
+      "mean_kappa": 0.40022576167740215
+    },
+    {
+      "threshold_ug_m3": 33.0,
+      "mean_kappa": 0.3977027014223129
+    },
+    {
+      "threshold_ug_m3": 33.5,
+      "mean_kappa": 0.39532941361367724
+    },
+    {
+      "threshold_ug_m3": 34.0,
+      "mean_kappa": 0.3900751536094947
+    },
+    {
+      "threshold_ug_m3": 34.5,
+      "mean_kappa": 0.38796461269926663
+    },
+    {
+      "threshold_ug_m3": 35.0,
+      "mean_kappa": 0.3838676044975753
+    },
+    {
+      "threshold_ug_m3": 35.5,
+      "mean_kappa": 0.3808677462176922
+    },
+    {
+      "threshold_ug_m3": 36.0,
+      "mean_kappa": 0.378767232833232
+    },
+    {
+      "threshold_ug_m3": 36.5,
+      "mean_kappa": 0.3731142294956677
+    },
+    {
+      "threshold_ug_m3": 37.0,
+      "mean_kappa": 0.36831034530891565
+    },
+    {
+      "threshold_ug_m3": 37.5,
+      "mean_kappa": 0.36486296175201377
+    },
+    {
+      "threshold_ug_m3": 38.0,
+      "mean_kappa": 0.36015290134730604
+    },
+    {
+      "threshold_ug_m3": 38.5,
+      "mean_kappa": 0.3536799819192905
+    },
+    {
+      "threshold_ug_m3": 39.0,
+      "mean_kappa": 0.3461662345588823
+    },
+    {
+      "threshold_ug_m3": 39.5,
+      "mean_kappa": 0.34182098419274914
+    },
+    {
+      "threshold_ug_m3": 40.0,
+      "mean_kappa": 0.34126396897834604
+    },
+    {
+      "threshold_ug_m3": 40.5,
+      "mean_kappa": 0.33589962086193004
+    },
+    {
+      "threshold_ug_m3": 41.0,
+      "mean_kappa": 0.3329232014431001
+    },
+    {
+      "threshold_ug_m3": 41.5,
+      "mean_kappa": 0.3294427698659693
+    },
+    {
+      "threshold_ug_m3": 42.0,
+      "mean_kappa": 0.3261593393788474
+    },
+    {
+      "threshold_ug_m3": 42.5,
+      "mean_kappa": 0.32352983896394555
+    },
+    {
+      "threshold_ug_m3": 43.0,
+      "mean_kappa": 0.3210590526857458
+    },
+    {
+      "threshold_ug_m3": 43.5,
+      "mean_kappa": 0.3150265541443813
+    },
+    {
+      "threshold_ug_m3": 44.0,
+      "mean_kappa": 0.3089298677969462
+    },
+    {
+      "threshold_ug_m3": 44.5,
+      "mean_kappa": 0.30611986195028146
+    },
+    {
+      "threshold_ug_m3": 45.0,
+      "mean_kappa": 0.30145395459315105
+    },
+    {
+      "threshold_ug_m3": 45.5,
+      "mean_kappa": 0.29630825349846124
+    },
+    {
+      "threshold_ug_m3": 46.0,
+      "mean_kappa": 0.2932647910638721
+    },
+    {
+      "threshold_ug_m3": 46.5,
+      "mean_kappa": 0.28925304779732475
+    },
+    {
+      "threshold_ug_m3": 47.0,
+      "mean_kappa": 0.2873141089093499
+    },
+    {
+      "threshold_ug_m3": 47.5,
+      "mean_kappa": 0.28361550682885933
+    },
+    {
+      "threshold_ug_m3": 48.0,
+      "mean_kappa": 0.2822493089202642
+    },
+    {
+      "threshold_ug_m3": 48.5,
+      "mean_kappa": 0.27884772197799634
+    },
+    {
+      "threshold_ug_m3": 49.0,
+      "mean_kappa": 0.2765492924395844
+    },
+    {
+      "threshold_ug_m3": 49.5,
+      "mean_kappa": 0.2737963986688927
+    },
+    {
+      "threshold_ug_m3": 50.0,
+      "mean_kappa": 0.26847531571285965
+    }
+  ]
+}
