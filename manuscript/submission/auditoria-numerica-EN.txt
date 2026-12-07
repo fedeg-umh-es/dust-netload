@@ -1,0 +1,86 @@
+A. loose match: tokens=988 matched=980 unmatched=8
+   unmatched sections/03_results.tex 132 22.5 | The MERRA-2 threshold of {22.5}{ } maximised mean station-level
+   unmatched sections/03_results.tex 133 0.450 | kappa in Spain at 0.450. Kappa was 0.512 at V\'{ }znar, 0.416 at
+   unmatched sections/03_results.tex 133 0.416 | kappa in Spain at 0.450. Kappa was 0.512 at V\'{ }znar, 0.416 at
+   unmatched sections/03_results.tex 134 0.475 | Alcornocales, 0.475 at N\'{ }jar, 0.480 at Zarra, 0.487 at El Pin\'{o}s,
+   unmatched sections/03_results.tex 134 0.480 | Alcornocales, 0.475 at N\'{ }jar, 0.480 at Zarra, 0.487 at El Pin\'{o}s,
+   unmatched sections/03_results.tex 134 0.487 | Alcornocales, 0.475 at N\'{ }jar, 0.480 at Zarra, 0.487 at El Pin\'{o}s,
+   unmatched sections/03_results.tex 135 0.388 | 0.388 at Montseny and 0.390 at Montsec. The maximum was below the
+   unmatched sections/03_results.tex 135 0.390 | 0.388 at Montseny and 0.390 at Montsec. The maximum was below the
+
+B. restricted match (own sources); unmatched are listed
+   unmatched tables/T1.tex:6 0.4 | {Station} &  {Country} &  {Period} &  {Dust-day classification} &  {Lat. ( {}N)} &  {Lon.
+   unmatched tables/T1.tex:10 0.4 | {Station} &  {Country} &  {Period} &  {Dust-day classification} &  {Lat. ( {}N)} &  {Lon.
+   unmatched tables/T1.tex:24 2.35 | Spanish coordinates are those from the Legend sheet of the Querol workbook used for CAMS e
+   unmatched tables/T1.tex:24 0.23 | Spanish coordinates are those from the Legend sheet of the Querol workbook used for CAMS e
+   unmatched tables/T1.tex:25 0.4 | A valid day has a PM$_{10}$ observation. A valid day with a blank SIN NAF entry is classif
+   unmatched tables/T1.tex:25 31 | A valid day has a PM$_{10}$ observation. A valid day with a blank SIN NAF entry is classif
+   unmatched tables/T1.tex:25 20 | A valid day has a PM$_{10}$ observation. A valid day with a blank SIN NAF entry is classif
+   unmatched tables/T1.tex:26 256 | The counts are descriptive tallies derived directly from the regional daily records of the
+   tables/T1.tex                tokens=  50 unmatched=8
+   unmatched tables/T2.tex:25 0.2 | Counts of dust-day samples from the chemistry sample table, by station and f stratum (high
+   tables/T2.tex                tokens=  35 unmatched=1
+   unmatched tables/T3.tex:6 95 | {Group} &  {Contrast} &  {n high / low} &  { { }} &  {90\% CI} &  {95\% CI} &  {Category}
+   unmatched tables/T3.tex:10 95 | {Group} &  {Contrast} &  {n high / low} &  { { }} &  {90\% CI} &  {95\% CI} &  {Category}
+   tables/T3.tex                tokens=  63 unmatched=2
+   tables/T4.tex                tokens= 272 unmatched=0
+   unmatched tables/S1.tex:6 90 | {Threshold ( {})} &  {Model} &  {n (high  low)} &  { { }} &  {90\% CI} &  {95\% CI} &  {Va
+   unmatched tables/S1.tex:6 95 | {Threshold ( {})} &  {Model} &  {n (high  low)} &  { { }} &  {90\% CI} &  {95\% CI} &  {Va
+   unmatched tables/S1.tex:10 90 | {Threshold ( {})} &  {Model} &  {n (high  low)} &  { { }} &  {90\% CI} &  {95\% CI} &  {Va
+   unmatched tables/S1.tex:10 95 | {Threshold ( {})} &  {Model} &  {n (high  low)} &  { { }} &  {90\% CI} &  {95\% CI} &  {Va
+   unmatched tables/S1.tex:28 84 | A day is classified as a dust day when the modelled dust concentration strictly exceeds th
+   tables/S1.tex                tokens= 116 unmatched=5
+   unmatched tables/S2.tex:20 0.4 | In each run, approximately 10\% of the originally marked dust days were randomly unmarked
+   unmatched tables/S2.tex:20 0.2 | In each run, approximately 10\% of the originally marked dust days were randomly unmarked
+   unmatched tables/S2.tex:20 31 | In each run, approximately 10\% of the originally marked dust days were randomly unmarked
+   tables/S2.tex                tokens=  28 unmatched=3
+   unmatched tables/S3.tex:24 0.01 | Days are flagged when modelled dust  {>} modelled PM$_{10}$ + 0.01  {}. Counts are pooled
+   unmatched tables/S3.tex:24 0.4 | Days are flagged when modelled dust  {>} modelled PM$_{10}$ + 0.01  {}. Counts are pooled
+   unmatched tables/S3.tex:24 0.2 | Days are flagged when modelled dust  {>} modelled PM$_{10}$ + 0.01  {}. Counts are pooled
+   unmatched tables/S3.tex:24 31 | Days are flagged when modelled dust  {>} modelled PM$_{10}$ + 0.01  {}. Counts are pooled
+   tables/S3.tex                tokens=  36 unmatched=4
+   tables/S4.tex                tokens=  70 unmatched=0
+   unmatched tables/S5.tex:20 0.4 | An episode is lost when fewer than two valid non-dust days remain among the six days of it
+   unmatched tables/S5.tex:20 0.2 | An episode is lost when fewer than two valid non-dust days remain among the six days of it
+   unmatched tables/S5.tex:20 31 | An episode is lost when fewer than two valid non-dust days remain among the six days of it
+   tables/S5.tex                tokens=  12 unmatched=3
+   unmatched sections/03_results.tex:99 14.4 | exclusion removed 14.4\% of the high-$f$ observations and 8.3\% of the
+   unmatched sections/03_results.tex:132 22.5 | The MERRA-2 threshold of  {22.5}{ } maximised mean station-level
+   unmatched sections/03_results.tex:133 0.450 | kappa in Spain at 0.450. Kappa was 0.512 at V\'{ }znar, 0.416 at
+   unmatched sections/03_results.tex:133 0.416 | kappa in Spain at 0.450. Kappa was 0.512 at V\'{ }znar, 0.416 at
+   unmatched sections/03_results.tex:134 0.475 | Alcornocales, 0.475 at N\'{ }jar, 0.480 at Zarra, 0.487 at El Pin\'{o}s,
+   unmatched sections/03_results.tex:134 0.480 | Alcornocales, 0.475 at N\'{ }jar, 0.480 at Zarra, 0.487 at El Pin\'{o}s,
+   unmatched sections/03_results.tex:134 0.487 | Alcornocales, 0.475 at N\'{ }jar, 0.480 at Zarra, 0.487 at El Pin\'{o}s,
+   unmatched sections/03_results.tex:135 0.388 | 0.388 at Montseny and 0.390 at Montsec. The maximum was below the
+   unmatched sections/03_results.tex:135 0.390 | 0.388 at Montseny and 0.390 at Montsec. The maximum was below the
+   sections/03_results.tex      tokens= 121 unmatched=9
+   sections/05_conclusions.tex  tokens=   2 unmatched=0
+
+C. explicit claims (Results section)
+   OK   primary n high/low: text=[33, 38] json=[33, 38]
+   OK   primary delta, ci90, ci95: text=[-0.15, -2.63, 2.27, -3.11, 2.74] json=[-0.15, -2.63, 2.27, -3.11, 2.74]
+   OK   Apr-Sep n: text=[30, 26] json=[30, 26]
+   OK   Apr-Sep delta, ci90: text=[1.81, -0.36, 4.09] json=[1.81, -0.36, 4.09]
+   OK   month-adjusted delta, ci90: text=[1.71, -0.65, 4.84] json=[1.71, -0.65, 4.84]
+   OK   month-adjusted valid_boot: text=[9999] json=[9999]
+   OK   window7 n: text=[13, 31] json=[13, 31]
+   OK   window7 delta, ci90: text=[4.35, 0.67, 8.22] json=[4.35, 0.67, 8.22]
+   OK   max f MSY, MSC: text=[0.613, 0.621] json=[0.613, 0.621]
+   OK   samples without w31 error (MSC), max f: text=[4, 0.893] json=[4, 0.893]
+   OK   F3 caption: finite errors, all strata: text=[165] json=[165]
+   OK   short window principal n: text=[36, 36] json=[36, 36]
+   OK   short window principal delta, ci90, ci95: text=[0.6, -1.85, 3.12, -2.3, 3.67] json=[0.6, -1.85, 3.12, -2.3, 3.67]
+   OK   short window diapason_fiel n: text=[33, 24] json=[33, 24]
+   OK   short window diapason_fiel delta, ci90, ci95: text=[-1.69, -4.27, 0.96, -4.72, 1.49] json=[-1.69, -4.27, 0.96, -4.72, 1.49]
+   OK   short window samples total/with background/lost: text=[75, 72, 3] json=[75, 72, 3]
+   OK   short window PM10<background high/low: text=[3, 12] json=[3, 12]
+   OK   stage3 n_blocks: text=[84] json=[84]
+   derived: % removed by excluding dust > PM10 (text: SILAM 14.4/8.3, CHIMERE 3.3/0.8, LOTOS 3.1/1.3, EMEP 0/0)
+   OK      emep: text=[0.0, 0.0] json=[0.0, 0.0]
+   OK      chimere: text=[3.3, 0.8] json=[3.3, 0.8]
+   OK      silam: text=[14.4, 8.3] json=[14.4, 8.3]
+   OK      lotos: text=[3.1, 1.3] json=[3.1, 1.3]
+   valid_boot minimum: stage2 9999 (8 contrasts), stage3 10000 (48 contrasts)
+   OK   T1 note: max |change in delta| with EBAS coordinate (audit 2026-11-20), same categories: text=[0.23, True] json=[0.23, True]
+
+claims with differences: 0

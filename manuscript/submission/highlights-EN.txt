@@ -1,0 +1,4 @@
+• Chemistry supported equivalence of mean errors between dust-day strata.
+• The chemistry result applies to two sites and observed dust-day fractions.
+• Differences in mean error depended on the CAMS reanalysis model.
+• The dust-day classification criterion for external validation was not met.

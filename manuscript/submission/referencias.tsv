@@ -1,0 +1,45 @@
+clave	año en bib	fuente	estado	observación
+querol2026receptor	2026	https://doi.org/10.1016/j.atmosenv.2026.121831	COINCIDE	—
+querol2019dustspain	2019	https://doi.org/10.1016/j.scitotenv.2019.05.349	COINCIDE	—
+querol2020dustdata	2020	https://doi.org/10.17632/ndhh3zfkxk.1	COINCIDE	—
+europeanparliament2008airquality	2008	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008L0050	COTEJADA	EUR-Lex, Diario Oficial L 152/1.
+europeanparliament2024airquality	2024	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2881	COTEJADA	DOUE y BOE DOUE-L-2024-81722.
+europeancommission2011naturalsources	2011	https://www.miteco.gob.es/content/dam/miteco/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/Directrices%20Comisi%C3%B3n-SEC%20208%20final-en_tcm30-186523.pdf	COTEJADA	SEC(2011) 208 final, portada y apartado 4.1.2.
+querol2013procedimiento	2013	https://www.miteco.gob.es/content/dam/miteco/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/metodologiaparaepisodiosnaturales-revabril2013_tcm30-186522.pdf	COTEJADA	Abril de 2013, créditos de autoría y apartado 2.2.
+escudero2007netdust	2007	https://doi.org/10.1016/j.atmosenv.2007.04.047	COINCIDE	—
+viana2010dustmethods	2010	https://doi.org/10.1021/es1022625	COINCIDE	—
+barnaba2017dustguidelines	2017	https://doi.org/10.1016/j.atmosenv.2017.04.038	COINCIDE	—
+stafoggia2016dusthealth	2016	https://doi.org/10.1289/ehp.1409164	COINCIDE	—
+barnaba2022dustitaly	2022	https://doi.org/10.1016/j.envint.2022.107204	COINCIDE	—
+rodriguez2001saharandust	2001	https://doi.org/10.1016/S1352-2310(00)00496-9	COINCIDE	—
+querol2009meddust	2009	https://doi.org/10.1016/j.atmosenv.2009.06.013	COINCIDE	—
+pey2013dustmediterranean	2013	https://doi.org/10.5194/acp-13-1395-2013	COINCIDE	—
+salvador2014dustcirculation	2014	https://doi.org/10.5194/acp-14-6759-2014	COINCIDE	—
+achilleos2020dustem	2020	https://doi.org/10.1016/j.scitotenv.2020.136693	COINCIDE	—
+charalampous2026cyprusdust	2026	https://doi.org/10.5194/amt-19-5753-2026	COINCIDE	—
+querol2001barcelonapm	2001	https://doi.org/10.1016/S1352-2310(01)00361-2	AUTORÍA NO COMPROBADA COMPLETA	DOI, título y año coinciden. El registro Crossref solo contiene a Querol y no se pudo abrir la ficha editorial. Entrada sin citar en EN.
+cusack2012montseny	2012	https://doi.org/10.5194/acp-12-8341-2012	COINCIDE	—
+ripoll2015montsenymontsec	2015	https://doi.org/10.5194/acp-15-1129-2015	COINCIDE	—
+ealo2018aerosolsources	2018	https://doi.org/10.5194/acp-18-1149-2018	COINCIDE	—
+torseth2012emep	2012	https://doi.org/10.5194/acp-12-5447-2012	COINCIDE	—
+bimenyimana2026cypruspm	2026	https://doi.org/10.5194/acp-26-1605-2026	COINCIDE	—
+marecal2015maccensemble	2015	https://doi.org/10.5194/gmd-8-2777-2015	COINCIDE	—
+simpson2012emepmodel	2012	https://doi.org/10.5194/acp-12-7825-2012	COINCIDE	—
+menut2013chimere	2013	https://doi.org/10.5194/gmd-6-981-2013	COINCIDE	—
+mailler2017chimere	2017	https://doi.org/10.5194/gmd-10-2397-2017	COINCIDE	—
+sofiev2015silam	2015	https://doi.org/10.5194/gmd-8-3497-2015	COINCIDE	—
+manders2017lotoseuros	2017	https://doi.org/10.5194/gmd-10-4145-2017	COINCIDE	—
+gelaro2017merra2	2017	https://doi.org/10.1175/JCLI-D-16-0758.1	COINCIDE	—
+randles2017merra2assimilation	2017	https://doi.org/10.1175/JCLI-D-16-0609.1	COINCIDE	—
+buchard2017merra2aerosols	2017	https://doi.org/10.1175/JCLI-D-16-0613.1	COINCIDE	—
+ecmwf2021camsreanalysis	2021	https://doi.org/10.24381/7cc0465a	COINCIDE	—
+ecmwf2026camsdocumentation	2026	https://confluence.ecmwf.int/spaces/CKB/pages/228864840/CAMS+Regional+European+air+quality+reanalyses+data+documentation	COTEJADA	Documentación institucional de ECMWF/CAMS, actualizada el 18-09-2026.
+gmao2015merra2aerosoldata	2015	https://doi.org/10.5067/KLICLTZ8EM9D	COTEJADA EN CATÁLOGO NASA	GES DISC/Earthdata C1276812830-GES_DISC identifica a GMAO como creador, año y DOI coinciden. DataCite añade a S. Pawson. Entrada institucional según la cita del catálogo NASA.
+schuirmann1987tost	1987	https://doi.org/10.1007/BF01068419	COINCIDE	—
+lakens2017equivalence	2017	https://doi.org/10.1177/1948550617697177	COINCIDE	—
+lakens2018equivalencetutorial	2018	https://doi.org/10.1177/2515245918770963	COINCIDE	—
+davison1997bootstrap	1997	https://doi.org/10.1017/CBO9780511802843	COINCIDE	—
+kunsch1989blockbootstrap	1989	https://doi.org/10.1214/aos/1176347265	COINCIDE	—
+politis1994stationarybootstrap	1994	https://doi.org/10.1080/01621459.1994.10476870	COINCIDE	—
+cohen1960kappa	1960	https://doi.org/10.1177/001316446002000104	COINCIDE	—
+landis1977kappa	1977	https://doi.org/10.2307/2529310	COINCIDE	—
