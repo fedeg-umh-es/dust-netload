@@ -66,7 +66,7 @@ def main():
         rows.append([LABELS.get(station, station), "Spain", "2001–2016", "Official Spanish classification",
                      lat, lon, n, d, pct, h])
     rows.append(["Agia Marina Xyliatou (CY0002R)", "Cyprus", "PM10 2007–2024 / Al 2009–2024",
-                 "MERRA-2 calibration pending", None, None, None, None, None, None])
+                 "MERRA-2 criterion not met", None, None, None, None, None, None])
     args.out_dir.mkdir(parents=True, exist_ok=True)
     out = args.out_dir / "T1_stations"
     with out.with_suffix(".csv").open("w", newline="", encoding="utf-8") as f:
@@ -95,9 +95,9 @@ def main():
         "The counts are descriptive tallies derived directly from the regional daily records of "
         f"the Querol workbook (SHA-256 `{BOOK_SHA256}`). No independent Stage 0 table was used.",
         "",
-        "Cyprus is a prospective external validation site. The periods shown refer to the EBAS measurement series. "
-        "Reporting dust-day counts requires a MERRA-2 threshold calibrated in Spain and a mean station-level Cohen’s κ of at least 0.6. "
-        "Dashes denote unreported values. The Spanish official classification and the proposed Cyprus classification have different sources.",
+        "The periods shown for Cyprus refer to the EBAS measurement series. "
+        "The prespecified MERRA-2 classification criterion was not met in Spain. "
+        "Dashes denote unreported values.",
     ])
     out.with_suffix(".md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
