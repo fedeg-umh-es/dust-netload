@@ -21,7 +21,7 @@ BASEMAP = (
     Path.home() / ".codex/plugins/cache/openai-curated-remote/data-analytics/1.2.0"
     / "output_formats/html/src/content/dashboard/regional-world-map.js"
 )
-TABLE_SHA256 = "6f27b7174407b90ac2d3830186ad4417f1f54a1a070e193d2c47707b1e69c2f6"
+TABLE_SHA256 = "7aad4da6ef0a97a4813f5942885128faab8920fe519755b2cf0a9f522e05979c"
 MAP_SHA256 = "d5fd8be03342924d4b19c71b173815c084e032686a8f3b0df706bea3a08a5f54"
 LABEL_OFFSETS = {
     "Víznar": (-9, 9),
